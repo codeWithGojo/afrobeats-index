@@ -2,31 +2,6 @@
   "version": 1,
   "source": "Release-Cal",
   "timezone": "Africa/Lagos",
-  "checkedAt": "2026-11-19T18:29:35.085Z",
-  "releases": [
-    {
-      "id": "abs5k64dm49p1smbeoca9k0nh4",
-      "artist": "Joeboy",
-      "title": "Lavida Boy",
-      "type": "EP",
-      "date": "2026-11-20",
-      "note": "Joeboy will be dropping a new EP \"Lavida Boy\" on November 20. It will include the lead single \"Pretty Girls\"."
-    },
-    {
-      "id": "ai8l8tbr6ljsl4j45j95fd9ck8",
-      "artist": "Rema",
-      "title": "E-Mortal Boy",
-      "type": "EP",
-      "date": "2026-11-20",
-      "note": "Rema will be dropping his fifth EP \"E-Mortal Boy\" on November 20. The EP is set to include the lead singles \"TEA\" & \"Oh No\" with reported features from Wizkid, BNYX, Kah-Lo, London."
-    },
-    {
-      "id": "cj6ltmi0h29ec95otva6022aj0",
-      "artist": "2baba",
-      "title": "Oldest Young Man",
-      "type": "Album",
-      "date": "2026-11-27",
-      "note": "2Baba will be dropping his first album in 6 years \"Oldest Young Man\" on November 27."
-    }
-  ]
+  "checkedAt": "2026-11-29T08:47:06.317Z",
+  "releases": []
 }
