@@ -1,28 +1,39 @@
 {
-  "generatedAt": "2026-11-28T08:54:26.685Z",
-  "snapshot": "2026-11-28T08:32:09.022018+00:00",
+  "generatedAt": "2026-12-06T14:49:43.990Z",
+  "snapshot": "2026-12-06T12:35:29.091997+00:00",
   "policy": "Review flags only; no stream values or scores corrected. Comparing snapshots may expose changed coverage rather than errors.",
   "artists": [
     {
       "slug": "wizkid",
       "name": "Wizkid",
-      "daily": 5879502,
-      "total": 11582070189,
+      "daily": 6256745,
+      "total": 11643074095,
       "sourceUrl": "https://kworb.net/spotify/artist/3tVQdUvClmAT7URs9V3rsp_songs.html",
-      "checkedAt": "2026-11-28T08:32:09.022018+00:00",
+      "checkedAt": "2026-12-06T12:35:29.091997+00:00",
       "reasons": [
-        "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
+        "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
     },
     {
       "slug": "seyi-vibez",
       "name": "Seyi Vibez",
-      "daily": 2833940,
-      "total": 2170251401,
+      "daily": 2772429,
+      "total": 2192287962,
       "sourceUrl": "https://kworb.net/spotify/artist/4zmZ8lVLzGc84S4v2B1rLx_songs.html",
-      "checkedAt": "2026-11-28T08:32:09.022018+00:00",
+      "checkedAt": "2026-12-06T12:35:29.091997+00:00",
       "reasons": [
         "Requested manual check: no automatic ratio inconsistency found"
+      ]
+    },
+    {
+      "slug": "moliy",
+      "name": "MOLIY",
+      "daily": 1106960,
+      "total": 2063850032,
+      "sourceUrl": "https://kworb.net/spotify/artist/2hVWBpjLW4Q7fboYz2pVYK_songs.html",
+      "checkedAt": "2026-12-06T12:35:29.091997+00:00",
+      "reasons": [
+        "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
     },
     {
@@ -31,7 +42,7 @@
       "daily": 387048,
       "total": 760174931,
       "sourceUrl": "https://kworb.net/spotify/artist/1hNaHKp2Za5YdOAG0WnRbc_songs.html",
-      "checkedAt": "2026-11-28T08:32:09.022018+00:00",
+      "checkedAt": "2026-12-06T12:35:29.091997+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -39,21 +50,10 @@
     {
       "slug": "amaarae",
       "name": "Amaarae",
-      "daily": 778171,
-      "total": 2047770125,
+      "daily": 715508,
+      "total": 2054151640,
       "sourceUrl": "https://kworb.net/spotify/artist/21UPYSRWFKwtqvSAnFnSvS_songs.html",
-      "checkedAt": "2026-11-28T08:32:09.022018+00:00",
-      "reasons": [
-        "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
-      ]
-    },
-    {
-      "slug": "oxlade",
-      "name": "Oxlade",
-      "daily": 429135,
-      "total": 1008414052,
-      "sourceUrl": "https://kworb.net/spotify/artist/3WTrdbZU99dgTtt3ZkyamT_songs.html",
-      "checkedAt": "2026-11-28T08:32:09.022018+00:00",
+      "checkedAt": "2026-12-06T12:35:29.091997+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
@@ -61,21 +61,32 @@
     {
       "slug": "adekunle-gold",
       "name": "Adekunle Gold",
-      "daily": 539217,
-      "total": 916870655,
+      "daily": 509758,
+      "total": 913823220,
       "sourceUrl": "https://kworb.net/spotify/artist/2IK173RXLiCSQ8fhDlAb3s_songs.html",
-      "checkedAt": "2026-11-28T08:32:09.022018+00:00",
+      "checkedAt": "2026-12-06T12:35:29.091997+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
     },
     {
+      "slug": "oxlade",
+      "name": "Oxlade",
+      "daily": 413059,
+      "total": 1012574648,
+      "sourceUrl": "https://kworb.net/spotify/artist/3WTrdbZU99dgTtt3ZkyamT_songs.html",
+      "checkedAt": "2026-12-06T12:35:29.091997+00:00",
+      "reasons": [
+        "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
+      ]
+    },
+    {
       "slug": "king-promise",
       "name": "King Promise",
-      "daily": 197884,
-      "total": 501252464,
+      "daily": 193527,
+      "total": 507740126,
       "sourceUrl": "https://kworb.net/spotify/artist/4tIKaxUmpXzshok2yCnwdf_songs.html",
-      "checkedAt": "2026-11-28T08:32:09.022018+00:00",
+      "checkedAt": "2026-12-06T12:35:29.091997+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -86,7 +97,7 @@
       "daily": 348022,
       "total": 304921946,
       "sourceUrl": "https://kworb.net/spotify/artist/2GJMSZ7M3D0KyyKRhYgWju_songs.html",
-      "checkedAt": "2026-11-28T08:32:09.022018+00:00",
+      "checkedAt": "2026-12-06T12:35:29.091997+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -94,10 +105,10 @@
     {
       "slug": "diamond-platnumz",
       "name": "Diamond Platnumz",
-      "daily": 201067,
-      "total": 342439961,
+      "daily": 229582,
+      "total": 340965848,
       "sourceUrl": "https://kworb.net/spotify/artist/3cAisWS37sGCCtRgWfvrod_songs.html",
-      "checkedAt": "2026-11-28T08:32:09.022018+00:00",
+      "checkedAt": "2026-12-06T12:35:29.091997+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -108,7 +119,7 @@
       "daily": 208984,
       "total": 572619446,
       "sourceUrl": "https://kworb.net/spotify/artist/6IhG3Yxm3UW98jhyBvrIut_songs.html",
-      "checkedAt": "2026-11-28T08:32:09.022018+00:00",
+      "checkedAt": "2026-12-06T12:35:29.091997+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]

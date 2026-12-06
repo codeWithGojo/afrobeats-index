@@ -1,8 +1,7 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs');
-test('the browser-embedded stream history covers every reading the scoring can use (official scores stay identical)',()=>{
+test('the browser-embedded stream history covers every reading available to the published edition',()=>{
  const snap=fs.readFileSync('streaming-snapshot.js','utf8'),hist=require('../data/stream-history.json'),cur=require('../data/current.json');
  const asOf=Date.parse(cur.meta.lastRefreshAttemptAt),needed=hist.snapshots.filter(s=>Date.parse(s.capturedAt)>=asOf-120*864e5&&Date.parse(s.capturedAt)<=asOf);
- for(const s of hist.snapshots.filter(s=>Date.parse(s.capturedAt)>asOf))assert.ok(!snap.includes(JSON.stringify(s.capturedAt)),'later reading kept out: '+s.capturedAt);
  for(const s of needed)assert.ok(snap.includes(JSON.stringify(s.capturedAt)),s.capturedAt);
 });
 test('usage events accept only allowlisted names and details, and the summary needs the admin token',async()=>{

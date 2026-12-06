@@ -8,6 +8,8 @@ c.window.AfriStreaming=require('../streaming-model.js');
 vm.runInContext(fs.readFileSync('certification-refresh-2026-11-09.js','utf8'),c);
 vm.runInContext(fs.readFileSync('certification-refresh-2026-11-28.js','utf8'),c);
 vm.runInContext(fs.readFileSync('award-refresh-2026-11-28.js','utf8'),c);
+vm.runInContext(fs.readFileSync('certification-refresh-2026-12-02.js','utf8'),c);
+vm.runInContext(fs.readFileSync('award-refresh-2026-12-02.js','utf8'),c);
 vm.runInContext(fs.readFileSync('streaming-snapshot.js','utf8'),c);
 const date=state.artists.map(a=>a.statsLastUpdatedAt).filter(Boolean).sort().at(-1);
 // Derived artifact only: source remains the existing artist database.

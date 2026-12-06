@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afri Index//Upcoming Releases//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:vvno3uhflaqdr3ttjmijorhueg@afrobeats-index.vercel.app
+DTSTAMP:20261202T143439Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Don Toliver — Nitrous
+DESCRIPTION:Scheduled album release listed in Release-Cal. Dates may change
+ .\nDon Toliver will be dropping his sixth studio album titled “NITROUS
+ ” on December 4.
+URL:https://afrobeats-index.vercel.app/upcoming
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Don Toliver — Nitrous is scheduled for tomorrow.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

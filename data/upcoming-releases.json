@@ -2,6 +2,39 @@
   "version": 1,
   "source": "Release-Cal",
   "timezone": "Africa/Lagos",
-  "checkedAt": "2026-11-29T08:47:06.317Z",
-  "releases": []
+  "checkedAt": "2026-12-02T14:34:39.609Z",
+  "releases": [
+    {
+      "id": "9c7huqi9c98a5d4ts87qpvkpjo",
+      "artist": "Boj",
+      "title": "Comfort Zone",
+      "type": "EP",
+      "date": "2026-12-04",
+      "note": "Boj will be dropping his new EP titled “Comfort Zone” on December 4. It will include features from Projexx, Kunmie, NO11, Scottyolorin, Egertton &amp; Ema Onigah."
+    },
+    {
+      "id": "vvno3uhflaqdr3ttjmijorhueg",
+      "artist": "Don Toliver",
+      "title": "Nitrous",
+      "type": "Album",
+      "date": "2026-12-04",
+      "note": "Don Toliver will be dropping his sixth studio album titled “NITROUS” on December 4."
+    },
+    {
+      "id": "49hp9dgpuigon9t0i36p06ch58",
+      "artist": "Zinoleesky",
+      "title": "Euphoria",
+      "type": "EP",
+      "date": "2026-12-04",
+      "note": "Zinoleeeky will be dropping his new EP titled “Euphoria” on December 4. The EP will include features from Adekunle Gold, Kizz Daniel &amp; Qing Madi."
+    },
+    {
+      "id": "cnrqpc6u57dlqribo73o58q20s",
+      "artist": "Mayorkun",
+      "title": "Long Live, the Mayor!",
+      "type": "EP",
+      "date": "2026-12-18",
+      "note": "Mayorkun will be dropping his new EP \"Long Live, The Mayor!\" on December 18. The EP will include the lead singles \"Kaluba\" and \"Home Training\"."
+    }
+  ]
 }

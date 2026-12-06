@@ -19,6 +19,7 @@ for(const file of fs.readdirSync('.').filter(x=>x.endsWith('.html'))){
  }
  if(!html.includes('href="/publication-visuals.css"'))html=html.replace('</head>','<link rel="stylesheet" href="/publication-visuals.css"></head>');
  if(!html.includes('src="/publication-motion.js"'))html=html.replace('</head>','<script src="/publication-motion.js" defer></script></head>');
+ if(html.includes('class="hero-artists"')&&!html.includes('src="/assets/podium-motion.js"'))html=html.replace('</head>','<script src="/assets/podium-motion.js" defer></script></head>');
  if(file==='discussion.html')html=replace(html,'discuss',discussion());
  if(file==='artists.html'){
   const section=element(html,'artists');

@@ -1,0 +1,24 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afri Index//Upcoming Releases//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:49hp9dgpuigon9t0i36p06ch58@afrobeats-index.vercel.app
+DTSTAMP:20261202T143439Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+SUMMARY:Zinoleesky — Euphoria
+DESCRIPTION:Scheduled ep release listed in Release-Cal. Dates may change.\n
+ Zinoleeeky will be dropping his new EP titled “Euphoria” on December 4
+ . The EP will include features from Adekunle Gold\, Kizz Daniel &amp\; Qin
+ g Madi.
+URL:https://afrobeats-index.vercel.app/upcoming
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Zinoleesky — Euphoria is scheduled for tomorrow.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

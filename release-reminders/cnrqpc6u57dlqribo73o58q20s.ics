@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Afri Index//Upcoming Releases//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cnrqpc6u57dlqribo73o58q20s@afrobeats-index.vercel.app
+DTSTAMP:20261202T143439Z
+DTSTART;VALUE=DATE:20261218
+DTEND;VALUE=DATE:20261219
+SUMMARY:Mayorkun — Long Live\, the Mayor!
+DESCRIPTION:Scheduled ep release listed in Release-Cal. Dates may change.\n
+ Mayorkun will be dropping his new EP "Long Live\, The Mayor!" on December 
+ 18. The EP will include the lead singles "Kaluba" and "Home Training".
+URL:https://afrobeats-index.vercel.app/upcoming
+TRANSP:TRANSPARENT
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:Mayorkun — Long Live\, the Mayor! is scheduled for tomorrow.
+END:VALARM
+END:VEVENT
+END:VCALENDAR

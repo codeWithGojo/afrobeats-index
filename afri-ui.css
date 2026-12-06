@@ -46,6 +46,9 @@ html[data-theme=light] .afri-spark{color:#536600}
  html:not(.lite) #orbit-title{background-image:linear-gradient(100deg,var(--af-text) 0%,var(--af-text) 38%,var(--grad-a) 55%,var(--af-text) 72%,var(--af-text) 100%)!important}
 }
 @keyframes type-flow{to{background-position:-220% 0}}
+/* Keep the oversized homepage headline legible: its wide two-line box made the clipped
+   moving gradient paint outside the glyph area in Chrome, leaving the title invisible. */
+html:not(.lite) #orbit-title{background:none!important;background-clip:border-box!important;-webkit-background-clip:border-box!important;-webkit-text-fill-color:var(--af-text)!important;color:var(--af-text)!important;animation:none!important}
 
 /* Variable weight: headings gain weight on hover. */
 main :is(h2,.ranking-page-head h1){transition:font-weight var(--ui-fast) var(--ui-ease)}
