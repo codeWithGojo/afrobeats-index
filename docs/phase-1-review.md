@@ -15,12 +15,12 @@ These are heuristics, not findings of false data. Source corrections, changing c
 
 | Artist | Daily Spotify | Total Spotify | Reason |
 |---|---:|---:|---|
-| Wizkid | 6,256,745 | 11,643,074,095 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| Seyi Vibez | 2,772,429 | 2,192,287,962 | Requested manual check: no automatic ratio inconsistency found |
+| Wizkid | 6,065,086 | 11,649,005,473 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
+| Seyi Vibez | 3,030,633 | 2,204,496,646 | Requested manual check: no automatic ratio inconsistency found |
+| Tiwa Savage | 373,598 | 743,689,841 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | MOLIY | 1,106,960 | 2,063,850,032 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| Tiwa Savage | 387,048 | 760,174,931 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
-| Amaarae | 715,508 | 2,054,151,640 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
 | Adekunle Gold | 509,758 | 913,823,220 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
+| Amaarae | 715,508 | 2,054,151,640 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
 | Oxlade | 413,059 | 1,012,574,648 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
 | King Promise | 193,527 | 507,740,126 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Focalistic | 348,022 | 304,921,946 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
