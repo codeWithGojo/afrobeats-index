@@ -4,6 +4,7 @@ const read=name=>JSON.parse(fs.readFileSync(`data/${name}.json`,'utf8'));
 const sources=read('releases-2026-sources'),songs=read('nigeria-top100'),albums=read('nigeria-albums-top100'),upcoming=read('upcoming-releases'),news=read('editorial-news');
 const dateKey=value=>new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Lagos',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(value));
 const today=dateKey(new Date());
+const isToday=value=>Boolean(value)&&dateKey(value)===today;
 if(dateKey(sources.checked_at)!==today||sources.artists.length!==50)throw Error('A complete source check from today is required before dating a new edition.');
 const ledgers=sources.artists.flatMap(a=>['songs','albums'].map(kind=>a[kind]));
 const fresh=ledgers.filter(x=>x.status!=='retained_last_good'&&x.rows.length&&x.source_date);
@@ -21,11 +22,11 @@ const edition={
     turntableAlbums:{checkedAt:albums.checkedAt,status:'checked',weekStart:albums.weekStart,weekEnd:albums.weekEnd,sourceUrl:albums.sourceUrl},
     upcoming:{checkedAt:upcoming.checkedAt,status:'checked',count:upcoming.releases.length},
     news:{checkedAt:news.checkedAt,status:'checked',latestArticle:news.items.map(x=>x.date).sort().at(-1)},
-    turntableCategories:{checkedAt:categories.map(c=>c.checkedAt).sort().at(-1),status:'checked',categories:categories.length,note:'Each category preserves its own publisher period; year-end and TV charts remain archives.'},
+    turntableCategories:{checkedAt:categories.map(c=>c.checkedAt).sort().at(-1),status:categories.length&&categories.every(c=>isToday(c.checkedAt))?'checked':'retained_last_good',categories:categories.length,note:'Each category preserves its own publisher period; year-end and TV charts remain archives.'},
     releaseIdentities:{checkedAt:identities.checkedAt,status:Object.values(identities.artists).every(a=>a.status==='refreshed')?'refreshed':'partial',artists:Object.values(identities.artists).filter(a=>a.status==='refreshed').length},
     awardsCalendar:{checkedAt:awards.checkedAt,status:'checked',seasons:awards.seasons.length},
-    biographies:{checkedAt:today,status:'partial',rechecked:bios.filter(a=>a.evidence?.biography?.checked_at===today).length,note:'Unavailable or ambiguous biographies retain their previous evidence dates.'},
-    certifications:{checkedAt:current.meta.certificationsLastAttemptAt||current.meta.certificationsCheckedAt||null,status:'partial',note:'TurnTable, RIAA Most Recent, and Music Canada registers checked on 2 December. TurnTable still lists 6 February as its latest certification date; the displayed RIAA rows were current through 1 December; Music Canada matches remain dated 19–23 November. BPI and SNEP retain their 28 November check dates. Publisher certification dates remain separate from check dates.'},
+    biographies:{checkedAt:bios.map(a=>a.evidence?.biography?.checked_at).filter(Boolean).sort().at(-1)||null,status:bios.some(a=>a.evidence?.biography?.checked_at===today)?'partial':'retained_last_good',rechecked:bios.filter(a=>a.evidence?.biography?.checked_at===today).length,note:'Unavailable or ambiguous biographies retain their previous evidence dates.'},
+    certifications:{checkedAt:current.meta.certificationsLastAttemptAt||current.meta.certificationsCheckedAt||null,status:'partial',note:'TurnTable and Music Canada were rechecked on 14 December; their published certification dates remain separate from the check date. RIAA could not be revalidated during this refresh, BPI remains unavailable, and SNEP retains its 28 November check date.'},
     discovery:{checkedAt:read('watch-artists').updatedAt,status:'reviewed',note:'The FADER source rechecked; discovery order is retained and unresolved profiles stay marked.'},
     editorial:{status:'retained',note:'All-Time placements, locked editorial contributions, historical award results and financial estimates retain their original evidence dates. New certification checks are described separately.'}
   }

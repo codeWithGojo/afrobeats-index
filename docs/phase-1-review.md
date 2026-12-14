@@ -6,6 +6,7 @@ Dates come from source snapshots, or a content hash change for editorial section
 
 ## Older than 14 days
 - Net Worth: 24 Aug 2026 (source snapshot)
+- Discussion: 28 Nov 2026 (content revision)
 - Artists to Watch: 9 Nov 2026 (directory revision)
 - Newsletter: 25 Oct 2026 (source snapshot)
 - Receipt newsletter: 25 Oct 2026 (source snapshot)
@@ -15,15 +16,14 @@ These are heuristics, not findings of false data. Source corrections, changing c
 
 | Artist | Daily Spotify | Total Spotify | Reason |
 |---|---:|---:|---|
-| Wizkid | 6,065,086 | 11,649,005,473 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| Seyi Vibez | 3,030,633 | 2,204,496,646 | Requested manual check: no automatic ratio inconsistency found |
-| Tiwa Savage | 373,598 | 743,689,841 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
+| Wizkid | 6,415,438 | 11,691,400,168 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
+| Seyi Vibez | 2,980,031 | 2,216,076,351 | Requested manual check: no automatic ratio inconsistency found |
 | MOLIY | 1,106,960 | 2,063,850,032 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| Adekunle Gold | 509,758 | 913,823,220 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
-| Amaarae | 715,508 | 2,054,151,640 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| Oxlade | 413,059 | 1,012,574,648 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| King Promise | 193,527 | 507,740,126 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
+| Adekunle Gold | 557,614 | 934,351,179 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
+| Tiwa Savage | 373,598 | 743,689,841 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Focalistic | 348,022 | 304,921,946 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
+| Chike | 236,119 | 420,898,890 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
+| King Promise | 193,527 | 507,740,126 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Diamond Platnumz | 229,582 | 340,965,848 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Tekno | 208,984 | 572,619,446 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 

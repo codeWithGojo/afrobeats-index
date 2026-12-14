@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-07T19:01:45.205Z",
+  "updatedAt": "2026-12-14T16:58:50.088Z",
   "timezone": "Africa/Lagos",
   "scope": "Edition update. Source observation dates and official chart periods remain separate.",
   "datasets": {
     "streaming": {
-      "checkedAt": "2026-12-07T18:54:51.635599+00:00",
+      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
       "status": "refreshed",
       "artists": 50,
       "ledgersRefreshed": 100,
       "ledgersRetained": 0,
       "sourceStart": "2026-09-28",
-      "sourceEnd": "2026-12-06"
+      "sourceEnd": "2026-12-13"
     },
     "turntableSongs": {
-      "checkedAt": "2026-12-07T18:54:51.194563+00:00",
+      "checkedAt": "2026-12-14T16:51:20.804716+00:00",
       "status": "checked",
-      "weekStart": "2026-11-20",
-      "weekEnd": "2026-11-26",
+      "weekStart": "2026-11-27",
+      "weekEnd": "2026-12-03",
       "sourceUrl": "https://www.turntablecharts.com/charts/1"
     },
     "turntableAlbums": {
-      "checkedAt": "2026-12-07T18:54:51.566724+00:00",
+      "checkedAt": "2026-12-14T16:51:21.960795+00:00",
       "status": "checked",
-      "weekStart": "2026-11-13",
-      "weekEnd": "2026-11-19",
+      "weekStart": "2026-11-20",
+      "weekEnd": "2026-11-26",
       "sourceUrl": "https://www.turntablecharts.com/charts/2"
     },
     "upcoming": {
@@ -38,12 +38,12 @@
     },
     "turntableCategories": {
       "checkedAt": "2026-12-07T19:00:52.101561+00:00",
-      "status": "checked",
+      "status": "retained_last_good",
       "categories": 11,
       "note": "Each category preserves its own publisher period; year-end and TV charts remain archives."
     },
     "releaseIdentities": {
-      "checkedAt": "2026-12-07T18:57:46.050787+00:00",
+      "checkedAt": "2026-12-14T16:51:23.791066+00:00",
       "status": "refreshed",
       "artists": 50
     },
@@ -54,14 +54,14 @@
     },
     "biographies": {
       "checkedAt": "2026-12-07",
-      "status": "partial",
-      "rechecked": 42,
+      "status": "retained_last_good",
+      "rechecked": 0,
       "note": "Unavailable or ambiguous biographies retain their previous evidence dates."
     },
     "certifications": {
-      "checkedAt": "2026-12-02T14:44:29.000Z",
+      "checkedAt": "2026-12-14T16:50:54.000Z",
       "status": "partial",
-      "note": "TurnTable, RIAA Most Recent, and Music Canada registers checked on 2 December. TurnTable still lists 6 February as its latest certification date; the displayed RIAA rows were current through 1 December; Music Canada matches remain dated 19–23 November. BPI and SNEP retain their 28 November check dates. Publisher certification dates remain separate from check dates."
+      "note": "TurnTable and Music Canada were rechecked on 14 December; their published certification dates remain separate from the check date. RIAA could not be revalidated during this refresh, BPI remains unavailable, and SNEP retains its 28 November check date."
     },
     "discovery": {
       "checkedAt": "2026-11-09",
