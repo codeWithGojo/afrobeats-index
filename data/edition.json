@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-14T16:58:50.088Z",
+  "updatedAt": "2026-12-15T01:18:06.622Z",
   "timezone": "Africa/Lagos",
   "scope": "Edition update. Source observation dates and official chart periods remain separate.",
   "datasets": {
     "streaming": {
-      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
+      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
       "status": "refreshed",
       "artists": 50,
       "ledgersRefreshed": 100,
@@ -13,14 +13,14 @@
       "sourceEnd": "2026-12-13"
     },
     "turntableSongs": {
-      "checkedAt": "2026-12-14T16:51:20.804716+00:00",
+      "checkedAt": "2026-12-15T01:10:46.799934+00:00",
       "status": "checked",
       "weekStart": "2026-11-27",
       "weekEnd": "2026-12-03",
       "sourceUrl": "https://www.turntablecharts.com/charts/1"
     },
     "turntableAlbums": {
-      "checkedAt": "2026-12-14T16:51:21.960795+00:00",
+      "checkedAt": "2026-12-15T01:10:46.996425+00:00",
       "status": "checked",
       "weekStart": "2026-11-20",
       "weekEnd": "2026-11-26",
@@ -37,13 +37,13 @@
       "latestArticle": "2026-11-30"
     },
     "turntableCategories": {
-      "checkedAt": "2026-12-07T19:00:52.101561+00:00",
-      "status": "retained_last_good",
+      "checkedAt": "2026-12-15T01:16:51.923830+00:00",
+      "status": "checked",
       "categories": 11,
       "note": "Each category preserves its own publisher period; year-end and TV charts remain archives."
     },
     "releaseIdentities": {
-      "checkedAt": "2026-12-14T16:51:23.791066+00:00",
+      "checkedAt": "2026-12-15T01:13:40.940799+00:00",
       "status": "refreshed",
       "artists": 50
     },
@@ -53,9 +53,9 @@
       "seasons": 3
     },
     "biographies": {
-      "checkedAt": "2026-12-07",
-      "status": "retained_last_good",
-      "rechecked": 0,
+      "checkedAt": "2026-12-15",
+      "status": "partial",
+      "rechecked": 42,
       "note": "Unavailable or ambiguous biographies retain their previous evidence dates."
     },
     "certifications": {

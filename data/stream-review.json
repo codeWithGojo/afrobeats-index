@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-14T16:58:57.917Z",
-  "snapshot": "2026-12-14T16:51:22.224878+00:00",
+  "generatedAt": "2026-12-15T01:18:10.921Z",
+  "snapshot": "2026-12-15T01:10:47.111405+00:00",
   "policy": "Review flags only; no stream values or scores corrected. Comparing snapshots may expose changed coverage rather than errors.",
   "artists": [
     {
@@ -9,7 +9,7 @@
       "daily": 6415438,
       "total": 11691400168,
       "sourceUrl": "https://kworb.net/spotify/artist/3tVQdUvClmAT7URs9V3rsp_songs.html",
-      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
+      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
@@ -20,7 +20,7 @@
       "daily": 2980031,
       "total": 2216076351,
       "sourceUrl": "https://kworb.net/spotify/artist/4zmZ8lVLzGc84S4v2B1rLx_songs.html",
-      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
+      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
       "reasons": [
         "Requested manual check: no automatic ratio inconsistency found"
       ]
@@ -31,7 +31,7 @@
       "daily": 1106960,
       "total": 2063850032,
       "sourceUrl": "https://kworb.net/spotify/artist/2hVWBpjLW4Q7fboYz2pVYK_songs.html",
-      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
+      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
@@ -42,7 +42,7 @@
       "daily": 557614,
       "total": 934351179,
       "sourceUrl": "https://kworb.net/spotify/artist/2IK173RXLiCSQ8fhDlAb3s_songs.html",
-      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
+      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
@@ -53,7 +53,7 @@
       "daily": 373598,
       "total": 743689841,
       "sourceUrl": "https://kworb.net/spotify/artist/1hNaHKp2Za5YdOAG0WnRbc_songs.html",
-      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
+      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -64,7 +64,7 @@
       "daily": 348022,
       "total": 304921946,
       "sourceUrl": "https://kworb.net/spotify/artist/2GJMSZ7M3D0KyyKRhYgWju_songs.html",
-      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
+      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -75,9 +75,20 @@
       "daily": 236119,
       "total": 420898890,
       "sourceUrl": "https://kworb.net/spotify/artist/6zK1M4TcabpLQMNmmG2P0Q_songs.html",
-      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
+      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
+      ]
+    },
+    {
+      "slug": "diamond-platnumz",
+      "name": "Diamond Platnumz",
+      "daily": 242206,
+      "total": 344512409,
+      "sourceUrl": "https://kworb.net/spotify/artist/3cAisWS37sGCCtRgWfvrod_songs.html",
+      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
+      "reasons": [
+        "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
     },
     {
@@ -86,18 +97,7 @@
       "daily": 193527,
       "total": 507740126,
       "sourceUrl": "https://kworb.net/spotify/artist/4tIKaxUmpXzshok2yCnwdf_songs.html",
-      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
-      "reasons": [
-        "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
-      ]
-    },
-    {
-      "slug": "diamond-platnumz",
-      "name": "Diamond Platnumz",
-      "daily": 229582,
-      "total": 340965848,
-      "sourceUrl": "https://kworb.net/spotify/artist/3cAisWS37sGCCtRgWfvrod_songs.html",
-      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
+      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -105,10 +105,10 @@
     {
       "slug": "tekno",
       "name": "Tekno",
-      "daily": 208984,
-      "total": 572619446,
+      "daily": 228469,
+      "total": 579287589,
       "sourceUrl": "https://kworb.net/spotify/artist/6IhG3Yxm3UW98jhyBvrIut_songs.html",
-      "checkedAt": "2026-12-14T16:51:22.224878+00:00",
+      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]

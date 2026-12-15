@@ -1,6 +1,6 @@
 {
  "note": "Current 100 extension candidates. Collected by scripts/research/collect-extension.py. Editors complete bio, bioSource, editorialScore (0-100), reviewedAt, image (webp) and imageCredit; until then the artist ranks as provisional.",
- "checkedAt": "2026-12-14T16:55:02+00:00",
+ "checkedAt": "2026-12-15T01:16:58+00:00",
  "pool": [
   {
    "chart": "NG",
@@ -29,7 +29,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/DJ_Zinhle",
     "description": "South African DJ and producer",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Zinhle%20dj.jpg",
    "image": null,
@@ -70,7 +70,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Young_Stunna",
     "description": "South African singer",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -111,7 +111,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Sjava",
     "description": "South African singer, rapper and actor",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -152,7 +152,7 @@
     "wikipedia": null,
     "description": null,
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -193,7 +193,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Zinoleesky",
     "description": "Nigerian singer-songwriter and rapper",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -234,7 +234,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/DJ_Maphorisa",
     "description": "South African record producer, DJ, musician",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -282,7 +282,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Tyler_ICU",
     "description": "South African record producer",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -323,7 +323,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Mayorkun",
     "description": "Nigerian Singer, Songwriter and pianist",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Mayorkun%20Photo.jpeg",
    "image": null,
@@ -364,7 +364,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Lwah_Ndlunkulu",
     "description": "musical artist",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -405,7 +405,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Boohle",
     "description": "South African singer",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -446,7 +446,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Zaylevelten",
     "description": "Nigerian singer (born 2003)",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -487,7 +487,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Dlala_Thukzin",
     "description": "South African Dance Music Producer",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -528,7 +528,7 @@
     "wikipedia": null,
     "description": "Singer",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -569,7 +569,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Kabza_de_Small",
     "description": "South African producer and DJ (born 1992)",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -617,7 +617,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Nkosazana_Daughter",
     "description": "Musical artist",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Nkosazana%20Daughter%20at%20SXSW%202025%2002.jpg",
    "image": null,
@@ -658,7 +658,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Qing_Madi",
     "description": "Nigerian singer, songwriter and dancer",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -679,10 +679,10 @@
    ],
    "streams": {
     "url": "https://kworb.net/spotify/artist/0ZvsEkINadmEV4qzS4ollh_songs.html",
-    "source_date": "2026-11-25",
-    "total": 304790393,
-    "daily": 296825,
-    "count": 51
+    "source_date": "2026-12-13",
+    "total": 311506057,
+    "daily": 295106,
+    "count": 53
    },
    "addedAt": "2026-12-14"
   },
@@ -700,7 +700,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Zee_Nxumalo",
     "description": "Swati-South African singer and songwriter",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -741,7 +741,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Nothando_Hlophe",
     "description": "Swazi gospel singer",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -782,7 +782,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Simmy",
     "description": "South African singer-songwriter",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Simmy.png",
    "image": null,
@@ -823,7 +823,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/DJ_Snake",
     "description": "French record producer (born 1986)",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/DJS-Presskit05%20%28cropped%29.jpg",
    "image": null,
@@ -864,7 +864,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Msaki",
     "description": "South African singer and songwriter",
     "match": "name",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -905,7 +905,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/TxC",
     "description": "South African DJ and record production duo",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -946,7 +946,7 @@
     "wikipedia": null,
     "description": "South African musician",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -987,7 +987,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/D%27banj",
     "description": "Nigerian singer",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/D%27banjawards.jpg",
    "image": "/artists/d-banj.jpg",
@@ -1023,7 +1023,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Yemi_Alade",
     "description": "Nigerian singer and songwriter",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Yemi%20Alade%20studio%20portrait.jpg",
    "image": "yemialade.jpg",
@@ -1059,7 +1059,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Sarkodie_(rapper)",
     "description": "Ghanaian rapper, songwriter, and entrepreneur (born 1985)",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Sarkodie-1%20%28cropped%29.jpg",
    "image": "/artists/sarkodie.jpg",
@@ -1095,7 +1095,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/KiDi",
     "description": "Ghanaian musician",
     "match": "spotify-id",
-    "checkedAt": "2026-12-14T16:55:02+00:00"
+    "checkedAt": "2026-12-15T01:16:58+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Kidi%20at%203%20Music%20Awards%2022%2045.jpg",
    "image": "/artists/kidi.jpg",

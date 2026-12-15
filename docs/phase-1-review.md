@@ -23,8 +23,8 @@ These are heuristics, not findings of false data. Source corrections, changing c
 | Tiwa Savage | 373,598 | 743,689,841 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Focalistic | 348,022 | 304,921,946 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Chike | 236,119 | 420,898,890 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
+| Diamond Platnumz | 242,206 | 344,512,409 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | King Promise | 193,527 | 507,740,126 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
-| Diamond Platnumz | 229,582 | 340,965,848 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
-| Tekno | 208,984 | 572,619,446 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
+| Tekno | 228,469 | 579,287,589 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 
 Raw source links and dates: data/stream-review.json.
