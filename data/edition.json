@@ -1,29 +1,29 @@
 {
-  "updatedAt": "2026-12-15T01:18:06.622Z",
+  "updatedAt": "2026-12-21T14:52:01.385Z",
   "timezone": "Africa/Lagos",
   "scope": "Edition update. Source observation dates and official chart periods remain separate.",
   "datasets": {
     "streaming": {
-      "checkedAt": "2026-12-15T01:10:47.111405+00:00",
+      "checkedAt": "2026-12-21T14:44:51.673076+00:00",
       "status": "refreshed",
       "artists": 50,
       "ledgersRefreshed": 100,
       "ledgersRetained": 0,
       "sourceStart": "2026-09-28",
-      "sourceEnd": "2026-12-13"
+      "sourceEnd": "2026-12-20"
     },
     "turntableSongs": {
-      "checkedAt": "2026-12-15T01:10:46.799934+00:00",
+      "checkedAt": "2026-12-21T14:44:50.764242+00:00",
       "status": "checked",
-      "weekStart": "2026-11-27",
-      "weekEnd": "2026-12-03",
+      "weekStart": "2026-12-04",
+      "weekEnd": "2026-12-10",
       "sourceUrl": "https://www.turntablecharts.com/charts/1"
     },
     "turntableAlbums": {
-      "checkedAt": "2026-12-15T01:10:46.996425+00:00",
+      "checkedAt": "2026-12-21T14:44:51.527159+00:00",
       "status": "checked",
-      "weekStart": "2026-11-20",
-      "weekEnd": "2026-11-26",
+      "weekStart": "2026-11-27",
+      "weekEnd": "2026-12-03",
       "sourceUrl": "https://www.turntablecharts.com/charts/2"
     },
     "upcoming": {
@@ -37,13 +37,13 @@
       "latestArticle": "2026-11-30"
     },
     "turntableCategories": {
-      "checkedAt": "2026-12-15T01:16:51.923830+00:00",
+      "checkedAt": "2026-12-21T14:50:51.795906+00:00",
       "status": "checked",
       "categories": 11,
       "note": "Each category preserves its own publisher period; year-end and TV charts remain archives."
     },
     "releaseIdentities": {
-      "checkedAt": "2026-12-15T01:13:40.940799+00:00",
+      "checkedAt": "2026-12-21T14:47:45.806994+00:00",
       "status": "refreshed",
       "artists": 50
     },
@@ -53,7 +53,7 @@
       "seasons": 3
     },
     "biographies": {
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-21",
       "status": "partial",
       "rechecked": 42,
       "note": "Unavailable or ambiguous biographies retain their previous evidence dates."

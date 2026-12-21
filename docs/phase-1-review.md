@@ -10,16 +10,16 @@ Dates come from source snapshots, or a content hash change for editorial section
 - Artists to Watch: 9 Nov 2026 (directory revision)
 - Newsletter: 25 Oct 2026 (source snapshot)
 - Receipt newsletter: 25 Oct 2026 (source snapshot)
+- news: 2 Dec 2026 (source snapshot)
 
 ## Stream figures to verify
 These are heuristics, not findings of false data. Source corrections, changing coverage and release spikes can explain flags.
 
 | Artist | Daily Spotify | Total Spotify | Reason |
 |---|---:|---:|---|
-| Wizkid | 6,415,438 | 11,691,400,168 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| Seyi Vibez | 2,980,031 | 2,216,076,351 | Requested manual check: no automatic ratio inconsistency found |
-| MOLIY | 1,106,960 | 2,063,850,032 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| Adekunle Gold | 557,614 | 934,351,179 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
+| Wizkid | 6,011,005 | 11,732,340,360 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
+| Seyi Vibez | 4,167,734 | 2,253,481,570 | Requested manual check: no automatic ratio inconsistency found |
+| MOLIY | 1,082,334 | 2,076,134,093 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
 | Tiwa Savage | 373,598 | 743,689,841 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Focalistic | 348,022 | 304,921,946 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Chike | 236,119 | 420,898,890 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
