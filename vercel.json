@@ -63,6 +63,10 @@
       "destination": "/api/view?path=current/:artist"
     },
     {
+      "source": "/current/:artist/:release",
+      "destination": "/api/view?path=current/:artist/:release"
+    },
+    {
       "source": "/quiz/:artist",
       "destination": "/api/quiz-page?artist=:artist"
     },

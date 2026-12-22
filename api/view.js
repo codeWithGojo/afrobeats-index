@@ -31,12 +31,21 @@ module.exports=async(req,res)=>{
    const list=await db(`receipts?id=eq.${id}&public=eq.true&select=id,payload,created_at`);if(!list.length){title='Private or unavailable receipt';description='Sign in to view a private receipt.';}else {
    title='Afri Index · Music Receipt';description=`${list[0].payload.artists?.map(a=>a.name).slice(0,5).join(', ')||'African music on repeat'}`;image=origin+`/api/receipt-image?id=${id}`;}
   }else if(type==='current'){
-   const a=data.artists.find(a=>a.slug===id);if(!a)return res.status(404).send('Artist not found');title=`${a.name} · #${a.rank} Current · AFR/INDEX`;description=a.bio||description;image=origin+'/api/card?artist='+a.slug;
+   const a=data.artists.find(a=>a.slug===id);if(!a)return res.status(404).send('Artist not found');
+   const discography=require('../lib/discography.cjs'),record=require('../data/discographies.json').artists[a.slug],discAssets='<link rel="stylesheet" href="/discography.css">',[,,releaseId,...deeper]=route.split('/');
+   if(releaseId!==undefined){
+    const found=deeper.length?null:discography.release(a,record,releaseId);if(!found)return res.status(404).send('Release not found');const r=found.release;
+    title=`${r.title} by ${r.by} · AFR/INDEX`;description=`${r.title} by ${r.by}: ${r.tracks} ${r.tracks===1?'track':'tracks'}, released ${r.date}. Preview it and see the track list.`;image=r.art?r.art.replace(/\/\d+x\d+bb\./,'/600x600bb.'):origin+'/api/card?artist='+a.slug;
+    initial=found.html;history=discAssets+require('../lib/music-playback.cjs').assets;
+    structured=seo.ld({'@context':'https://schema.org','@type':'MusicAlbum',name:r.title,byArtist:{'@type':'MusicGroup',name:r.by},datePublished:r.date,numTracks:r.tracks,url:`${origin}/current/${a.slug}/${r.id}`})+seo.ld(seo.breadcrumbs([['Home','/'],['Current 50','/current'],[a.name,'/current/'+a.slug],[r.title,`/current/${a.slug}/${r.id}`]]));
+   }else{
+   title=`${a.name} · #${a.rank} Current · AFR/INDEX`;description=a.bio||description;image=origin+'/api/card?artist='+a.slug;
    initial=require('../artist-presentation.js').header(a,data);
-   history='<link rel="stylesheet" href="/rank-history.css">'+require('../lib/artist-editions.cjs').history(a,data)+'<script src="/rank-history.js" defer></script>';
+   history='<link rel="stylesheet" href="/rank-history.css">'+require('../lib/artist-editions.cjs').history(a,data)+'<script src="/rank-history.js" defer></script>'+discAssets+discography.section(a,record)+'<script src="/discography.js" defer></script>';
    const boards=[...regionalBoards.definitions.map(b=>({id:b.id,name:b.name,has:x=>regionalBoards.rank(data.artists,b.id).some(r=>r.slug===x.slug)})),...genreBoards.published(data.artists).map(b=>({id:b.id,name:b.name,has:x=>genreBoards.has(x,b)}))];
    initial+=seo.related(a,data,boards);
    structured=seo.ld(seo.artist(a))+seo.ld(seo.breadcrumbs([['Home','/'],['Current 50','/current'],[a.name,'/current/'+a.slug]]));
+   }
   }else if(type==='vs'){
    const slugs=route.split('/').slice(1),pair=slugs.map(slug=>data.artists.find(a=>a.slug===slug));
    if((pair.length<2||pair.length>3)||pair.some(a=>!a))return res.status(404).send('Matchup not found');
