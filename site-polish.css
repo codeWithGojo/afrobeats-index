@@ -50,7 +50,7 @@ body[data-design=premium] .legal-related{margin-top:48px;padding-top:18px;border
 
 @media(max-width:767px){
  .orbit-head .orbit-lede{font-size:13px;margin:-8px auto 14px;padding:0 8px}
- body[data-design=premium] .orbit-head p:first-child{font-size:10px}
+ body[data-design=premium] .orbit-head p:first-child{font-size:11px}
 
  /* Chart movement: names and explanations get the full row width. */
  body[data-design=premium] .movers-items>a{display:grid!important;grid-template-columns:minmax(0,1fr) auto;gap:4px 16px;align-items:start}

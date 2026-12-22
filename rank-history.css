@@ -11,7 +11,7 @@ body[data-design=premium] .rank-peak strong{font-size:34px;line-height:1.1;font-
 .rank-plot line{stroke:var(--af-text);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linecap:round}
 .rank-tick{position:absolute;left:0;right:0;border-top:1px solid var(--af-border)}
 .rank-tick b{position:absolute;right:100%;top:0;margin-right:10px;transform:translateY(-50%);font:500 12px/1 Inter,Arial,sans-serif;font-variant-numeric:tabular-nums;color:var(--af-muted)}
-.rank-gap{position:absolute;top:0;bottom:0;border:1px dashed var(--af-border);border-width:0 1px;background:var(--af-surface)}
+.rank-gap{position:absolute;top:0;bottom:0;border:1px dashed var(--af-border);border-width:0 1px;background:color-mix(in srgb,var(--af-text) 7%,transparent)}
 .rank-point{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--af-text);box-shadow:0 0 0 2px var(--af-bg);pointer-events:none}
 .rank-point.is-selected{z-index:1;width:15px;height:15px;margin:-7.5px 0 0 -7.5px;background:var(--af-accent);box-shadow:0 0 0 2px var(--af-bg),0 0 0 3px var(--af-text)}
 .rank-axis{position:relative;height:34px;margin-top:14px;font-size:12px;color:var(--af-muted)}
@@ -31,18 +31,18 @@ body[data-design=premium] .rank-editions thead th{font-size:12px;color:var(--af-
 body[data-design=premium] .rank-editions .rank-cell{font-weight:600}
 .rank-word{display:none}
 body[data-design=premium] .rank-editions .move-cell:is(.is-none,.is-same,.is-out),body[data-design=premium] .rank-editions .is-out td{color:var(--af-muted);font-weight:400}
-.move-cell.is-up::before{content:"↑ "}.move-cell.is-down::before{content:"↓ "}
+/* The shared table styles add their own cell labels on phones; this table carries its own. */
+body[data-design=premium] .rank-editions td::before{display:none!important;content:none!important}
 body[data-design=premium] .rank-editions .rank-missing td{padding:9px 8px;font-size:13px;color:var(--af-muted);border-bottom-style:dashed}
 @media(max-width:640px){
  .rank-history-head{gap:16px;margin-bottom:22px}
  .rank-plot{height:190px}
  body[data-design=premium] table.rank-editions,.rank-editions tbody,.rank-editions caption{display:block}
  .rank-editions thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
- body[data-design=premium] .rank-editions tr{display:grid;grid-template-columns:auto auto 1fr;gap:3px 6px;padding:12px 0;border-bottom:1px solid var(--af-border)}
+ body[data-design=premium] .rank-editions tr{display:grid;grid-template-columns:auto auto 1fr;gap:3px 14px;padding:12px 0;border-bottom:1px solid var(--af-border)}
  body[data-design=premium] .rank-editions :is(th,td){display:block;padding:0;border:0}
  body[data-design=premium] .rank-editions th[scope=row]{grid-column:1/-1;font-size:13px;color:var(--af-muted)}
  .rank-word{display:inline}
- .rank-editions .rank-edition:not(.is-out) .score-cell::before{content:"· "}
  body[data-design=premium] .rank-editions .move-cell{text-align:right}
  body[data-design=premium] .rank-editions .is-out .score-cell{display:none}
  body[data-design=premium] .rank-editions .is-out .move-cell{grid-column:2/-1}
