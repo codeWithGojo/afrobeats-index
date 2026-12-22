@@ -16,12 +16,13 @@ body[data-design=premium] .disc-status{min-height:20px;margin:14px 0 4px;font-si
 body[data-design=premium] .disc-list{list-style:none;margin:0;padding:0}
 body[data-design=premium] .disc-row{display:grid;grid-template-columns:56px minmax(0,1fr) auto;align-items:center;gap:14px;margin:0;padding:10px 0;border-bottom:1px solid var(--af-border)}
 .disc-row img,.disc-noart{display:block;width:56px;height:56px;border-radius:4px;background:var(--af-surface)}
-body[data-design=premium] .disc-row a{display:block;padding:4px 0;font-size:16px;font-weight:600;line-height:1.35;color:var(--af-text);text-decoration:none;overflow-wrap:anywhere}
+body[data-design=premium] .disc-row a{display:block;padding:10px 0 6px;font-size:16px;font-weight:600;line-height:1.35;color:var(--af-text);text-decoration:none;overflow-wrap:anywhere}
 body[data-design=premium] .disc-row a:hover{text-decoration:underline;text-underline-offset:3px}
 body[data-design=premium] .disc-row :is(small,time){font-size:13px;line-height:1.4;color:var(--af-muted)}
 .disc-row time{white-space:nowrap;font-variant-numeric:tabular-nums}
 body[data-design=premium] .disc-more{display:block;margin:18px 0 0}
-body[data-design=premium] .release-crumb{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 24px;font-size:14px;color:var(--af-muted)}
+body[data-design=premium] .release-crumb{display:flex;align-items:center;padding:0;border:0;flex-wrap:wrap;gap:8px;margin:0 0 24px;font-size:14px;color:var(--af-muted)}
+body[data-design=premium] .release-crumb :is(a,span){display:inline-flex;align-items:center;min-height:44px;margin:0;padding:0;border:0;background:none}
 body[data-design=premium] .release-crumb a{color:var(--af-text)}
 .release-head{display:flex;gap:32px;align-items:flex-end;margin-bottom:44px}
 .release-head>div{min-width:0;flex:1}
@@ -43,5 +44,5 @@ body[data-design=premium] .release-tracks a:hover{text-decoration:underline;text
  .release-head{display:block}.release-head>:is(img,.disc-noart){width:min(60vw,240px);height:auto;aspect-ratio:1;margin-bottom:20px}
  .disc-search{flex:1 1 55%}.disc-sort{flex:1 1 35%}
  body[data-design=premium] .disc-row{grid-template-columns:56px minmax(0,1fr)}
- .disc-row time{grid-column:2;margin-top:-10px}
+ .disc-row time{grid-column:2;margin-top:-4px}
 }

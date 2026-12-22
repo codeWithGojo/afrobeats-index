@@ -132,7 +132,7 @@
   const a=(await accents())?.artists?.[slug];if(!a)return;
   const target=doc.getElementById('current-artist-dialog')?.open?doc.getElementById('current-artist-dialog'):doc.getElementById('studio')||doc.querySelector('main');
   target?.style.setProperty('--artist-accent-dark',a.dark);target?.style.setProperty('--artist-accent-light',a.light);target?.classList.add('has-artist-accent');
-  if(location.pathname.startsWith('/current/')){const h=await history(),ranks=h?.artists?.[slug]?.rank||[],svg=sparkline(ranks);const head=doc.querySelector('#studio h1,main h1');if(svg&&head&&!doc.querySelector('.artist-spark')){head.insertAdjacentHTML('afterend',`<p class="artist-spark">${svg}<small>Published rank, last ${ranks.filter(Number.isFinite).length} editions</small></p>`);}}
+  // Artist pages carry the full rank history chart, so no separate sparkline is added there.
  }
 
  // Blur-up: a 16px placeholder shows behind artist photos until they load.
