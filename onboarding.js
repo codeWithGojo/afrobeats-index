@@ -29,7 +29,7 @@
 
  // Onboarding panel
  let panel=null,started=0,step=0;const picks={artists:[],genres:[],region:null};
- function close(reason){if(!panel)return;if(reason)P.track('onboarding_skip',{step:step+1});panel.remove();panel=null;document.removeEventListener('keydown',onKey);}
+ function close(reason){if(!panel)return;if(reason)P.track('onboarding_skip',{step:step+1});panel.remove();panel=null;document.removeEventListener('keydown',onKey);window.dispatchEvent(new Event('afri:onboarding-closed'));}
  const onKey=ev=>{if(ev.key==='Escape'){const p=P.get();if(!p.onboarding)P.set({onboarding:'skipped'});close('escape');}};
  async function open(editing=false){
   if(panel)return;const prefs=P.get();Object.assign(picks,{artists:[...prefs.artists],genres:[...prefs.genres],region:prefs.region});

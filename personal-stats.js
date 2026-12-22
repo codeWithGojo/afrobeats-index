@@ -26,7 +26,7 @@
   const a=p.available(flags);
   if(p.id==='apple')return `<article class="stats-provider"><h3>Apple Music</h3><p>${a.soon?'Coming soon. Join the waitlist and we will email you once.':e(a.reason)}</p>${a.soon?`<form id="apple-waitlist" class="stats-waitlist"><label>Email<input type="email" name="email" autocomplete="email" required></label><label class="stats-check"><input type="checkbox" name="consent" required><span>Email me once when Apple Music is ready. Nothing else.</span></label><button type="submit">Join the waitlist</button></form>`:''}</article>`;
   if(p.id==='lastfm')return `<article class="stats-provider"><h3>Last.fm</h3><p>Works with any public Last.fm profile, including Spotify scrobbles. No password needed.</p>${a.ok?`<form id="lastfm-form"><label>Last.fm username<input name="user" autocomplete="username" required pattern="[A-Za-z][A-Za-z0-9_-]{1,14}"></label><button type="submit">Use Last.fm</button></form>`:`<p class="stats-muted">${e(a.reason)}</p>`}</article>`;
-  return `<article class="stats-provider"><h3>Spotify <span class="stats-badge">Beta</span></h3><p>Spotify lets new apps serve only 5 approved accounts, so this works for invited testers. Everyone else: use Last.fm or upload your history below.</p>${a.ok?`<label class="stats-check"><input type="checkbox" id="spotify-keep"><span>Keep tracking my plays on this device</span></label><button type="button" id="spotify-connect">Connect Spotify</button>`:`<p class="stats-muted">${e(a.reason)}</p>`}</article>`;
+  return `<article class="stats-provider"><h3>Spotify <span class="stats-badge">Beta</span></h3><p>Spotify lets new apps serve only 5 approved accounts, so this works for invited testers. Everyone else: use Last.fm or upload your history below.</p>${a.ok?`<p class="stats-muted">For your safety, Spotify stays connected in this tab only. Reconnect on your next visit to add new plays.</p><button type="button" id="spotify-connect">Connect Spotify</button>`:`<p class="stats-muted">${e(a.reason)}</p>`}</article>`;
  }
  function renderShell(){
   root.innerHTML=`<section class="stats-connect" aria-labelledby="stats-connect-title"><h2 id="stats-connect-title">Connect a source</h2>
@@ -46,7 +46,7 @@
  }
 
  function bind(){
-  $('#spotify-connect')?.addEventListener('click',()=>{if(!consented())return status('Tick the consent box first.','error');P.spotify.connect({keep:$('#spotify-keep').checked&&!!state.user});});
+  $('#spotify-connect')?.addEventListener('click',()=>{if(!consented())return status('Tick the consent box first.','error');P.spotify.connect();});
   $('#lastfm-form')?.addEventListener('submit',async ev=>{ev.preventDefault();if(!consented())return status('Tick the consent box first.','error');try{await P.lastfm.connect({user:new FormData(ev.target).get('user')});await use(P.lastfm);}catch(err){status(err.message,'error');}});
   $('#apple-waitlist')?.addEventListener('submit',async ev=>{ev.preventDefault();const f=new FormData(ev.target);const r=await fetch('/api/product?service=stats&action=waitlist',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({feature:'apple-music',email:f.get('email'),consent:f.get('consent')==='on'})});const d=await r.json().catch(()=>({}));status(d.message||d.error||'Could not join the waitlist.',r.ok?'ok':'error');if(r.ok)ev.target.reset();});
   root.querySelectorAll('[data-range]').forEach(b=>b.addEventListener('click',()=>{state.range=b.dataset.range;root.querySelectorAll('[data-range]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));load();}));

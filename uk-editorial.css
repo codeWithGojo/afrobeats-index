@@ -463,7 +463,7 @@ footer {
 }
 
 @media (max-width: 767px) {
-  .masthead-kicker { min-height: 34px; padding: 0 12px !important; font-size: 8px !important; gap: 24px; }
+  .masthead-kicker { min-height: 34px; padding: 0 12px !important; font-size: 11px !important; gap: 24px; }
   header > div { padding-left: 14px !important; padding-right: 14px !important; }
   header .h-14 { height: 64px !important; }
   header a { padding: 8px 11px !important; font-size: 14px !important; }
@@ -481,7 +481,7 @@ footer {
     width: 86px !important;
     height: 86px !important;
   }
-  main > section:first-child p.text-xs { max-width: 240px; font-size: 10px !important; }
+  main > section:first-child p.text-xs { max-width: 240px; font-size: 11px !important; }
   main > section:first-child h1 { margin-top: 26px; font-size: clamp(54px, 17vw, 82px) !important; }
   main > section:first-child h1 + p { max-width: 320px !important; font-size: 14px !important; }
   main > section:first-child .lg\:col-span-4 { min-height: 320px !important; padding: 28px !important; }
@@ -519,7 +519,7 @@ footer {
     min-height: 28px !important;
     padding: 0 12px !important;
     gap: 16px;
-    font-size: 7px !important;
+    font-size: 11px !important;
     letter-spacing: .12em !important;
   }
 
@@ -625,7 +625,7 @@ footer {
     border-radius: 999px !important;
     background: transparent !important;
     color: var(--uk-muted) !important;
-    font-size: 9px !important;
+    font-size: 11px !important;
     font-weight: 800;
     letter-spacing: .04em;
   }
@@ -652,13 +652,13 @@ footer {
     right: 20px;
     bottom: 28px;
     color: rgba(245, 241, 232, .23);
-    font: 700 9px/1 Inter, sans-serif;
+    font: 700 11px/1 Inter, sans-serif;
     letter-spacing: .16em;
   }
 
   main > section:first-child p.text-xs {
     max-width: 230px;
-    font-size: 9px !important;
+    font-size: 11px !important;
     line-height: 1.45;
   }
 
@@ -701,7 +701,7 @@ footer {
     line-height: .95 !important;
   }
 
-  main > section:first-child .lg\:col-span-4 p { font-size: 9px !important; }
+  main > section:first-child .lg\:col-span-4 p { font-size: 11px !important; }
 
   .tab-content,
   .supplement-section {
@@ -775,13 +775,13 @@ footer {
   }
 
   #alltime > .border-t h3 { font-size: 15px !important; }
-  #alltime > .border-t h3 + p { max-width: 210px; font-size: 10px !important; }
+  #alltime > .border-t h3 + p { max-width: 210px; font-size: 11px !important; }
   #alltime > .border-t .flex-wrap { display: none !important; }
 
   .chart-tools { gap: 10px; }
   .compare-trigger { width: 100%; min-height: 44px; border-radius: 8px; }
   .metric-strip { margin: 0 -16px .75rem; padding: 2px 16px 12px; }
-  .metric-chip { border-radius: 999px; padding: 8px 10px; font-size: 10px; }
+  .metric-chip { border-radius: 999px; padding: 8px 10px; font-size: 11px; }
 
   .current-row {
     grid-template-columns: 34px 52px minmax(0, 1fr) !important;
@@ -792,9 +792,9 @@ footer {
 
   .current-rank { font-size: 25px !important; }
   .current-avatar { width: 52px !important; border-radius: 9px; }
-  .current-kicker { font-size: 8px; }
+  .current-kicker { font-size: 11px; }
   .current-name { font-size: 15px; }
-  .current-blurb { font-size: 10px; }
+  .current-blurb { font-size: 11px; }
   .current-streams {
     grid-column: 2 / 4;
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
@@ -806,7 +806,7 @@ footer {
 
   .current-streams .platform-blend { grid-column: 1 / -1; }
   .current-streams > span { padding-left: 9px; }
-  .current-streams small { font-size: 8px; }
+  .current-streams small { font-size: 11px; }
   .current-streams strong { font-size: 17px; }
 
   .trending-module,
@@ -911,7 +911,7 @@ footer {
 
   footer {
     padding: 28px 18px !important;
-    font-size: 9px !important;
+    font-size: 11px !important;
     line-height: 1.6;
   }
 }

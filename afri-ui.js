@@ -50,10 +50,13 @@
   const foot=doc.querySelector('footer');
   if(foot&&!foot.querySelector('.lite-toggle'))foot.insertAdjacentHTML('afterbegin',`<p class="lite-toggle"><button type="button" data-lite-set="${L.on?'off':'on'}" aria-pressed="${L.on}">${e(label())}</button> <small>Less data, no heavy motion, system fonts.</small></p>`);
   let seen=false;try{seen=localStorage.getItem('afri-lite-suggested')==='1';}catch{}
-  if(L.suggest&&!seen){try{localStorage.setItem('afri-lite-suggested','1');}catch{}
+  const suggest=()=>{try{localStorage.setItem('afri-lite-suggested','1');}catch{}
    const bar=doc.createElement('div');bar.className='lite-suggest';bar.setAttribute('role','region');bar.setAttribute('aria-label','Lite mode suggestion');
    bar.innerHTML='<p>Slow connection or an older phone? Lite mode uses less data and skips heavy motion.</p><button type="button" data-lite-set="on">Turn on Lite mode</button><button type="button" class="lite-dismiss">No thanks</button>';
-   doc.body.append(bar);bar.querySelector('.lite-dismiss').onclick=()=>{try{localStorage.setItem('afri-lite','off');}catch{}bar.remove();};}
+   doc.body.append(bar);bar.querySelector('.lite-dismiss').onclick=()=>{try{localStorage.setItem('afri-lite','off');}catch{}bar.remove();};};
+  // On a first visit the onboarding panel uses the same space, so the suggestion waits until it closes.
+  const onboarding=doc.querySelector('script[src*="onboarding.js"]')&&!window.AfriPrefs?.get().onboarding&&!/[?&]no-onboarding/.test(location.search);
+  if(L.suggest&&!seen){if(onboarding)addEventListener('afri:onboarding-closed',suggest,{once:true});else suggest();}
   if(L.auto)setTimeout(()=>toast('Lite mode is on because your connection is slow or Data Saver is on. Turn it off in the footer.'),800);
  }
 
@@ -129,7 +132,7 @@
   const a=(await accents())?.artists?.[slug];if(!a)return;
   const target=doc.getElementById('current-artist-dialog')?.open?doc.getElementById('current-artist-dialog'):doc.getElementById('studio')||doc.querySelector('main');
   target?.style.setProperty('--artist-accent-dark',a.dark);target?.style.setProperty('--artist-accent-light',a.light);target?.classList.add('has-artist-accent');
-  if(location.pathname.startsWith('/current/')){const h=await history(),ranks=h?.artists?.[slug]?.rank||[],svg=sparkline(ranks);const head=doc.querySelector('#studio h1,main h1');if(svg&&head&&!doc.querySelector('.artist-spark')){head.insertAdjacentHTML('afterend',`<p class="artist-spark">${svg}<small>Published rank, last ${ranks.filter(Number.isFinite).length} editions</small></p>`);}}
+  // Artist pages carry the full rank history chart, so no separate sparkline is added there.
  }
 
  // Blur-up: a 16px placeholder shows behind artist photos until they load.

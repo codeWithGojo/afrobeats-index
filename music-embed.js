@@ -33,6 +33,13 @@
         url: 'https://music.apple.com' + path
       };
     }
+    if (provider === 'apple-album' && /^\d{8,12}$/.test(id)) {
+      return {
+        label: 'Apple Music',
+        embed: 'https://embed.music.apple.com/ng/album/' + id,
+        url: 'https://music.apple.com/ng/album/' + id
+      };
+    }
     if (provider === 'audiomack' && /^[a-z0-9_-]+\/[a-z0-9-]+$/.test(id)) {
       const [artist, song] = id.split('/');
       const path = '/' + artist + '/song/' + song;

@@ -5,3 +5,6 @@ tests/
 database/
 ingest/
 .github/
+.claude/
+AGENTS.md
+MOTION_CHANGES.md

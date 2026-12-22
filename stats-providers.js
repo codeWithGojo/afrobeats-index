@@ -10,33 +10,36 @@
  const redirect=()=>location.origin+'/stats';
  const store={get:(k,local)=>{try{return (local?localStorage:sessionStorage).getItem(k);}catch{return null;}},set:(k,v,local)=>{try{(local?localStorage:sessionStorage).setItem(k,v);}catch{}},del:k=>{try{localStorage.removeItem(k);sessionStorage.removeItem(k);}catch{}}};
 
+ // Earlier versions kept the Spotify refresh token in localStorage. Remove any copy left behind.
+ try{localStorage.removeItem('afri_stats_refresh');}catch{}
+
  // Spotify: OAuth Authorization Code with PKCE, minimum scopes. Development Mode allows 5 allowlisted users.
  const spotify={
   id:'spotify',label:'Spotify',scopes:'user-top-read user-read-recently-played',token:null,expires:0,
   available(flags){return CONFIG.spotifyClientId?{ok:true,beta:true,reason:flags?.spotify?.note}:{ok:false,reason:'Spotify is not configured.'};},
-  async connect({keep=false}={}){
+  async connect(){
    const verifier=random(64),state=random(24),challenge=b64(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(verifier)));
-   store.set('afri_stats_verifier',verifier);store.set('afri_stats_state',state);store.set('afri_stats_keep',keep?'1':'');
+   store.set('afri_stats_verifier',verifier);store.set('afri_stats_state',state);
    const url=new URL('https://accounts.spotify.com/authorize');
    url.search=new URLSearchParams({client_id:CONFIG.spotifyClientId,response_type:'code',redirect_uri:redirect(),scope:this.scopes,code_challenge_method:'S256',code_challenge:challenge,state}).toString();
    location.assign(url);
   },
   async finish(code,state){
-   const verifier=store.get('afri_stats_verifier'),expected=store.get('afri_stats_state'),keep=store.get('afri_stats_keep')==='1';
-   store.del('afri_stats_verifier');store.del('afri_stats_state');store.del('afri_stats_keep');
+   const verifier=store.get('afri_stats_verifier'),expected=store.get('afri_stats_state');
+   store.del('afri_stats_verifier');store.del('afri_stats_state');
    if(!verifier||state!==expected)throw Error('Spotify sign-in could not be verified. Try again.');
-   await this.tokenRequest({grant_type:'authorization_code',code,redirect_uri:redirect(),code_verifier:verifier},keep);
+   await this.tokenRequest({grant_type:'authorization_code',code,redirect_uri:redirect(),code_verifier:verifier});
   },
-  async tokenRequest(params,keep){
+  async tokenRequest(params){
    const r=await fetch('https://accounts.spotify.com/api/token',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams({client_id:CONFIG.spotifyClientId,...params})});
    const t=await r.json().catch(()=>({}));if(!r.ok||!t.access_token)throw Error('Spotify could not finish signing in.');
    this.token=t.access_token;this.expires=Date.now()+(t.expires_in||3600)*1000-6e4;
-   // The refresh token is kept only if you chose ongoing tracking, and only in this browser.
-   if(t.refresh_token)store.set('afri_stats_refresh',t.refresh_token,keep||!!store.get('afri_stats_refresh',true));
+   // The refresh token lives in this tab's session only, never in long-lived storage.
+   if(t.refresh_token)store.set('afri_stats_refresh',t.refresh_token);
   },
-  connected(){return !!this.token||!!store.get('afri_stats_refresh',true)||!!store.get('afri_stats_refresh');},
+  connected(){return !!this.token||!!store.get('afri_stats_refresh');},
   disconnect(){this.token=null;store.del('afri_stats_refresh');},
-  async ensure(){if(this.token&&Date.now()<this.expires)return;const rt=store.get('afri_stats_refresh',true)||store.get('afri_stats_refresh');if(!rt)throw Error('Connect Spotify first.');await this.tokenRequest({grant_type:'refresh_token',refresh_token:rt},!!store.get('afri_stats_refresh',true));},
+  async ensure(){if(this.token&&Date.now()<this.expires)return;const rt=store.get('afri_stats_refresh');if(!rt)throw Error('Connect Spotify first.');await this.tokenRequest({grant_type:'refresh_token',refresh_token:rt});},
   async api(path){
    await this.ensure();const r=await fetch('https://api.spotify.com/v1'+path,{headers:{Authorization:'Bearer '+this.token}});
    if(r.status===403)throw Error('Spotify allows only allowlisted accounts during the beta. Ask to be added, or use Last.fm or a history file.');

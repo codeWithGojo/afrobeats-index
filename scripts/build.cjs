@@ -11,6 +11,7 @@ require('./sync-streaming.cjs');
 require('./export-data.cjs');
 require('./build-boards.cjs');
 require('./build-roster.cjs');
+require('./build-discographies.cjs');
 require('./build-history.cjs');
 require('./sync-player-cards.cjs');
 require('./render-current.cjs');

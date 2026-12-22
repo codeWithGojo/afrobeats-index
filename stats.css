@@ -13,7 +13,7 @@
 .stats-provider,.stats-panel{display:grid;gap:10px;align-content:start;padding:16px;border:1px solid var(--af-border);border-radius:10px;background:var(--af-surface);min-width:0}
 .stats-provider h3,.stats-panel h2,.stats-panel h3{margin:0;font-size:17px}
 .stats-provider form,.stats-waitlist{display:grid;gap:10px}
-.stats-badge{display:inline-block;margin-left:6px;padding:2px 7px;border:1px solid var(--af-border);border-radius:999px;font-size:10px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--af-muted);vertical-align:middle}
+.stats-badge{display:inline-block;margin-left:6px;padding:2px 7px;border:1px solid var(--af-border);border-radius:999px;font-size:11px;font-weight:600;letter-spacing:.05em;text-transform:uppercase;color:var(--af-muted);vertical-align:middle}
 .stats-muted{color:var(--af-muted);font-size:13px;margin:0}
 .stats-warning{padding:10px 12px;border-left:3px solid #f68a94;background:var(--af-bg);font-size:13px;margin:0}
 #stats-status{min-height:20px;margin:0;font-size:14px}#stats-status[data-kind=error]{color:#f68a94}
@@ -33,7 +33,7 @@ html[data-theme=light] #stats-status[data-kind=error]{color:#b62441}
 .stats-clock div{display:grid;grid-template-columns:repeat(24,1fr);gap:2px;align-items:end;height:90px}
 .stats-clock span{display:grid;grid-template-rows:1fr auto;height:100%}
 .stats-clock i{align-self:end;height:var(--h);min-height:2px;background:var(--af-accent);border-radius:2px 2px 0 0}
-.stats-clock small{font-size:9px;color:var(--af-muted);height:12px}
+.stats-clock small{font-size:11px;color:var(--af-muted);height:12px}
 .stats-wrapped{padding:16px;border-radius:10px;border:1px solid var(--af-accent)}
 .stats-inline{display:grid;gap:10px;margin-bottom:12px}
 .stats-file input{min-height:44px}

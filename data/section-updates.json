@@ -1,8 +1,8 @@
 {
   "current": {
     "label": "current",
-    "updatedAt": "2026-12-21T14:44:51.673076+00:00",
-    "hash": "5ebeefd91130d52ab90ee92debdeeb1ee05a1d8e74b155345679adccb86aa2fd",
+    "updatedAt": "2026-12-22T14:56:49.839188+00:00",
+    "hash": "148f4db42d0b1cb8e1e8cb645342d437ea3141941c1134c7765205f440207593",
     "basis": "source snapshot"
   },
   "alltime": {
@@ -13,31 +13,31 @@
   },
   "regions": {
     "label": "Regional Power Index",
-    "updatedAt": "2026-12-21T14:44:51.673076+00:00",
+    "updatedAt": "2026-12-22T14:56:49.839188+00:00",
     "hash": "822a49fa0a0adeeb2f55bff37482f934665b4054bbb94e6cd04d56e3d37e281b",
     "basis": "source snapshot"
   },
   "albums": {
     "label": "albums",
-    "updatedAt": "2026-12-21T14:44:51.673076+00:00",
+    "updatedAt": "2026-12-22T14:56:49.839188+00:00",
     "hash": "249db282a76f3da236f1e4a4e880690db4062fea6f552c31b65bdd2bb3ad53ab",
     "basis": "source snapshot"
   },
   "yearly": {
     "label": "Release lists",
-    "updatedAt": "2026-12-21T14:44:51.673076+00:00",
+    "updatedAt": "2026-12-22T14:56:49.839188+00:00",
     "hash": "d40edb78365e0087936714cb49c4cceed861b1f5b1feebbeb2f6fd0cfa43e61b",
     "basis": "source snapshot"
   },
   "artists": {
     "label": "Artist Archive",
-    "updatedAt": "2026-12-21T14:44:51.673076+00:00",
-    "hash": "2b27cc57fca5cbb79183a22f98acd33eeca722b8a2da8f941f7d35250d04da16",
+    "updatedAt": "2026-12-22T14:56:49.839188+00:00",
+    "hash": "e718dd147d63936bd3319767e8709a87bdd4466992a8c33efba03a23cc886476",
     "basis": "source snapshot"
   },
   "vs": {
     "label": "Head to Head",
-    "updatedAt": "2026-12-21T14:44:51.673076+00:00",
+    "updatedAt": "2026-12-22T14:56:49.839188+00:00",
     "hash": "b2fef26d654f1e71d4afe8e4fad28d6d2bbbf0552d82b6e234fc3de7962e2c60",
     "basis": "source snapshot"
   },
@@ -61,7 +61,7 @@
   },
   "receipt": {
     "label": "receipt",
-    "updatedAt": "2026-12-21T14:44:51.673076+00:00",
+    "updatedAt": "2026-12-22T14:56:49.839188+00:00",
     "hash": "44d0ed93c70d2f6bf334913a96ecbbed4d94c344e5c9abcf47a0249466593822",
     "basis": "source snapshot"
   },
@@ -85,7 +85,7 @@
   },
   "top100": {
     "label": "top100",
-    "updatedAt": "2026-12-21T14:44:50.764242+00:00",
+    "updatedAt": "2026-12-22T14:56:14.820299+00:00",
     "hash": "3422eb9e9f9e19587b5a1ef618b4da75d953e5b21d922b0a1f55f44902da8421",
     "basis": "source snapshot"
   },
@@ -97,7 +97,7 @@
   },
   "certifications": {
     "label": "Certifications",
-    "updatedAt": "2026-12-14T16:50:54.000Z",
+    "updatedAt": "2026-12-22T15:00:00.000Z",
     "hash": "e831beb04c008e58eea5cdccffa998e50b33f96a4c90f70731ff3618904d9fa0",
     "basis": "source snapshot"
   }

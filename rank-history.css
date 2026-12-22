@@ -1,0 +1,52 @@
+/* Artist rank history: chart, selected edition and edition list. */
+body[data-design=premium] .rank-history{box-sizing:border-box;max-width:960px;margin:32px auto;padding:0 var(--af-gutter,16px);color:var(--af-text)}
+body[data-design=premium] .rank-history h2{margin:0;font-size:22px;line-height:1.25;letter-spacing:-.01em}
+body[data-design=premium] .rank-history-note{margin:6px 0 0;max-width:52ch;font-size:14px;line-height:1.5;color:var(--af-muted)}
+.rank-history-head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:28px}
+body[data-design=premium] .rank-peak{display:grid;flex:none;margin:0;text-align:right;font-size:12px;line-height:1.4;color:var(--af-muted)}
+body[data-design=premium] .rank-peak strong{font-size:34px;line-height:1.1;font-variant-numeric:tabular-nums;color:var(--af-accent-text,var(--af-text))}
+.rank-chart{padding:8px 10px 0 44px}
+.rank-plot{position:relative;height:220px;touch-action:pan-y;cursor:crosshair}
+.rank-plot svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.rank-plot line{stroke:var(--af-text);stroke-width:2;vector-effect:non-scaling-stroke;stroke-linecap:round}
+.rank-tick{position:absolute;left:0;right:0;border-top:1px solid var(--af-border)}
+.rank-tick b{position:absolute;right:100%;top:0;margin-right:10px;transform:translateY(-50%);font:500 12px/1 Inter,Arial,sans-serif;font-variant-numeric:tabular-nums;color:var(--af-muted)}
+.rank-gap{position:absolute;top:0;bottom:0;border:1px dashed var(--af-border);border-width:0 1px;background:color-mix(in srgb,var(--af-text) 7%,transparent)}
+.rank-point{position:absolute;width:9px;height:9px;margin:-4.5px 0 0 -4.5px;border-radius:50%;background:var(--af-text);box-shadow:0 0 0 2px var(--af-bg);pointer-events:none}
+.rank-point.is-selected{z-index:1;width:15px;height:15px;margin:-7.5px 0 0 -7.5px;background:var(--af-accent);box-shadow:0 0 0 2px var(--af-bg),0 0 0 3px var(--af-text)}
+.rank-axis{position:relative;height:34px;margin-top:14px;font-size:12px;color:var(--af-muted)}
+.rank-axis time{position:absolute;white-space:nowrap;transform:translateX(-50%)}
+.rank-axis .is-start{transform:none}.rank-axis .is-end{transform:translateX(-100%)}
+.rank-selected{display:flex;align-items:center;gap:12px;margin:8px 0 28px;padding:10px;border:1px solid var(--af-border);border-radius:10px;background:var(--af-surface)}
+body[data-design=premium] .rank-selected p{flex:1;min-width:0;display:grid;gap:3px;margin:0;font-size:14px;line-height:1.4;font-variant-numeric:tabular-nums}
+.rank-selected p span{color:var(--af-muted)}
+body[data-design=premium] .rank-selected button{flex:none;width:44px;height:44px;padding:0;border:1px solid var(--af-border);border-radius:8px;background:none;color:var(--af-text);font-size:22px;line-height:1;cursor:pointer}
+body[data-design=premium] .rank-selected button[hidden]{display:none}
+.rank-selected button:disabled{opacity:.35;cursor:default}
+body[data-design=premium] .rank-selected button:focus-visible{outline:3px solid var(--af-accent);outline-offset:2px}
+body[data-design=premium] table.rank-editions{display:table;width:100%;margin:0;border-collapse:collapse;font-size:14px;font-variant-numeric:tabular-nums}
+.rank-editions caption{padding:0 0 10px;text-align:left;font-size:14px;font-weight:600}
+body[data-design=premium] .rank-editions :is(th,td){padding:12px 8px;border:0;border-bottom:1px solid var(--af-border);text-align:left;font-weight:400;color:var(--af-text);background:none}
+body[data-design=premium] .rank-editions thead th{font-size:12px;color:var(--af-muted)}
+body[data-design=premium] .rank-editions .rank-cell{font-weight:600}
+.rank-word{display:none}
+body[data-design=premium] .rank-editions .move-cell:is(.is-none,.is-same,.is-out),body[data-design=premium] .rank-editions .is-out td{color:var(--af-muted);font-weight:400}
+/* The shared table styles add their own cell labels on phones; this table carries its own. */
+body[data-design=premium] .rank-editions td::before{display:none!important;content:none!important}
+body[data-design=premium] .rank-editions .rank-missing td{padding:9px 8px;font-size:13px;color:var(--af-muted);border-bottom-style:dashed}
+@media(max-width:640px){
+ .rank-history-head{gap:16px;margin-bottom:22px}
+ .rank-plot{height:190px}
+ body[data-design=premium] table.rank-editions,.rank-editions tbody,.rank-editions caption{display:block}
+ .rank-editions thead{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+ body[data-design=premium] .rank-editions tr{display:grid;grid-template-columns:auto auto 1fr;gap:3px 14px;padding:12px 0;border-bottom:1px solid var(--af-border)}
+ body[data-design=premium] .rank-editions :is(th,td){display:block;padding:0;border:0}
+ body[data-design=premium] .rank-editions th[scope=row]{grid-column:1/-1;font-size:13px;color:var(--af-muted)}
+ .rank-word{display:inline}
+ body[data-design=premium] .rank-editions .move-cell{text-align:right}
+ body[data-design=premium] .rank-editions .is-out .score-cell{display:none}
+ body[data-design=premium] .rank-editions .is-out .move-cell{grid-column:2/-1}
+ body[data-design=premium] .rank-editions .rank-missing{display:block;padding:9px 0;border-bottom-style:dashed}
+ body[data-design=premium] .rank-editions .rank-missing td{padding:0}
+}
+@media print{.rank-selected{display:none}}

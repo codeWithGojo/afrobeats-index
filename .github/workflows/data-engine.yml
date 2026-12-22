@@ -77,12 +77,13 @@ jobs:
         if: steps.plan.outputs.job == 'daily'
         run: python3 -I scripts/research/collect-daily-readings.py
 
-      # The daily Kworb collector refreshes the source ledger as well as its history rows.
-      # Compile the matching release cohort in this runner before the consistency tests.
-      # The daily publish step still commits only nightly readings, run history and health.
-      - name: Compile refreshed release cohort for validation
+      # The collectors also rewrite source files (release ledger, TurnTable charts) that only the Monday
+      # build turns into pages and tables. Publishing nothing but the readings means testing nothing but
+      # the readings: put the other tracked files back so the tests see exactly what will be pushed.
+      # The collected rows are already stored by the step above.
+      - name: Keep only the files this job publishes
         if: steps.plan.outputs.job == 'daily'
-        run: python3 -I scripts/research/compile-2026-releases.py
+        run: git restore -- . ':!data/stream-history.json' ':!data/refresh-runs.json'
 
       - name: Test before publishing nightly readings
         if: steps.plan.outputs.job == 'daily'
