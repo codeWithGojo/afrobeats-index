@@ -14,3 +14,6 @@ touring/
 data/touring-public.json
 data/touring-import-template.csv
 .impeccable/review/
+
+# Local design tooling (npx impeccable install)
+.claude/
