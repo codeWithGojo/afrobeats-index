@@ -1,18 +1,12 @@
 {
   "version": 2,
-  "snapshot": "2026-12-21T14:44:51.673076+00:00",
+  "snapshot": "2026-12-22T14:56:49.839188+00:00",
   "photoPolicy": "Existing site portraits embedded in artist share PNGs; Davido uses the existing face portrait rather than the catalogue logo.",
   "statsPolicy": "Total and daily Spotify streams, tracked songs and projects, stream index /99 and editorial contribution /83. Unpublished individual editorial factors are not inferred.",
   "artists": [
     {
       "slug": "wizkid",
       "photo": "artists/wizkid.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "rema",
-      "photo": "artists/rema.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -29,14 +23,14 @@
       "missing": []
     },
     {
-      "slug": "burna-boy",
-      "photo": "artists/burna-boy.jpg",
+      "slug": "seyi-vibez",
+      "photo": "artists/seyi-vibez.jpg",
       "photoAvailable": true,
       "missing": []
     },
     {
-      "slug": "seyi-vibez",
-      "photo": "artists/seyi-vibez.jpg",
+      "slug": "rema",
+      "photo": "artists/rema.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -47,14 +41,14 @@
       "missing": []
     },
     {
-      "slug": "bnxn",
-      "photo": "artists/bnxn.jpg",
+      "slug": "burna-boy",
+      "photo": "artists/burna-boy.jpg",
       "photoAvailable": true,
       "missing": []
     },
     {
-      "slug": "olamide",
-      "photo": "artists/olamide.jpg",
+      "slug": "bnxn",
+      "photo": "artists/bnxn.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -65,20 +59,14 @@
       "missing": []
     },
     {
+      "slug": "olamide",
+      "photo": "artists/olamide.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
       "slug": "omah-lay",
       "photo": "artists/omah-lay.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "mavo",
-      "photo": "artists/mavo.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "odumodublvck",
-      "photo": "artists/odumodublvck.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -89,20 +77,26 @@
       "missing": []
     },
     {
+      "slug": "odumodublvck",
+      "photo": "artists/odumodublvck.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
       "slug": "shoday",
       "photo": "artists/shoday.jpg",
       "photoAvailable": true,
       "missing": []
     },
     {
-      "slug": "ruger",
-      "photo": "artists/ruger.jpg",
+      "slug": "young-jonn",
+      "photo": "artists/young-jonn.jpg",
       "photoAvailable": true,
       "missing": []
     },
     {
-      "slug": "young-jonn",
-      "photo": "artists/young-jonn.jpg",
+      "slug": "mavo",
+      "photo": "artists/mavo.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -115,6 +109,12 @@
     {
       "slug": "victony",
       "photo": "artists/victony.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
+      "slug": "ruger",
+      "photo": "artists/ruger.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -137,8 +137,20 @@
       "missing": []
     },
     {
+      "slug": "adekunle-gold",
+      "photo": "artists/adekunle-gold.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
       "slug": "joeboy",
       "photo": "artists/joeboy.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
+      "slug": "jazzwrld",
+      "photo": "artists/jazzwrld.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -155,26 +167,8 @@
       "missing": []
     },
     {
-      "slug": "adekunle-gold",
-      "photo": "artists/adekunle-gold.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "jazzwrld",
-      "photo": "artists/jazzwrld.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
       "slug": "odeal",
       "photo": "artists/odeal.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "tiwa-savage",
-      "photo": "artists/tiwa-savage.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -191,6 +185,18 @@
       "missing": []
     },
     {
+      "slug": "tiwa-savage",
+      "photo": "artists/tiwa-savage.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
+      "slug": "darkoo",
+      "photo": "artists/darkoo.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
       "slug": "sarz",
       "photo": "artists/sarz.jpg",
       "photoAvailable": true,
@@ -203,8 +209,8 @@
       "missing": []
     },
     {
-      "slug": "darkoo",
-      "photo": "artists/darkoo.jpg",
+      "slug": "lojay",
+      "photo": "artists/lojay.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -215,14 +221,14 @@
       "missing": []
     },
     {
-      "slug": "lojay",
-      "photo": "artists/lojay.jpg",
+      "slug": "phyno",
+      "photo": "artists/phyno.jpg",
       "photoAvailable": true,
       "missing": []
     },
     {
-      "slug": "phyno",
-      "photo": "artists/phyno.jpg",
+      "slug": "black-sherif",
+      "photo": "artists/black-sherif.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -239,20 +245,8 @@
       "missing": []
     },
     {
-      "slug": "black-sherif",
-      "photo": "artists/black-sherif.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
       "slug": "focalistic",
       "photo": "artists/focalistic.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "amaarae",
-      "photo": "artists/amaarae.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -277,6 +271,12 @@
     {
       "slug": "uncle-waffles",
       "photo": "artists/uncle-waffles.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
+      "slug": "amaarae",
+      "photo": "artists/amaarae.jpg",
       "photoAvailable": true,
       "missing": []
     },

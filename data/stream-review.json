@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T14:26:52.361Z",
-  "snapshot": "2026-12-21T14:44:51.673076+00:00",
+  "generatedAt": "2026-12-22T15:17:27.934Z",
+  "snapshot": "2026-12-22T14:56:49.839188+00:00",
   "policy": "Review flags only; no stream values or scores corrected. Comparing snapshots may expose changed coverage rather than errors.",
   "artists": [
     {
       "slug": "wizkid",
       "name": "Wizkid",
-      "daily": 6011005,
-      "total": 11732340360,
+      "daily": 5404011,
+      "total": 11737541260,
       "sourceUrl": "https://kworb.net/spotify/artist/3tVQdUvClmAT7URs9V3rsp_songs.html",
-      "checkedAt": "2026-12-21T14:44:51.673076+00:00",
+      "checkedAt": "2026-12-22T14:56:49.839188+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
@@ -20,7 +20,7 @@
       "daily": 4167734,
       "total": 2253481570,
       "sourceUrl": "https://kworb.net/spotify/artist/4zmZ8lVLzGc84S4v2B1rLx_songs.html",
-      "checkedAt": "2026-12-21T14:44:51.673076+00:00",
+      "checkedAt": "2026-12-22T14:56:49.839188+00:00",
       "reasons": [
         "Requested manual check: no automatic ratio inconsistency found"
       ]
@@ -31,7 +31,7 @@
       "daily": 1082334,
       "total": 2076134093,
       "sourceUrl": "https://kworb.net/spotify/artist/2hVWBpjLW4Q7fboYz2pVYK_songs.html",
-      "checkedAt": "2026-12-21T14:44:51.673076+00:00",
+      "checkedAt": "2026-12-22T14:56:49.839188+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
@@ -42,7 +42,7 @@
       "daily": 373598,
       "total": 743689841,
       "sourceUrl": "https://kworb.net/spotify/artist/1hNaHKp2Za5YdOAG0WnRbc_songs.html",
-      "checkedAt": "2026-12-21T14:44:51.673076+00:00",
+      "checkedAt": "2026-12-22T14:56:49.839188+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -53,7 +53,7 @@
       "daily": 348022,
       "total": 304921946,
       "sourceUrl": "https://kworb.net/spotify/artist/2GJMSZ7M3D0KyyKRhYgWju_songs.html",
-      "checkedAt": "2026-12-21T14:44:51.673076+00:00",
+      "checkedAt": "2026-12-22T14:56:49.839188+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -64,7 +64,7 @@
       "daily": 236119,
       "total": 420898890,
       "sourceUrl": "https://kworb.net/spotify/artist/6zK1M4TcabpLQMNmmG2P0Q_songs.html",
-      "checkedAt": "2026-12-21T14:44:51.673076+00:00",
+      "checkedAt": "2026-12-22T14:56:49.839188+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
@@ -75,7 +75,7 @@
       "daily": 242206,
       "total": 344512409,
       "sourceUrl": "https://kworb.net/spotify/artist/3cAisWS37sGCCtRgWfvrod_songs.html",
-      "checkedAt": "2026-12-21T14:44:51.673076+00:00",
+      "checkedAt": "2026-12-22T14:56:49.839188+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -86,7 +86,7 @@
       "daily": 193527,
       "total": 507740126,
       "sourceUrl": "https://kworb.net/spotify/artist/4tIKaxUmpXzshok2yCnwdf_songs.html",
-      "checkedAt": "2026-12-21T14:44:51.673076+00:00",
+      "checkedAt": "2026-12-22T14:56:49.839188+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -97,7 +97,7 @@
       "daily": 228469,
       "total": 579287589,
       "sourceUrl": "https://kworb.net/spotify/artist/6IhG3Yxm3UW98jhyBvrIut_songs.html",
-      "checkedAt": "2026-12-21T14:44:51.673076+00:00",
+      "checkedAt": "2026-12-22T14:56:49.839188+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
