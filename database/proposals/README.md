@@ -1,12 +1,16 @@
-# Proposed database changes
+# Database changes
 
-Nothing in this folder has been applied. Each file needs a review, a run on a Supabase branch or a copy, and then a manual run on the live project.
+Applied to the Afri Index Supabase project on 22 December 2026, in this order:
 
-Order:
+1. `personal_stats.sql`, `my_index.sql`, `user_prefs.sql`, `sponsors.sql`, `usage_events.sql` (from the parent folder)
+2. `001_my_index_hardening.sql`
+3. `002_revoke_excess_grants.sql`
+4. `004_my_index_trigger_grants.sql`
 
-1. Existing setup files that the site already expects. Confirm which are missing before running them: `personal_stats.sql`, `my_index.sql`, `user_prefs.sql`, `sponsors.sql`, `usage_events.sql`. Their `create policy` lines fail if run twice.
-2. `001_my_index_hardening.sql`, only after `my_index.sql`.
-3. `002_revoke_excess_grants.sql`. Run the query at the top first and compare the result with the list.
-4. `003_listening_retention.sql`, only after `personal_stats.sql`. The 24-month limit is a product and privacy decision, so agree it first and update the privacy page in the same release.
+Do not run them again: their `create policy` lines fail on a second run.
 
-Also turn on leaked-password protection in Supabase Auth settings.
+Not applied: `003_listening_retention.sql`. Its function permanently deletes play records older than 24 months. Agree the limit and update the privacy page first.
+
+Rollback record for 002. Before it ran, `anon` and `authenticated` both held every table privilege on: artist_metrics, board_editions, bracket_results, brackets, chart_editions, chart_history, comment_reports, comments, corrections, editorial_events, profiles, push_subscriptions, receipts, refresh_runs, votes. Default privileges for new tables in `public` were also ALL for both roles.
+
+Still to do in the dashboard: turn on leaked-password protection in Auth settings.

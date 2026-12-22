@@ -1,6 +1,6 @@
 # AFR/INDEX 2.0: checkpoint report, 22 December 2026
 
-Branch `feat/afr-index-2-stage-1`, based on `main` at 6ac1872. Not pushed, not deployed. No database change was made.
+Branch `feat/afr-index-2-stage-1`, based on `main` at 6ac1872. Database changes were applied on 22 December 2026 after the owner approved them; see `database/proposals/README.md`.
 
 ## Summary
 
@@ -14,12 +14,12 @@ Stages 1 and 2 are done for everything fixable in the repository. Stage 3 has ne
 | High | Public Last.fm, waitlist, sponsor and usage endpoints had no request limits | Fixed, best effort per server instance |
 | High | Spotify refresh token could be kept in localStorage | Fixed: current tab only; old copies are deleted |
 | High | No content security, MIME-type or referrer headers | Partly fixed: a limited policy is in place; a full script policy needs nonces or hashes for inline scripts |
-| High | Five SQL setup files are not reflected in the live project, so personal stats, My Index and sponsors cannot store data | Needs the owner (checked read-only before the brief arrived) |
-| High | `anon` and `authenticated` hold unneeded table privileges | SQL proposed |
+| High | Five SQL setup files were missing from the live project, so personal stats, My Index and sponsors could not store data | Applied |
+| High | `anon` and `authenticated` held unneeded table privileges | Applied |
 | Medium | Onboarding and Lite prompts covered each other on a first visit | Fixed in code; not replayed as a first visit in the browser |
 | Medium | Rank history hid gaps poorly and was hard to read on phones | Rebuilt |
 | Medium | AGENTS.md was publicly downloadable | Excluded from the next deployment. `/lib/*.cjs` source files are still public; they contain no keys |
-| Medium | Template owners could edit their own copy count | SQL proposed |
+| Medium | Template owners could edit their own copy count | Applied |
 | Medium | One shared ADMIN_TOKEN for admin functions | Open: needs named admin accounts |
 | Medium | 50 editorial reviews were 77 days old; some source readings are stale | Needs editorial work |
 | Low | Interface text of 7 to 10px | Raised to 11px in 277 places |
@@ -44,17 +44,17 @@ Known limits: Apple returns at most 200 releases, which affects six artists. Som
 - Production build: passed.
 - Sideways scrolling: none at 360, 390, 430, 768, 1024 and 1440px on 14 pages, plus two new-feature pages.
 - `npm audit --omit=dev`: 0 vulnerabilities.
-- Proposed SQL: ran in a throwaway local Postgres with the expected permissions. Not run on Supabase.
+- Proposed SQL: ran in a throwaway local Postgres with the expected permissions, then applied to Supabase except `003`.
 - Lint and type-check: the repository has neither configured, so none was run.
 - Not run: screen reader, full contrast audit, Lighthouse or other performance measurement, real phones, Vercel preview.
 
-## Database proposals, not applied
+## Database changes
 
-See `database/proposals/README.md` for the order and the checks to make first.
+See `database/proposals/README.md` for what was applied and what was held back.
 
 ## External setup still needed
 
-Supabase setup files, leaked-password protection, payment provider keys and amount, newsletter delivery, and a Vercel Firewall rate-limit rule.
+Leaked-password protection, payment provider keys and amount, newsletter delivery, and a Vercel Firewall rate-limit rule.
 
 ## Not done
 
@@ -67,6 +67,6 @@ Supabase setup files, leaked-password protection, payment provider keys and amou
 ## Next steps, in order
 
 1. Review this branch on a Vercel preview, then merge it and watch the next nightly run.
-2. Apply the missing SQL setup files, then the proposals.
+2. Decide the listening-history limit, then apply `003_listening_retention.sql`.
 3. Build track search and historical comparisons.
 4. Replace the shared admin token and add the editorial dashboard.

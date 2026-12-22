@@ -1,4 +1,4 @@
--- PROPOSED, NOT APPLIED. Row-level security does not cover TRUNCATE, and the site never needs these privileges.
+-- APPLIED to the Afri Index project on 22 December 2026. Row-level security does not cover TRUNCATE, and the site never needs these privileges.
 -- Run this first and keep the output as the rollback record:
 --   select table_name,grantee,string_agg(privilege_type,',' order by privilege_type)
 --   from information_schema.role_table_grants

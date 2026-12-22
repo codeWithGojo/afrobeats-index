@@ -1,4 +1,4 @@
--- PROPOSED, NOT APPLIED. Requires database/my_index.sql.
+-- APPLIED to the Afri Index project on 22 December 2026. Requires database/my_index.sql.
 -- 1. Owners can currently set their own template's "copies" count, which orders the public template list.
 -- 2. Signed-out visitors can read the user_id behind a public template.
 -- 3. my_index_default_metric has no fixed search_path.
