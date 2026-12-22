@@ -17,7 +17,7 @@ test('Omah Lay profile includes the published position and score before JavaScri
  assert.ok(page.includes(artist.score.toFixed(1)));
  assert.ok(!page.includes('Loading the index…'));
  assert.match(page,/Weekly rank history/);
- assert.match(page,/Gap in saved weekly editions/);
+ assert.match(page,/No saved editions? for/);
 });
 test('matchup metadata identifies the requested pair in the canonical URL and social image',async()=>{
  const page=await html('vs/omah-lay/rema');

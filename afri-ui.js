@@ -50,10 +50,13 @@
   const foot=doc.querySelector('footer');
   if(foot&&!foot.querySelector('.lite-toggle'))foot.insertAdjacentHTML('afterbegin',`<p class="lite-toggle"><button type="button" data-lite-set="${L.on?'off':'on'}" aria-pressed="${L.on}">${e(label())}</button> <small>Less data, no heavy motion, system fonts.</small></p>`);
   let seen=false;try{seen=localStorage.getItem('afri-lite-suggested')==='1';}catch{}
-  if(L.suggest&&!seen){try{localStorage.setItem('afri-lite-suggested','1');}catch{}
+  const suggest=()=>{try{localStorage.setItem('afri-lite-suggested','1');}catch{}
    const bar=doc.createElement('div');bar.className='lite-suggest';bar.setAttribute('role','region');bar.setAttribute('aria-label','Lite mode suggestion');
    bar.innerHTML='<p>Slow connection or an older phone? Lite mode uses less data and skips heavy motion.</p><button type="button" data-lite-set="on">Turn on Lite mode</button><button type="button" class="lite-dismiss">No thanks</button>';
-   doc.body.append(bar);bar.querySelector('.lite-dismiss').onclick=()=>{try{localStorage.setItem('afri-lite','off');}catch{}bar.remove();};}
+   doc.body.append(bar);bar.querySelector('.lite-dismiss').onclick=()=>{try{localStorage.setItem('afri-lite','off');}catch{}bar.remove();};};
+  // On a first visit the onboarding panel uses the same space, so the suggestion waits until it closes.
+  const onboarding=doc.querySelector('script[src*="onboarding.js"]')&&!window.AfriPrefs?.get().onboarding&&!/[?&]no-onboarding/.test(location.search);
+  if(L.suggest&&!seen){if(onboarding)addEventListener('afri:onboarding-closed',suggest,{once:true});else suggest();}
   if(L.auto)setTimeout(()=>toast('Lite mode is on because your connection is slow or Data Saver is on. Turn it off in the footer.'),800);
  }
 

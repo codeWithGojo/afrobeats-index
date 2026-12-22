@@ -33,7 +33,7 @@ module.exports=async(req,res)=>{
   }else if(type==='current'){
    const a=data.artists.find(a=>a.slug===id);if(!a)return res.status(404).send('Artist not found');title=`${a.name} · #${a.rank} Current · AFR/INDEX`;description=a.bio||description;image=origin+'/api/card?artist='+a.slug;
    initial=require('../artist-presentation.js').header(a,data);
-   history=require('../lib/artist-editions.cjs').history(a,data);
+   history='<link rel="stylesheet" href="/rank-history.css">'+require('../lib/artist-editions.cjs').history(a,data)+'<script src="/rank-history.js" defer></script>';
    const boards=[...regionalBoards.definitions.map(b=>({id:b.id,name:b.name,has:x=>regionalBoards.rank(data.artists,b.id).some(r=>r.slug===x.slug)})),...genreBoards.published(data.artists).map(b=>({id:b.id,name:b.name,has:x=>genreBoards.has(x,b)}))];
    initial+=seo.related(a,data,boards);
    structured=seo.ld(seo.artist(a))+seo.ld(seo.breadcrumbs([['Home','/'],['Current 50','/current'],[a.name,'/current/'+a.slug]]));
