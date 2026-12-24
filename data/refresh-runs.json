@@ -19,6 +19,14 @@
    "failed": [
     "dremo"
    ]
+  },
+  {
+   "job": "nightly-readings",
+   "at": "2026-12-24T12:11:16+00:00",
+   "ok": 77,
+   "failed": [
+    "dremo"
+   ]
   }
  ]
 }
