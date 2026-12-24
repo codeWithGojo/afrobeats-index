@@ -51,4 +51,5 @@ require("./render-onboarding.cjs");
 require("./render-legal.cjs");
 require("./render-seo.cjs");
 require("./inject-polish.cjs");
+require("./slim-current.cjs");
 require("./bundle-css.cjs");

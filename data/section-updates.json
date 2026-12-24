@@ -2,7 +2,7 @@
   "current": {
     "label": "current",
     "updatedAt": "2026-12-24T16:56:57.423341+00:00",
-    "hash": "f3c8442b184fbf3c5aae9c43b2a25c044ccb078b7c0baec623e1f5785dd33b91",
+    "hash": "ecc51002516a757188bdf65f249d65417efff4314d06047b81c66c5440b222ed",
     "basis": "source snapshot"
   },
   "alltime": {
@@ -32,7 +32,7 @@
   "artists": {
     "label": "Artist Archive",
     "updatedAt": "2026-12-24T16:56:57.423341+00:00",
-    "hash": "4065f15eab2d552cc1249c5bd8ca0a37c84f20fd9970b624ef8231f196c03d26",
+    "hash": "0fe9cf9d24ebe49cd16d57ccf47216d52ccc01458f635cbb7f885ef50b5e11a7",
     "basis": "source snapshot"
   },
   "vs": {
@@ -55,8 +55,8 @@
   },
   "method": {
     "label": "method",
-    "updatedAt": "2026-12-24T17:04:55.283Z",
-    "hash": "27c63a968e29bb8c964d867a073824ef33e4ee815ab1da2bace17e760cf2f740",
+    "updatedAt": "2026-12-24T17:59:28.392Z",
+    "hash": "8ae6c75125d21fc3044d292441562bbec04d4d29d7129df65496e73cd8b56ce5",
     "basis": "content revision"
   },
   "receipt": {

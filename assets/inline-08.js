@@ -334,7 +334,7 @@
     const b=artist.scoreBreakdown||{},n=(v,d=1)=>Number.isFinite(Number(v))?Number(v).toFixed(d):'n/a';
     if(b.version!==2)return `<div class="score-breakdown"><span><small>Published editorial contribution</small><strong>${n(b.editorialContribution,2)}</strong></span><span><small>Audio-stream index × 17%</small><strong>${n((b.streamsIndex||0)*.17,2)}</strong></span><span><small>Current score</small><strong>${n(artist.score,2)}</strong></span></div>`;
     const w=b.weights,rs=b.recentStreams||{},m=b.momentum||{},ed=b.editorial||{},act=b.activity||{};
-    const momentumNote=m.available?`${m.ratio>=1?'+':'−'}${Math.abs((m.ratio-1)*100).toFixed(0)}% this week vs baseline ${escapeHtml(m.baselineFrom)} to ${escapeHtml(m.baselineTo)}`:'No baseline yet, scored neutral (50)';
+    const momentumNote=m.available?`${m.ratio>=1?'+':'−'}${Math.abs((m.ratio-1)*100).toFixed(0)}% vs baseline ${escapeHtml(m.baselineFrom)} to ${escapeHtml(m.baselineTo)}${m.freshness<1?` · faded, source ${b.recentStreams.staleDays} days old`:''}`:'No baseline yet, scored neutral (50)';
     const editorialNote=`Reviewed ${escapeHtml(ed.reviewedAt)}${ed.factor<1?` · weight now ${Math.round(ed.factor*100)}% (due for review)`:' · full weight'}`;
     const recentNote=`${compact(rs.dailyAverage)} a day, ${rs.readings} reading${rs.readings===1?'':'s'} to ${escapeHtml(rs.to||'n/a')}${rs.staleDays>7?` · source ${rs.staleDays} days old`:''}`;
     const signals=(act.signals||[]).map(x=>`<li>${escapeHtml(x.label)} · ${escapeHtml(x.date)} · +${x.points}${x.sourceUrl?` <a href="${escapeHtml(x.sourceUrl)}" target="_blank" rel="noopener noreferrer">Source ↗</a>`:''}</li>`).join('')||'<li>No dated release, chart entry, award or live date in the window.</li>';

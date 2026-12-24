@@ -13,8 +13,8 @@
     "Longevity": "How long the artist stayed relevant at a meaningful level.",
     "Live performance": "Touring scale, ticket demand and reputation on stage.",
     "Feature impact": "How often features improve records, widen reach or create moments.",
-    "Recent streams": "Average daily Spotify streams over the last 28 days, on a log scale so giant catalogues do not crush mid-size artists.",
-    "Momentum": "This week's daily streams against the artist's own 4-week baseline. Level scores 50, double scores 100, half scores 0.",
+    "Recent streams": "Average daily Spotify streams over the latest 3 days of readings, on a log scale so giant catalogues do not crush mid-size artists.",
+    "Momentum": "The latest daily streams against the artist's own 7-day baseline. Level scores 50, 35% above scores 100. Readings older than 3 days fade toward a neutral 50.",
     "Editorial": "The dated editorial score. Full weight for 8 weeks after review, then it fades until it is re-scored.",
     "Activity": "Dated, sourced events: new releases, TurnTable chart entries, awards and live dates.",
     "Tracked audio streams": "Sourced audio plays across tracked platforms. The score uses the same available platforms for every artist; video views stay separate."
@@ -132,7 +132,7 @@
 
     const note = section.querySelector(".stream-source-note") || document.createElement("aside");
     note.className = "stream-source-note";
-    note.innerHTML = `<span class="live-dot" aria-hidden="true"></span><p><strong>Recent streams · 35% of Current.</strong> Scored on the last 28 days, not lifetime totals. Audio plays and video views have separate totals. The ranking uses identical platform coverage for all 50 artists. Each artist file shows sources and publisher dates. <a href="https://kworb.net/spotify/" target="_blank" rel="noopener noreferrer">Spotify ledger ↗</a></p>`;
+    note.innerHTML = `<span class="live-dot" aria-hidden="true"></span><p><strong>Recent streams · 35% of Current.</strong> Scored on the latest 3 days, not lifetime totals. Audio plays and video views have separate totals. The ranking uses identical platform coverage for all 50 artists. Each artist file shows sources and publisher dates. <a href="https://kworb.net/spotify/" target="_blank" rel="noopener noreferrer">Spotify ledger ↗</a></p>`;
     list.insertAdjacentElement("afterend", note);
 
     list.addEventListener("click", (event) => {
@@ -298,6 +298,7 @@
           <details class="update-details"><summary>Update notes <span aria-hidden="true">⌄</span></summary>
             <div class="weekly-log"><p class="eyebrow">Update ledger</p><ul>
               <li><span>21 OCT 2026</span><span>Official TurnTable Top 100 refreshed for 9–15 October. All 100 publisher positions retained.</span></li>
+              <li><span>24 DEC 2026</span><span>The Current 50 is now ranked every day: latest 3 days of streams, 7-day momentum baseline, no score averaging and a 15-place movement cap. Momentum from old readings fades to neutral.</span></li>
               <li><span>28 NOV 2026</span><span>Current moves to trend scoring: 35% recent streams, 25% momentum, 25% editorial with review-date decay, 15% activity. 4-week average and an 8-place weekly cap.</span></li>
               <li><span>19 OCT 2026</span><span>All 50 song and album ledgers checked. Streams now carry 17%; monthly-listener weighting removed. Current 50 recalculated.</span></li>
               <li><span>07 SEP 2026</span><span>All 50 Spotify artist ledgers and the Nigeria Top 100 were refreshed from their live source pages.</span></li>

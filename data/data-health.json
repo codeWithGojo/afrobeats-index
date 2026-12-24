@@ -1,11 +1,11 @@
 {
- "generatedAt": "2026-12-24T17:06:22.837Z",
+ "generatedAt": "2026-12-24T17:59:29.856Z",
  "thresholds": {
   "note": "Datasets: see each row. Artist readings: warn after 14 days, critical after 35."
  },
  "summary": {
   "ok": 55,
-  "warn": 94,
+  "warn": 44,
   "critical": 15
  },
  "datasets": [
@@ -220,16 +220,16 @@
    "status": "warn"
   },
   {
-   "slug": "ciza",
-   "name": "CIZA",
+   "slug": "king-promise",
+   "name": "King Promise",
    "board": "Current 50",
    "reading": "2026-11-29",
    "ageDays": 25,
    "status": "warn"
   },
   {
-   "slug": "king-promise",
-   "name": "King Promise",
+   "slug": "ciza",
+   "name": "CIZA",
    "board": "Current 50",
    "reading": "2026-11-29",
    "ageDays": 25,
@@ -348,16 +348,16 @@
    "status": "ok"
   },
   {
-   "slug": "jazzwrld",
-   "name": "JAZZWRLD",
+   "slug": "moliy",
+   "name": "MOLIY",
    "board": "Current 50",
    "reading": "2026-12-15",
    "ageDays": 9,
    "status": "ok"
   },
   {
-   "slug": "moliy",
-   "name": "MOLIY",
+   "slug": "jazzwrld",
+   "name": "JAZZWRLD",
    "board": "Current 50",
    "reading": "2026-12-15",
    "ageDays": 9,
@@ -580,16 +580,16 @@
    "status": "ok"
   },
   {
-   "slug": "blaqbonez",
-   "name": "Blaqbonez",
+   "slug": "bnxn",
+   "name": "BNXN",
    "board": "Current 50",
    "reading": "2026-12-23",
    "ageDays": 1,
    "status": "ok"
   },
   {
-   "slug": "bnxn",
-   "name": "BNXN",
+   "slug": "blaqbonez",
+   "name": "Blaqbonez",
    "board": "Current 50",
    "reading": "2026-12-23",
    "ageDays": 1,
@@ -628,14 +628,6 @@
    "status": "ok"
   },
   {
-   "slug": "darkoo",
-   "name": "Darkoo",
-   "board": "Current 50",
-   "reading": "2026-12-23",
-   "ageDays": 1,
-   "status": "ok"
-  },
-  {
    "slug": "ckay",
    "name": "CKay",
    "board": "Current 50",
@@ -644,8 +636,8 @@
    "status": "ok"
   },
   {
-   "slug": "black-sherif",
-   "name": "Black Sherif",
+   "slug": "darkoo",
+   "name": "Darkoo",
    "board": "Current 50",
    "reading": "2026-12-23",
    "ageDays": 1,
@@ -654,6 +646,14 @@
   {
    "slug": "oxlade",
    "name": "Oxlade",
+   "board": "Current 50",
+   "reading": "2026-12-23",
+   "ageDays": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "black-sherif",
+   "name": "Black Sherif",
    "board": "Current 50",
    "reading": "2026-12-23",
    "ageDays": 1,
@@ -693,306 +693,6 @@
   }
  ],
  "missing": [
-  {
-   "kind": "editorial",
-   "item": "Asake",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Shoday",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Wizkid",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "FOLA",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Rema",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Burna Boy",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Davido",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Victony",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Blaqbonez",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "BNXN",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Seyi Vibez",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Kizz Daniel",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Tems",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Young Jonn",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Zlatan",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Olamide",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "ODUMODUBLVCK",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Ayra Starr",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Ruger",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Mavo",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Joeboy",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "OMAH LAY",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "JAZZWRLD",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "MOLIY",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Fireboy DML",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Tyla",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Adekunle Gold",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Sarz",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Bella Shmurda",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Focalistic",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Darkoo",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "CKay",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Diamond Platnumz",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Tiwa Savage",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Odeal",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Black Sherif",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Khaid",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Oxlade",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Lojay",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Shallipopi",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Tekno",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "FAVE",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Shatta Wale",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "CIZA",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Chike",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Phyno",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "King Promise",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Uncle Waffles",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Stonebwoy",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
-  {
-   "kind": "editorial",
-   "item": "Amaarae",
-   "detail": "Editorial review is 80 days old: fading now.",
-   "severity": "warn"
-  },
   {
    "kind": "Current 100 candidate",
    "item": "DJ Zinhle",

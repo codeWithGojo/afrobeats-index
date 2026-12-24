@@ -102,3 +102,21 @@ test('the Sunday brief compares with an edition about a week old, not yesterday'
  assert.equal(weekAgo('2026-12-24T06:00:00Z',editions).date,'2026-12-17');
  assert.equal(weekAgo('2026-10-01',editions),null);
 });
+
+test('momentum from an old reading fades to neutral',()=>{
+ assert.deepEqual([0,3,10,30].map(d=>T.momentumFreshness(d)),[1,1,0,0]);
+ assert.ok(Math.abs(T.momentumFreshness(5)-5/7)<1e-9);assert.equal(T.momentumFreshness(null),0);
+ const history=[9,10,11,12].map(d=>snap('2026-12-'+String(d).padStart(2,'0'),{a:1e5+d})).concat(snap('2026-12-14',{a:2e5}));
+ const inputs={history,editorial:{a:{score:70,reviewedAt:'2026-12-01'}},activity:{}},at=d=>T.score([{slug:'a',previousRank:1}],inputs,d).rows[0].mom;
+ assert.equal(at('2026-12-15').score,100);assert.equal(at('2026-12-24').score,50);
+ assert.equal(at('2026-12-24').unfadedScore,100,'the original signal stays visible');
+});
+
+test('the Current 50 page ships a small artist list instead of the embedded chart database',()=>{
+ const fs=require('node:fs'),html=fs.readFileSync('current.html','utf8');
+ const local=[...html.matchAll(/<script\b[^>]*\bsrc="\/?([^"]+\.js)"/g)].map(m=>m[1]).filter(f=>fs.existsSync(f));
+ assert.ok(local.includes('assets/current-artists.js')&&!local.some(f=>/streaming-snapshot|refresh-2026|inline-0[3-9]/.test(f)));
+ const total=local.reduce((n,f)=>n+fs.statSync(f).size,0);assert.ok(total<350000,`${total} bytes of page scripts`);
+ const c={window:{}};require('node:vm').runInNewContext(fs.readFileSync('assets/current-artists.js','utf8'),c);
+ assert.deepEqual([...c.window.AFRI_CURRENT_ARTISTS].map(a=>a.slug),data.artists.map(a=>a.slug));
+});

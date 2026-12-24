@@ -499,6 +499,10 @@ body[data-design=premium] .movers-items{grid-template-columns:repeat(2,minmax(0,
 .activity-signals{margin:4px 0 12px}.activity-signals summary{min-height:44px;display:flex;align-items:center;cursor:pointer}
 .activity-signals ul{margin:0;padding-left:18px;display:grid;gap:6px;font-size:13px}
 .score-breakdown-v2>span{padding:12px 0;border-top:1px solid var(--af-border,rgba(127,127,127,.25))}
+/* Current 50: room for both stream figures so they never run under the index score. */
+@media(min-width:768px){body[data-design=premium] #current .current-row{grid-template-columns:42px 48px minmax(0,1fr) minmax(0,268px) 70px 14px!important}
+body[data-design=premium] #current .current-streams{grid-template-columns:96px minmax(0,1fr)!important;column-gap:12px}}
+body[data-design=premium] #current .current-streams .reading-age{color:var(--af-text,inherit)}
 
 /* /afri-ui.css */
 /* Phase 6 UI layer. Short motion (under 300ms) except the hero and reveals; all of it off for reduced motion

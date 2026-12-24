@@ -12,6 +12,8 @@
   momentumBaselineDays:7,       // the artist's own 7-day baseline, taken before the latest reading
   momentumMaxBaselineAgeDays:56,// older baselines are not used; momentum falls back to neutral
   momentumCapRatio:1.35,        // 35% above baseline = 100, 26% below (1/1.35) = 0, equal = 50
+  momentumFreshDays:3,          // a reading this recent keeps its full momentum signal
+  momentumStaleDays:10,         // by this age the signal has faded to a neutral 50
   logFloorDaily:10000,          // daily streams at or below this score 0 on the log scale
   editorialFullDays:56,         // full weight for 8 weeks after review
   editorialDecayEndDays:84,     // linear fade until 12 weeks
@@ -67,6 +69,11 @@
   if(!Number.isFinite(now)||!Number.isFinite(then)||then<=0)return {score:50,ratio:null,available:false,basis:'unavailable',baselineFrom:null,baselineTo:null,thisWeek:now};
   const ratio=now/then,score=clamp(50+50*Math.log(ratio)/Math.log(cfg.momentumCapRatio));
   return {score,ratio,available:true,basis,baselineFrom:base[0].date,baselineTo:base.at(-1).date,thisWeek:now,baseline:then,readings:week.length+base.length};
+ }
+ // An old reading says little about today, so its momentum fades toward neutral as it ages.
+ function momentumFreshness(staleDays,cfg=DEFAULTS){
+  if(!Number.isFinite(staleDays))return 0;
+  return clamp((cfg.momentumStaleDays-staleDays)/(cfg.momentumStaleDays-cfg.momentumFreshDays),0,1);
  }
  // Editorial decay: full weight for 8 weeks, then fades to a floor by week 12 until re-scored.
  function editorialFactor(reviewedAt,asOf,cfg=DEFAULTS){
@@ -131,7 +138,7 @@
  function score(artists,inputs,asOf){
   const cfg={...DEFAULTS,...(inputs.config||{}),weights:{...DEFAULTS.weights,...(inputs.config?.weights||{})}};
   const w=cfg.weights,total=w.recentStreams+w.momentum+w.editorial+w.activity;
-  const rows=artists.map(a=>{const s=series(inputs.history,a.slug),at=anchor(s,asOf);return {a,s,at,pace:recentPace(s,at.date,cfg),mom:momentum(s,at.date,cfg)};});
+  const rows=artists.map(a=>{const s=series(inputs.history,a.slug),at=anchor(s,asOf);const mom=momentum(s,at.date,cfg),freshness=momentumFreshness(at.staleDays,cfg);return {a,s,at,pace:recentPace(s,at.date,cfg),mom:{...mom,unfadedScore:mom.score,freshness,score:50+(mom.score-50)*freshness}};});
   const maxPace=Math.max(0,...rows.map(r=>r.pace.value).filter(Number.isFinite));
   const editorialScores=artists.map(a=>inputs.editorial?.[a.slug]?.score).filter(Number.isFinite),edMedian=median(editorialScores);
   for(const r of rows){
@@ -151,5 +158,5 @@
   final.forEach((r,i)=>{r.rank=i+1;r.capped=r.rank!==r.targetRank;});
   return {config:cfg,maxPace,editorialMedian:edMedian,smoothingEditions:prior.map(([d])=>d),rows:final};
  }
- return {DEFAULTS,series,anchor,recentPace,logIndex,momentum,editorialFactor,activity,capMovement,score,splitArtists,norm};
+ return {DEFAULTS,series,anchor,recentPace,logIndex,momentum,momentumFreshness,editorialFactor,activity,capMovement,score,splitArtists,norm};
 });

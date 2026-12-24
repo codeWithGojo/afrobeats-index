@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T17:06:22.239Z",
+  "generatedAt": "2026-12-24T17:59:28.424Z",
   "snapshot": "2026-12-24T16:56:57.423341+00:00",
   "policy": "Review flags only; no stream values or scores corrected. Comparing snapshots may expose changed coverage rather than errors.",
   "artists": [
@@ -37,6 +37,17 @@
       ]
     },
     {
+      "slug": "tiwa-savage",
+      "name": "Tiwa Savage",
+      "daily": 373598,
+      "total": 743689841,
+      "sourceUrl": "https://kworb.net/spotify/artist/1hNaHKp2Za5YdOAG0WnRbc_songs.html",
+      "checkedAt": "2026-12-24T16:56:57.423341+00:00",
+      "reasons": [
+        "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
+      ]
+    },
+    {
       "slug": "focalistic",
       "name": "Focalistic",
       "daily": 348022,
@@ -59,22 +70,11 @@
       ]
     },
     {
-      "slug": "tiwa-savage",
-      "name": "Tiwa Savage",
-      "daily": 373598,
-      "total": 743689841,
-      "sourceUrl": "https://kworb.net/spotify/artist/1hNaHKp2Za5YdOAG0WnRbc_songs.html",
-      "checkedAt": "2026-12-24T16:56:57.423341+00:00",
-      "reasons": [
-        "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
-      ]
-    },
-    {
-      "slug": "tekno",
-      "name": "Tekno",
-      "daily": 228469,
-      "total": 579287589,
-      "sourceUrl": "https://kworb.net/spotify/artist/6IhG3Yxm3UW98jhyBvrIut_songs.html",
+      "slug": "king-promise",
+      "name": "King Promise",
+      "daily": 193527,
+      "total": 507740126,
+      "sourceUrl": "https://kworb.net/spotify/artist/4tIKaxUmpXzshok2yCnwdf_songs.html",
       "checkedAt": "2026-12-24T16:56:57.423341+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
@@ -92,11 +92,11 @@
       ]
     },
     {
-      "slug": "king-promise",
-      "name": "King Promise",
-      "daily": 193527,
-      "total": 507740126,
-      "sourceUrl": "https://kworb.net/spotify/artist/4tIKaxUmpXzshok2yCnwdf_songs.html",
+      "slug": "tekno",
+      "name": "Tekno",
+      "daily": 228469,
+      "total": 579287589,
+      "sourceUrl": "https://kworb.net/spotify/artist/6IhG3Yxm3UW98jhyBvrIut_songs.html",
       "checkedAt": "2026-12-24T16:56:57.423341+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
