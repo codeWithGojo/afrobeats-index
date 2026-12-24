@@ -8,7 +8,7 @@ test('recent streams use the rolling window, not lifetime totals, and repeated r
  const history=[snap('2026-09-01',{a:900}),snap('2026-11-01',{a:100}),snap('2026-11-08',{a:200}),snap('2026-11-15',{a:200}),snap('2026-11-22',{a:300})];
  const rows=T.series(history,'a');
  assert.deepEqual(rows.map(r=>r.date),['2026-09-01','2026-11-01','2026-11-08','2026-11-22']);
- const pace=T.recentPace(rows,'2026-11-22');
+ const pace=T.recentPace(rows,'2026-11-22',{...T.DEFAULTS,recentWindowDays:28});
  assert.equal(pace.readings,3);assert.equal(pace.value,200);
 });
 
@@ -20,10 +20,10 @@ test('log scale compresses big catalogues and floors small ones at zero',()=>{
  assert.ok(Math.abs(mid-100/3)<1e-9,String(mid));
 });
 
-test('momentum compares this week with the artist own baseline and is neutral without one',()=>{
+test('momentum compares the latest reading with the artist own baseline and is neutral without one',()=>{
  const history=[snap('2026-10-25',{a:100,b:100}),snap('2026-11-01',{a:100,b:100}),snap('2026-11-08',{a:100,b:100}),snap('2026-11-22',{a:200,b:50})];
  const up=T.momentum(T.series(history,'a'),'2026-11-22'),down=T.momentum(T.series(history,'b'),'2026-11-22');
- assert.equal(up.score,100);assert.equal(down.score,0);assert.equal(up.basis,'prior-4-weeks');
+ assert.equal(up.score,100);assert.equal(down.score,0);assert.equal(up.basis,'latest-4-readings');
  const none=T.momentum(T.series([snap('2026-11-22',{a:100})],'a'),'2026-11-22');
  assert.equal(none.score,50);assert.equal(none.available,false);
  const stale=T.momentum(T.series([snap('2026-08-01',{a:100}),snap('2026-11-22',{a:300})],'a'),'2026-11-22');
@@ -46,7 +46,7 @@ test('activity counts only dated, sourced signals and ignores DJ-mix reissues',(
  assert.equal(T.activity(artist,{...ctx,chart:{...ctx.chart,weekEnd:'2026-09-01'}},'2026-11-22').score,40,'stale charts do not count');
 });
 
-test('the weekly cap keeps every ranked artist within the limit and stays a valid permutation',()=>{
+test('the movement cap keeps every ranked artist within the limit and stays a valid permutation',()=>{
  const items=Array.from({length:20},(_,i)=>({id:i,previousRank:i+1}));
  const target=[...items].reverse();
  const out=T.capMovement(target,3);
@@ -56,9 +56,9 @@ test('the weekly cap keeps every ranked artist within the limit and stays a vali
  assert.equal(fresh[0].id,'new','new entries are not capped');
 });
 
-test('smoothing averages earlier editions inside 28 days only',()=>{
+test('smoothing, when turned on, averages earlier editions inside 28 days only',()=>{
  const history=[snap('2026-11-22',{a:100,b:100})];
- const inputs={history,editorial:{a:{score:80,reviewedAt:'2026-11-01'},b:{score:60,reviewedAt:'2026-11-01'}},activity:{},scoreHistory:{'2026-11-15':{a:10,b:10},'2026-09-01':{a:0,b:0}}};
+ const inputs={history,editorial:{a:{score:80,reviewedAt:'2026-11-01'},b:{score:60,reviewedAt:'2026-11-01'}},activity:{},config:{smoothingMaxEditions:4},scoreHistory:{'2026-11-15':{a:10,b:10},'2026-09-01':{a:0,b:0}}};
  const res=T.score([{slug:'a',previousRank:1},{slug:'b',previousRank:2}],inputs,'2026-11-22');
  const a=res.rows.find(r=>r.a.slug==='a');
  assert.equal(a.smoothedEditions,2);assert.ok(Math.abs(a.smoothed-(a.raw+10)/2)<1e-9);
@@ -77,4 +77,28 @@ test('published edition is v2, capped, bounded and explains every input',()=>{
   for(const s of b.activity.signals)assert.ok(s.date&&s.points>0,a.slug);
  }
  assert.equal(data.meta.rankingMethod.version,2);
+});
+
+test('daily editions react to one new reading and ignore earlier scores',()=>{
+ const flat=[15,16,17,18,19,20,21].map(d=>snap('2026-11-'+d,{a:100000+d,b:100000+d}));
+ const inputs={editorial:{a:{score:70,reviewedAt:'2026-11-01'},b:{score:70,reviewedAt:'2026-11-01'}},activity:{},scoreHistory:{'2026-11-21':{a:99,b:1}}};
+ const artists=[{slug:'a',previousRank:1},{slug:'b',previousRank:2}];
+ const res=T.score(artists,{...inputs,history:[...flat,snap('2026-11-22',{a:100000,b:135000})]},'2026-11-22');
+ assert.deepEqual(res.rows.map(r=>r.a.slug),['b','a'],'a one-day jump changes the order the same day');
+ const b=res.rows[0];assert.equal(b.mom.basis,'prior-days');assert.ok(b.mom.score>99);
+ assert.equal(b.smoothed,b.raw,'no averaging with earlier editions');assert.equal(b.smoothedEditions,1);
+});
+
+test('an edition is scheduled every day and tested before it is published',()=>{
+ const yml=require('node:fs').readFileSync('.github/workflows/data-engine.yml','utf8');
+ assert.deepEqual(yml.match(/- cron: "[^"]+"/g),['- cron: "0 5 * * *"']);
+ assert.match(yml,/JOB=edition; DRY=false; TRIGGER=schedule/);assert.ok(!/weekly/i.test(yml));
+ assert.ok(yml.indexOf('npm run refresh:data')<yml.indexOf('- name: Test before publishing\n')||yml.includes('\r\n'));
+ assert.ok(yml.lastIndexOf('run: npm test')<yml.indexOf('Daily edition $(date'));
+});
+
+test('the Sunday brief compares with an edition about a week old, not yesterday',()=>{
+ const {weekAgo}=require('../lib/weekly-brief.cjs'),editions={'2026-12-10':{},'2026-12-17':{x:[4,1]},'2026-12-23':{x:[1,1]}};
+ assert.equal(weekAgo('2026-12-24T06:00:00Z',editions).date,'2026-12-17');
+ assert.equal(weekAgo('2026-10-01',editions),null);
 });

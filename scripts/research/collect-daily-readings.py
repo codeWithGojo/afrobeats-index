@@ -1,8 +1,8 @@
 """Nightly readings (Phase 11): one Kworb Spotify reading per artist per night into data/stream-history.json.
 
 Covers the Current 50 and the Current 100 candidates. Each reading keeps the publisher date, so a page
-Kworb did not update is recorded once (stream-history de-duplicates repeated readings). The official
-Current 50 is still published weekly; these readings give momentum a real 4-week daily baseline.
+Kworb did not update is recorded once (stream-history de-duplicates repeated readings). The daily
+edition collects its own readings; this readings-only job is the manual fallback when an edition cannot publish.
 Run: python -I scripts/research/collect-daily-readings.py
 """
 import datetime,json,os,pathlib,re,time,urllib.request
@@ -10,7 +10,7 @@ import datetime,json,os,pathlib,re,time,urllib.request
 ROOT=pathlib.Path(os.environ.get('AFRI_ROOT') or pathlib.Path(__file__).resolve().parents[2]);D=ROOT/'data'
 NOW=datetime.datetime.now(datetime.timezone.utc).replace(microsecond=0).isoformat()
 UA={'User-Agent':'AfriIndex source audit/1.0'}
-KEEP=90  # snapshots kept (about three months of nightly readings)
+KEEP=180  # snapshots kept (daily editions add two a day, so about three months)
 
 def summary(sid):
  url=f'https://kworb.net/spotify/artist/{sid}_songs.html'

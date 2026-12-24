@@ -16,7 +16,7 @@ test('Omah Lay profile includes the published position and score before JavaScri
  assert.ok(page.includes('#'+artist.rank+' Current'));
  assert.ok(page.includes(artist.score.toFixed(1)));
  assert.ok(!page.includes('Loading the index…'));
- assert.match(page,/Weekly rank history/);
+ assert.match(page,/Rank history/);
  assert.match(page,/No saved editions? for/);
 });
 test('matchup metadata identifies the requested pair in the canonical URL and social image',async()=>{

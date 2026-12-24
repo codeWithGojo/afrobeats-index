@@ -17,14 +17,14 @@ These are heuristics, not findings of false data. Source corrections, changing c
 
 | Artist | Daily Spotify | Total Spotify | Reason |
 |---|---:|---:|---|
-| Wizkid | 5,404,011 | 11,737,541,260 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| Seyi Vibez | 4,167,734 | 2,253,481,570 | Requested manual check: no automatic ratio inconsistency found |
+| Wizkid | 5,922,423 | 11,748,604,458 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
+| Seyi Vibez | 3,653,361 | 2,263,779,630 | Requested manual check: no automatic ratio inconsistency found |
 | MOLIY | 1,082,334 | 2,076,134,093 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| Tiwa Savage | 373,598 | 743,689,841 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Focalistic | 348,022 | 304,921,946 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
-| Chike | 236,119 | 420,898,890 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
 | Diamond Platnumz | 242,206 | 344,512,409 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
-| King Promise | 193,527 | 507,740,126 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
+| Tiwa Savage | 373,598 | 743,689,841 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Tekno | 228,469 | 579,287,589 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
+| Chike | 236,119 | 420,898,890 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
+| King Promise | 193,527 | 507,740,126 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 
 Raw source links and dates: data/stream-review.json.

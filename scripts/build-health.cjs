@@ -10,7 +10,7 @@ const kit=read('data/sponsor-kit.json',{audience:{}}),accents=read('data/artist-
 const lastNightly=[...runs.runs].reverse().find(r=>r.job==='nightly-readings');
 const ds=(name,date,warn,crit,note)=>({name,date:date?String(date).slice(0,10):null,ageDays:age(date),status:status(age(date),warn,crit),note});
 const datasets=[
- ds('Current 50 edition',current.meta?.lastRefreshAttemptAt||current.asOf,8,15,'Published weekly by the Monday job.'),
+ ds('Current 50 edition',current.meta?.lastRefreshAttemptAt||current.asOf,2,4,'Published daily by the data engine.'),
  ds('Nightly stream readings',lastNightly?.at,2,4,lastNightly?`${lastNightly.ok} artists read, ${lastNightly.failed.length} failed.`:'No nightly run recorded yet.'),
  ds('TurnTable Nigeria Top 100',read('data/nigeria-top100.json',{}).weekEnd,14,21,'Chart week end.'),
  ds('Release identities (Apple)',read('data/release-identities.json',{}).checkedAt,14,30,''),

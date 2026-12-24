@@ -1,19 +1,18 @@
-# Scheduled data engine. Daily: collect sources into Supabase history (site unchanged).
-# Monday: run the existing refresh, test, publish the new edition and record it.
+# Scheduled data engine. Every day: refresh sources, re-rank, test, publish the edition and record it.
+# The manual "daily" job only stores readings and never changes ranks.
 # Without the Supabase secrets every run is a dry run that stores nothing.
 name: Data engine
 
 on:
   schedule:
-    - cron: "0 5 * * 0,2-6"   # daily collection, 06:00 Lagos (Kworb updates about once a day)
-    - cron: "0 6 * * 1"       # Monday edition, 07:00 Lagos
+    - cron: "0 5 * * *"       # daily edition, 06:00 Lagos (Kworb updates about once a day)
   workflow_dispatch:
     inputs:
       job:
         description: Job to run
         type: choice
-        options: [daily, collect, weekly, backfill]
-        default: daily
+        options: [edition, daily, collect, backfill]
+        default: edition
       dry_run:
         description: Dry run (collect and validate, store and publish nothing)
         type: boolean
@@ -57,10 +56,8 @@ jobs:
         run: |
           if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
             JOB="${{ inputs.job }}"; DRY="${{ inputs.dry_run }}"; TRIGGER=manual
-          elif [ "${{ github.event.schedule }}" = "0 6 * * 1" ]; then
-            JOB=weekly; DRY=false; TRIGGER=schedule
           else
-            JOB=daily; DRY=false; TRIGGER=schedule
+            JOB=edition; DRY=false; TRIGGER=schedule
           fi
           if [ -z "$SUPABASE_URL" ] || [ -z "$SUPABASE_SERVICE_ROLE_KEY" ]; then DRY=true; fi
           FLAGS="--trigger $TRIGGER"; if [ "$DRY" = "true" ]; then FLAGS="$FLAGS --dry-run"; fi
@@ -68,16 +65,16 @@ jobs:
           echo "Job: $JOB · dry run: $DRY"
 
       - name: Collect into history
-        if: steps.plan.outputs.job != 'weekly'
+        if: steps.plan.outputs.job != 'edition'
         run: node ingest/run.cjs --job ${{ steps.plan.outputs.job }} ${{ steps.plan.outputs.flags }}
 
       # Nightly readings (v2 Phase 11): one Kworb reading per artist, so momentum gets a real daily
-      # 4-week baseline. The official Current 50 is still published only by the Monday job.
+      # 4-week baseline. The Current 50 itself is published by the edition job.
       - name: Nightly stream readings
         if: steps.plan.outputs.job == 'daily'
         run: python3 -I scripts/research/collect-daily-readings.py
 
-      # The collectors also rewrite source files (release ledger, TurnTable charts) that only the Monday
+      # The collectors also rewrite source files (release ledger, TurnTable charts) that only the edition
       # build turns into pages and tables. Publishing nothing but the readings means testing nothing but
       # the readings: put the other tracked files back so the tests see exactly what will be pushed.
       # The collected rows are already stored by the step above.
@@ -101,23 +98,23 @@ jobs:
           git push
 
       - name: Refresh sources and build the edition
-        if: steps.plan.outputs.job == 'weekly'
+        if: steps.plan.outputs.job == 'edition'
         run: npm run refresh:data
 
       - name: Test before publishing
-        if: steps.plan.outputs.job == 'weekly'
+        if: steps.plan.outputs.job == 'edition'
         run: npm test
 
       - name: Record the edition in history
-        if: steps.plan.outputs.job == 'weekly'
-        run: node ingest/run.cjs --job weekly --skip-fetch ${{ steps.plan.outputs.flags }}
+        if: steps.plan.outputs.job == 'edition'
+        run: node ingest/run.cjs --job daily --skip-fetch ${{ steps.plan.outputs.flags }}
 
       - name: Publish
-        if: steps.plan.outputs.job == 'weekly' && steps.plan.outputs.dry != 'true'
+        if: steps.plan.outputs.job == 'edition' && steps.plan.outputs.dry != 'true'
         run: |
           git config user.name "afri-index-data-engine[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add -A
           if git diff --cached --quiet; then echo "No changes to publish."; exit 0; fi
-          git commit -m "Weekly edition $(date -u +%Y-%m-%d) (automated refresh)"
+          git commit -m "Daily edition $(date -u +%Y-%m-%d) (automated refresh)"
           git push

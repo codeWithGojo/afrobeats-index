@@ -18,7 +18,7 @@ module.exports=async(req,res)=>{
    // Country, region and genre boards are server-rendered so crawlers see the ranked list without JavaScript.
    const region=regionalBoards.definitions.find(b=>b.id===id),genre=genres.find(b=>b.id===id),def=region||genre;
    if(def){const list=region?regionalBoards.rank(data.artists,id):genreBoards.rank(data.artists,id),date=data.asOf.slice(0,10);
-    title=region?`${def.name} · AFR/INDEX`:`${def.name} genre board · AFR/INDEX`;description=`${list.length} ${def.name} artists in the Current 50 this week, in official order: ${list.slice(0,5).map(a=>a.name).join(', ')}.`;
+    title=region?`${def.name} · AFR/INDEX`:`${def.name} genre board · AFR/INDEX`;description=`${list.length} ${def.name} artists in the Current 50 today, in official order: ${list.slice(0,5).map(a=>a.name).join(', ')}.`;
     initial=`<h1>${e(def.name)} board</h1><p>${e(def.description)} Edition ${e(date)}.</p><ol class="seo-board">${list.map(a=>`<li><a href="/current/${e(a.slug)}">${e(a.name)}</a> <small>Current #${a.globalRank} · ${a.score.toFixed(1)} pts · ${e(a.country)}</small></li>`).join('')}</ol><nav class="seo-related" aria-label="Other boards"><h2>Other boards</h2><ul>${[...regionalBoards.definitions,...genres].filter(b=>b.id!==id).map(b=>`<li><a href="/boards/${e(b.id)}">${e(b.name)}</a></li>`).join('')}</ul></nav>`;
     structured=seo.ld(seo.itemList(def.name+' board',`/boards/${id}`,list.map(a=>({position:a.boardRank,name:a.name,url:'/current/'+a.slug})),data.asOf))+seo.ld(seo.breadcrumbs([['Home','/'],['Rankings','/rankings'],['Boards','/boards'],[def.name,'/boards/'+id]]));
    }else structured=seo.ld(seo.breadcrumbs([['Home','/'],['Rankings','/rankings'],['Boards','/boards'],...(id?[[titles[id],'/boards/'+id]]:[])]));

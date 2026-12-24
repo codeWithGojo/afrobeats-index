@@ -17,7 +17,7 @@
    {key:'DAY',name:'Daily Spotify',value:known(a.dailySpotifyStreams),unit:'latest daily observation'},
    {key:'TRK',name:'Tracked songs',value:known(a.trackedSongCount),unit:'recordings in the ledger'},
    {key:'PRJ',name:'Tracked projects',value:known(a.trackedAlbumCount),unit:'projects in the ledger'},
-   {key:'STR',name:v2?'Recent streams':'Stream index',value:stream===null||stream>100?null:Math.round(stream*.99),unit:v2?'last 28 days, log scale 0–99':'normalized to 0–99'},
+   {key:'STR',name:v2?'Recent streams':'Stream index',value:stream===null||stream>100?null:Math.round(stream*.99),unit:v2?'latest 3 days, log scale 0–99':'normalized to 0–99'},
    {key:'EDT',name:v2?'Editorial score':'Editorial points',value:editorial===null||editorial>(v2?100:83)?null:Math.round(editorial*10)/10,unit:v2?'out of 100, after review-date decay':'contribution out of 83'}
   ].map(s=>({...s,display:s.value===null?'—':s.key==='STR'?String(s.value).padStart(2,'0'):s.key==='EDT'?s.value.toFixed(1):compact(s.value)}));
   return {artist:a,delta,tier,stats};

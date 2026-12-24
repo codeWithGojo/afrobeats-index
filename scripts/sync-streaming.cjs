@@ -10,7 +10,7 @@ const read=file=>JSON.parse(fs.readFileSync(file,'utf8'));
 const historyFile=read('data/stream-history.json');
 const reading={capturedAt:sources.checked_at,artists:{}};
 for(const a of sources.artists){const l=a.songs;if(l&&Number.isFinite(l.total)&&Number.isFinite(l.daily)&&l.source_date)reading.artists[a.artist_slug]={dailySpotifyStreams:l.daily,totalSpotifyStreams:l.total,sourceDate:l.source_date};}
-if(Object.keys(reading.artists).length){historyFile.snapshots=[...historyFile.snapshots.filter(x=>x.capturedAt!==reading.capturedAt),reading].sort((a,b)=>Date.parse(a.capturedAt)-Date.parse(b.capturedAt)).slice(-90);fs.writeFileSync('data/stream-history.json',JSON.stringify(historyFile));}
+if(Object.keys(reading.artists).length){historyFile.snapshots=[...historyFile.snapshots.filter(x=>x.capturedAt!==reading.capturedAt),reading].sort((a,b)=>Date.parse(a.capturedAt)-Date.parse(b.capturedAt)).slice(-180);fs.writeFileSync('data/stream-history.json',JSON.stringify(historyFile));}
 const releases=read('data/releases-2026.json'),ctx={releases:[...releases.songs,...releases.albums],identities:read('data/release-identities.json').artists,chart:read('data/nigeria-top100.json'),events:fs.existsSync('data/editorial-events.json')?read('data/editorial-events.json'):[],concerts:fs.existsSync('data/touring.json')?read('data/touring.json').concerts:[],signals:fs.existsSync('data/signal-observations.json')?read('data/signal-observations.json'):[]};
 const roster=read('data/current.json').artists.map(a=>({slug:a.slug,name:a.name}));
 const reviews=read('data/editorial-reviews.json'),scores=read('data/score-history.json').editions||{};

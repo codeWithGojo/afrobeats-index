@@ -7,18 +7,18 @@
  const DEFAULTS=Object.freeze({
   version:2,
   weights:{recentStreams:35,momentum:25,editorial:25,activity:15},
-  recentWindowDays:28,          // streams are scored on readings inside this rolling window
-  momentumWeekDays:7,           // "this week"
-  momentumBaselineDays:28,      // the artist's own 4-week baseline, taken before this week
+  recentWindowDays:3,           // streams are scored on readings inside this rolling window
+  momentumWeekDays:1,          // "now": the latest daily reading
+  momentumBaselineDays:7,       // the artist's own 7-day baseline, taken before the latest reading
   momentumMaxBaselineAgeDays:56,// older baselines are not used; momentum falls back to neutral
-  momentumCapRatio:2,           // 2x baseline = 100, 0.5x = 0, equal = 50
+  momentumCapRatio:1.35,        // 35% above baseline = 100, 26% below (1/1.35) = 0, equal = 50
   logFloorDaily:10000,          // daily streams at or below this score 0 on the log scale
   editorialFullDays:56,         // full weight for 8 weeks after review
   editorialDecayEndDays:84,     // linear fade until 12 weeks
   editorialFloor:.4,            // stale editorial keeps 40% of its spread around the median
-  smoothingDays:28,             // average this edition with editions inside the last 28 days
-  smoothingMaxEditions:4,
-  maxMovePlaces:8               // a ranked artist moves at most this many places per edition
+  smoothingDays:28,             // only used when smoothingMaxEditions is above 1
+  smoothingMaxEditions:1,       // 1 = no averaging with earlier editions, so ranks react daily
+  maxMovePlaces:15              // a ranked artist moves at most this many places per edition
  });
  const time=v=>{const t=Date.parse(v);return Number.isFinite(t)?t:null;};
  const day=v=>{const t=time(v);return t===null?null:new Date(t).toISOString().slice(0,10);};
@@ -54,12 +54,12 @@
   if(!Number.isFinite(value)||!Number.isFinite(maximum)||maximum<=floor)return null;
   return clamp(100*Math.log(Math.max(value,floor)/floor)/Math.log(maximum/floor));
  }
- // Momentum: this week vs the artist's own 4-week baseline. Neutral 50 when no usable baseline.
+ // Momentum: the latest daily reading vs the artist's own baseline just before it. Neutral 50 when no usable baseline.
  function momentum(rows,asOf,cfg=DEFAULTS){
   const week=within(rows,asOf,-1,cfg.momentumWeekDays);
-  let base=within(rows,asOf,cfg.momentumWeekDays,cfg.momentumWeekDays+cfg.momentumBaselineDays),basis='prior-4-weeks';
+  let base=within(rows,asOf,cfg.momentumWeekDays,cfg.momentumWeekDays+cfg.momentumBaselineDays),basis='prior-days';
   if(!base.length){
-   // History gap: use the latest four readings before this week if the newest is recent enough.
+   // History gap: use the latest four earlier readings if the newest is recent enough.
    const older=rows.filter(r=>(time(asOf)-time(r.date))/DAY>=cfg.momentumWeekDays).slice(-4);
    if(older.length&&(time(asOf)-time(older.at(-1).date))/DAY<=cfg.momentumMaxBaselineAgeDays){base=older;basis='latest-4-readings';}
   }

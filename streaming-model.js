@@ -25,7 +25,7 @@
    const a=r.a,prior=previousArtists.get(a.slug),b=baseline[a.slug];
    const points=Object.fromEntries(Object.entries(r.parts).map(([k,v])=>[k,v*w[k]/total]));
    a.rank=r.rank;a.score=round(r.smoothed);
-   a.scoreBreakdown={version:2,method:'Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, averaged over recent editions, with a weekly movement cap',
+   a.scoreBreakdown={version:2,method:'Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition',
     weights:{...w},components:r.parts,points,rawScore:round(r.raw),smoothedEditions:r.smoothedEditions,targetRank:r.targetRank,capped:r.capped,maxMovePlaces:result.config.maxMovePlaces,
     recentStreams:{dailyAverage:r.pace.value,readings:r.pace.readings,from:r.pace.from,to:r.pace.to,windowDays:result.config.recentWindowDays,staleDays:r.at.staleDays,maximumDaily:result.maxPace,logFloorDaily:result.config.logFloorDaily},
     momentum:{ratio:r.mom.ratio,available:r.mom.available,basis:r.mom.basis,thisWeek:r.mom.thisWeek,baseline:r.mom.baseline??null,baselineFrom:r.mom.baselineFrom,baselineTo:r.mom.baselineTo},

@@ -5,7 +5,7 @@ An editorial Afrobeats ranking that shows its work across eras.
 ## What is included
 
 - All-Time 50 and a researched Current 50
-- Weekly movement indicators and update log
+- Daily movement indicators and update log
 - Side-by-side Compare Eras view
 - Current scoring v2: 35% recent streams, 25% momentum, 25% editorial with review-date decay, 15% activity (see docs/v2-phase-1-trend-scoring.md)
 - Unified tracked audio-stream totals, separate video views and per-platform source dates
@@ -21,7 +21,7 @@ https://afrobeats-index.vercel.app/
 
 Sources checked on 6 December 2026 for all 50 Current artists: 100 Kworb song/album ledgers and 50 Apple release-identity lookups. Publisher observation dates range from 28 September–5 December; a check date does not mean that the publisher updated that day. The official TurnTable songs chart covers 20–26 November and the albums chart covers 13–19 November, both rechecked on 6 December. Eleven additional chart categories retain their individual publisher periods. The 2026 release cohort currently includes 35 matched albums/EPs and 350 recordings. Certification, awards-calendar, discovery and editorial sources retain their own check dates where they were not rechecked; publisher issue dates remain separate from local check dates.
 
-Current uses trend scoring (v2): recent Spotify streams over 28 days on a log scale, momentum against each artist’s own 4-week baseline, the editorial score with review-date decay, and dated activity signals. Scores are a 4-week average with an 8-place weekly movement cap. Formula and windows: `trend-model.js` and /method#current-formula. Platform coverage must be identical across all 50 candidates to enter scoring; the currently comparable provider is Spotify. The All-Time formula is unchanged.
+Current uses trend scoring (v2): recent Spotify streams over the latest 3 days on a log scale, momentum against each artist’s own 7-day baseline, the editorial score with review-date decay, and dated activity signals. A new edition is published every day with no score averaging and a 15-place movement cap per edition. Formula and windows: `trend-model.js` and /method#current-formula. Platform coverage must be identical across all 50 candidates to enter scoring; the currently comparable provider is Spotify. The All-Time formula is unchanged.
 
 `npm run refresh:data` collects source packets, compiles the release-year cohort, checks TurnTable and builds shared browser/API artifacts. Failed providers retain last-good data with original source dates. `npm test` verifies scoring, coverage, recording deduplication and release identities.
 

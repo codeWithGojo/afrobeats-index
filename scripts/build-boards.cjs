@@ -9,7 +9,7 @@ const asOf=current.meta.lastRefreshAttemptAt||current.asOf,edition=String(asOf).
 const historyFile=read('data/stream-history.json');
 if(ext.checkedAt&&ext.candidates.length){
  const reading={capturedAt:ext.checkedAt,artists:Object.fromEntries(ext.candidates.filter(c=>Number.isFinite(c.streams?.daily)&&c.streams.source_date).map(c=>[c.slug,{dailySpotifyStreams:c.streams.daily,totalSpotifyStreams:c.streams.total??null,sourceDate:c.streams.source_date}]))};
- historyFile.snapshots=[...historyFile.snapshots.filter(s=>s.capturedAt!==reading.capturedAt),reading].sort((a,b)=>Date.parse(a.capturedAt)-Date.parse(b.capturedAt)).slice(-90);
+ historyFile.snapshots=[...historyFile.snapshots.filter(s=>s.capturedAt!==reading.capturedAt),reading].sort((a,b)=>Date.parse(a.capturedAt)-Date.parse(b.capturedAt)).slice(-180);
  fs.writeFileSync('data/stream-history.json',JSON.stringify(historyFile));
 }
 
