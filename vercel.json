@@ -114,6 +114,17 @@
   "outputDirectory": ".",
   "redirects": [
     {
+      "source": "/((?!api/).*)",
+      "has": [
+        {
+          "type": "host",
+          "value": "afrobeats-index.vercel.app"
+        }
+      ],
+      "destination": "https://www.afriindex.ng/$1",
+      "permanent": true
+    },
+    {
       "source": "/studio/boards",
       "destination": "/boards",
       "permanent": true

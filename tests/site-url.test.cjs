@@ -52,3 +52,11 @@ test('server-rendered routes carry their own canonical, og:url and site-url.js',
   assert.ok(h.indexOf('src="/site-url.js"')>=0&&h.indexOf('src="/site-url.js"')<h.indexOf('share-sheet.js'),route);
  }
 });
+test('the old domain redirects every page to SITE_URL for good, but never /api/ (payment webhooks post there)',()=>{
+ const [rule]=JSON.parse(fs.readFileSync('vercel.json','utf8')).redirects;
+ assert.deepEqual(rule.has,[{type:'host',value:new URL(LEGACY_SITE_URL).host}]);
+ assert.equal(rule.destination,SITE_URL+'/$1');assert.equal(rule.permanent,true);
+ const re=new RegExp('^'+rule.source+'$');
+ for(const p of ['/','/current','/current/wizkid','/account','/sitemap.xml'])assert.equal(p.replace(re,rule.destination),SITE_URL+p);
+ for(const p of ['/api/paystack-webhook','/api/flutterwave-webhook','/api/newsletter','/api/card'])assert.ok(!re.test(p),p);
+});
