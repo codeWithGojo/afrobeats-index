@@ -1,24 +1,18 @@
 {
   "version": 2,
-  "snapshot": "2026-12-24T16:56:57.423341+00:00",
+  "snapshot": "2026-12-25T11:58:21.930066+00:00",
   "photoPolicy": "Existing site portraits embedded in artist share PNGs; Davido uses the existing face portrait rather than the catalogue logo.",
   "statsPolicy": "Total and daily Spotify streams, tracked songs and projects, stream index /99 and editorial contribution /83. Unpublished individual editorial factors are not inferred.",
   "artists": [
     {
+      "slug": "seyi-vibez",
+      "photo": "artists/seyi-vibez.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
       "slug": "asake",
       "photo": "artists/asake.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "wizkid",
-      "photo": "artists/wizkid.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "fola",
-      "photo": "artists/fola.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -29,8 +23,8 @@
       "missing": []
     },
     {
-      "slug": "burna-boy",
-      "photo": "artists/burna-boy.jpg",
+      "slug": "wizkid",
+      "photo": "artists/wizkid.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -41,26 +35,32 @@
       "missing": []
     },
     {
-      "slug": "bnxn",
-      "photo": "artists/bnxn.jpg",
+      "slug": "fola",
+      "photo": "artists/fola.jpg",
       "photoAvailable": true,
       "missing": []
     },
     {
-      "slug": "victony",
-      "photo": "artists/victony.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "seyi-vibez",
-      "photo": "artists/seyi-vibez.jpg",
+      "slug": "burna-boy",
+      "photo": "artists/burna-boy.jpg",
       "photoAvailable": true,
       "missing": []
     },
     {
       "slug": "tems",
       "photo": "artists/tems.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
+      "slug": "ayra-starr",
+      "photo": "artists/ayra-starr.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
+      "slug": "bnxn",
+      "photo": "artists/bnxn.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -83,14 +83,20 @@
       "missing": []
     },
     {
-      "slug": "ayra-starr",
-      "photo": "artists/ayra-starr.jpg",
+      "slug": "victony",
+      "photo": "artists/victony.jpg",
       "photoAvailable": true,
       "missing": []
     },
     {
       "slug": "zlatan",
       "photo": "artists/zlatan.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
+      "slug": "tyla",
+      "photo": "artists/tyla.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -127,12 +133,6 @@
     {
       "slug": "fireboy-dml",
       "photo": "artists/fireboy-dml.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "tyla",
-      "photo": "artists/tyla.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -197,14 +197,14 @@
       "missing": []
     },
     {
-      "slug": "tiwa-savage",
-      "photo": "artists/tiwa-savage.jpg",
+      "slug": "lojay",
+      "photo": "artists/lojay.jpg",
       "photoAvailable": true,
       "missing": []
     },
     {
-      "slug": "lojay",
-      "photo": "artists/lojay.jpg",
+      "slug": "tiwa-savage",
+      "photo": "artists/tiwa-savage.jpg",
       "photoAvailable": true,
       "missing": []
     },

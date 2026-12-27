@@ -17,8 +17,8 @@ These are heuristics, not findings of false data. Source corrections, changing c
 
 | Artist | Daily Spotify | Total Spotify | Reason |
 |---|---:|---:|---|
-| Wizkid | 5,922,423 | 11,748,604,458 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| Seyi Vibez | 3,653,361 | 2,263,779,630 | Requested manual check: no automatic ratio inconsistency found |
+| Seyi Vibez | 4,940,319 | 2,273,848,497 | Requested manual check: no automatic ratio inconsistency found |
+| Wizkid | 5,965,107 | 11,754,321,073 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
 | MOLIY | 1,082,334 | 2,076,134,093 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
 | Tiwa Savage | 373,598 | 743,689,841 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Focalistic | 348,022 | 304,921,946 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
