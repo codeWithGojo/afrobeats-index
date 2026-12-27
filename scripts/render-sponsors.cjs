@@ -1,4 +1,5 @@
 // Phase 8: sponsor slot placeholders (three fixed slots) and the /sponsor media kit. Idempotent.
+const {SITE_URL}=require('../site-url.js');
 const fs=require('node:fs');
 const {page}=require('./render-rankings.cjs');
 const kit=JSON.parse(fs.readFileSync('data/sponsor-kit.json','utf8')),current=JSON.parse(fs.readFileSync('data/current.json','utf8'));
@@ -26,5 +27,5 @@ const body=`<section class="chart-table-page sponsor-page"><header class="rankin
 <label class="sponsor-check"><input type="checkbox" name="consent" required> Use these details to reply to my inquiry. <a href="/privacy">Privacy</a></label><button type="submit">Send inquiry</button><p id="sponsor-status" role="status" aria-live="polite"></p></form></section></section>
 <script>document.getElementById('sponsor-inquiry').addEventListener('submit',async ev=>{ev.preventDefault();const f=new FormData(ev.target),s=document.getElementById('sponsor-status');const body={name:f.get('name'),company:f.get('company'),email:f.get('email'),budget:f.get('budget'),message:f.get('message'),website:f.get('website'),slots:f.getAll('slots'),consent:f.get('consent')==='on'};s.textContent='Sending…';try{const r=await fetch('/api/product?service=sponsors&action=inquiry',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});const d=await r.json().catch(()=>({}));s.textContent=d.message||d.error||(r.ok?'Sent.':'Could not send. Please email us.');if(r.ok)ev.target.reset();}catch{s.textContent='Could not send. Please email us.';}});</script>`;
 page('/sponsor','Sponsor AFR/INDEX: media kit','Sponsor AFR/INDEX: three clearly labelled placements beside the African music charts, never inside them. Slots, formats and contact.',body);
-let xml=fs.readFileSync('sitemap.xml','utf8');if(!xml.includes('/sponsor</loc>'))xml=xml.replace('</urlset>','<url><loc>https://afrobeats-index.vercel.app/sponsor</loc></url></urlset>');fs.writeFileSync('sitemap.xml',xml);
+let xml=fs.readFileSync('sitemap.xml','utf8');if(!xml.includes('/sponsor</loc>'))xml=xml.replace('</urlset>','<url><loc>'+SITE_URL+'/sponsor</loc></url></urlset>');fs.writeFileSync('sitemap.xml',xml);
 console.log('Rendered 3 sponsor slots and /sponsor.');

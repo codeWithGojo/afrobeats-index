@@ -1,4 +1,5 @@
 // Static Heat 25 and Current 100 pages from data/boards.json. Server-rendered so crawlers see the rows.
+const {SITE_URL}=require('../site-url.js');
 const fs=require('node:fs');
 const {page}=require('./render-rankings.cjs');
 const {escape:e,badge}=require('../chart-model.js');
@@ -16,7 +17,7 @@ const avatar=a=>a.image&&fs.existsSync(String(a.image).replace(/^\//,''))?`<img 
 const move=(rank,last)=>boards.previousEdition?badge(rank,last==null?0:last,last==null?'NEW':''):'';
 const intro=(eyebrow,title,lede,note)=>`<header class="ranking-page-head"><p class="index-eyebrow">${eyebrow}</p><h1>${title}</h1><p>${lede}</p><p class="chart-edition">Edition <time datetime="${e(boards.edition)}">${date(boards.edition)}</time>${note?`<span>${note}</span>`:''}</p></header>`;
 const boardLinks=active=>`<nav class="board-switch" aria-label="Boards"><a href="/current"${active==='current'?' aria-current="page"':''}>Current 50</a><a href="/current-100"${active==='100'?' aria-current="page"':''}>Current 100</a><a href="/heat"${active==='heat'?' aria-current="page"':''}>Heat 25</a></nav>`;
-const itemList=(name,rows,url)=>`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'ItemList',name,dateModified:boards.asOf,itemListElement:rows.map(r=>({'@type':'ListItem',position:r.position,name:r.name,...(r.url?{url:'https://afrobeats-index.vercel.app'+r.url}:{})}))}).replace(/</g,'\\u003c')}</script>`;
+const itemList=(name,rows,url)=>`<script type="application/ld+json">${JSON.stringify({'@context':'https://schema.org','@type':'ItemList',name,dateModified:boards.asOf,itemListElement:rows.map(r=>({'@type':'ListItem',position:r.position,name:r.name,...(r.url?{url:SITE_URL+r.url}:{})}))}).replace(/</g,'\\u003c')}</script>`;
 
 // Heat 25
 const heat=boards.heat.rows;
@@ -54,7 +55,7 @@ page('/current-100','Current 100: the Current 50 and the next 50','The Current 5
 console.log(`Rendered Heat 25 (${heat.length}) and Current 100 (${50+ext.rows.length} ranked, ${ext.openPlaces} open).`);
 
 // Board OG images: the share card for each board, so links unfurl with the chart.
-for(const [file,board] of [['heat.html','heat'],['current-100.html','current-100']]){let html=fs.readFileSync(file,'utf8');html=html.replace(/<meta property="og:image" content="[^"]*">/,`<meta property="og:image" content="https://afrobeats-index.vercel.app/api/card?board=${board}&amp;format=og"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">`);fs.writeFileSync(file,html);}
+for(const [file,board] of [['heat.html','heat'],['current-100.html','current-100']]){let html=fs.readFileSync(file,'utf8');html=html.replace(/<meta property="og:image" content="[^"]*">/,`<meta property="og:image" content="${SITE_URL}/api/card?board=${board}&amp;format=og"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">`);fs.writeFileSync(file,html);}
 // Artists to Watch links to the Debut watch (ranks 51 to 75). Idempotent.
 let watch=fs.readFileSync('watch.html','utf8');
 watch=watch.replace(/<p class="watch-debut-link">[\s\S]*?<\/p>/g,'');

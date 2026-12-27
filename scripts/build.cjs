@@ -1,6 +1,6 @@
 const fs=require('node:fs');
 require('./unbundle-css.cjs');
-fs.copyFileSync('templates/app.html','index.html');
+fs.writeFileSync('index.html',fs.readFileSync('templates/app.html','utf8').replaceAll('{{SITE_URL}}',require('../site-url.js').SITE_URL));
 require('./sync-editorial.cjs');
 require('./sync-release-audit.cjs');
 const {execFileSync}=require('node:child_process');

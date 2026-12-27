@@ -5,10 +5,10 @@ function render(artist){let html='',status=200;const headers={};const res={setHe
 test('quiz share URLs return artist-specific metadata before JavaScript runs',()=>{
  const directory=render(),artist=render('wizkid');
  assert.equal(artist.status,200);assert.match(artist.html,/<title>Wizkid Fan Quiz/);
- assert.match(artist.html,/<link rel="canonical" href="https:\/\/afrobeats-index.vercel.app\/quiz\/wizkid">/);
+ assert.match(artist.html,/<link rel="canonical" href="https:\/\/www\.afriindex\.ng\/quiz\/wizkid">/);
  assert.match(artist.html,/<meta property="og:description"/);
  assert.match(artist.html,/<h1>How well do you know Wizkid\?<\/h1>/);
- assert.match(directory.html,/<title>Fan quizzes/);assert.match(directory.html,/href="https:\/\/afrobeats-index.vercel.app\/quiz"/);
+ assert.match(directory.html,/<title>Fan quizzes/);assert.match(directory.html,/href="https:\/\/www\.afriindex\.ng\/quiz"/);
  assert.ok(!directory.html.includes('artist=wizkid'));
 });
 test('unknown or malformed artist URLs do not publish a valid quiz page',()=>{

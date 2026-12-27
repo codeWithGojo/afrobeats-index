@@ -1,3 +1,4 @@
+const {SITE_URL}=require('../site-url.js');
 const fs = require('node:fs');
 const { render, sections } = require('../lib/touring-view.cjs');
 const { seed, artists, publicData, model } = require('../lib/touring-data.cjs');
@@ -12,7 +13,7 @@ fs.writeFileSync('data/touring-import-template.csv', 'artist_id,tour_name,event_
 const sitemap = 'sitemap.xml';
 if (fs.existsSync(sitemap)) {
     let xml = fs.readFileSync(sitemap, 'utf8');
-    const links = ['', ...sections.map(s => s[0]).filter(Boolean), 'reports', 'editorial'].map(r => 'https://afrobeats-index.vercel.app/touring' + (r ? '/' + r : ''));
+    const links = ['', ...sections.map(s => s[0]).filter(Boolean), 'reports', 'editorial'].map(r => SITE_URL+'/touring' + (r ? '/' + r : ''));
     xml = xml.replace('</urlset>', links.filter(url => !xml.includes('<loc>' + url + '</loc>')).map(url => `<url><loc>${url}</loc></url>`).join('') + '</urlset>');
     fs.writeFileSync(sitemap, xml);
 }

@@ -1,12 +1,12 @@
 const test=require('node:test'),assert=require('node:assert/strict'),fs=require('node:fs'),vm=require('node:vm');
-const ctx={window:{},document:{addEventListener(){}},location:{href:'https://afrobeats-index.vercel.app/'},URL,navigator:{},matchMedia:()=>({matches:false})};
-vm.createContext(ctx);vm.runInContext(fs.readFileSync('share-sheet.js','utf8'),ctx);const S=ctx.window.AfriShare;
+const ctx={window:{},document:{addEventListener(){}},location:{href:'https://www.afriindex.ng/'},URL,navigator:{},matchMedia:()=>({matches:false})};
+vm.createContext(ctx);vm.runInContext(fs.readFileSync('site-url.js','utf8'),ctx);vm.runInContext(fs.readFileSync('share-sheet.js','utf8'),ctx);const S=ctx.window.AfriShare;
 test('the ShareSheet covers every requested platform',()=>{
  for(const p of ['whatsapp','whatsapp-status','x','instagram','facebook','telegram','tiktok','snapchat','linkedin','reddit','threads','email','sms','copy','download'])assert.ok(S.TARGETS.includes(p),p);
 });
 test('every share link carries UTM source, medium per platform and campaign per kind',()=>{
  const u=new URL(S.utm('/heat','whatsapp','heat-25'));
- assert.equal(u.searchParams.get('utm_source'),'share');assert.equal(u.searchParams.get('utm_medium'),'whatsapp');assert.equal(u.searchParams.get('utm_campaign'),'heat-25');assert.equal(u.origin,'https://afrobeats-index.vercel.app');
+ assert.equal(u.searchParams.get('utm_source'),'share');assert.equal(u.searchParams.get('utm_medium'),'whatsapp');assert.equal(u.searchParams.get('utm_campaign'),'heat-25');assert.equal(u.origin,'https://www.afriindex.ng');
 });
 test('captions are preset per platform and X stays short',()=>{
  const o={title:'T',text:'x'.repeat(400)};

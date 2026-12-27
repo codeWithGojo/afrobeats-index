@@ -1,5 +1,6 @@
 // One edition label and one metadata description per page. Dataset evidence lives
 // on Method; neither rebuilding nor formatting a page invents a verification date.
+const {SITE_URL}=require('../site-url.js');
 const fs=require('node:fs');
 const {escape:e}=require('../lib/shared.cjs');
 const {formatDate}=require('../trust-model.js');
@@ -39,7 +40,7 @@ function provenance(){
 }
 function internalArrows(html){
   return html.replace(/<a\b[^>]*href="([^"]*)"[^>]*>[\s\S]*?<\/a>/g,(tag,href)=>{
-    if(/^https?:\/\//.test(href)&&!href.startsWith('https://afrobeats-index.vercel.app/'))return tag;
+    if(/^https?:\/\//.test(href)&&!href.startsWith(SITE_URL+'/'))return tag;
     return tag.replaceAll('↗','→');
   });
 }

@@ -8,7 +8,7 @@ function response() {
   return {code:200,headers:{},setHeader(k,v){this.headers[k]=v;},status(code){this.code=code;return this;},json(body){this.body=body;return this;},send(body){this.body=body;return this;},end(){return this;}};
 }
 function request(action, body, overrides = {}) {
-  return {method:body ? 'POST':'GET',query:{action},headers:{host:'afrobeats-index.vercel.app',origin:'https://afrobeats-index.vercel.app','x-vercel-forwarded-for':'192.0.2.12'},body,...overrides};
+  return {method:body ? 'POST':'GET',query:{action},headers:{host:'www.afriindex.ng',origin:'https://www.afriindex.ng','x-vercel-forwarded-for':'192.0.2.12'},body,...overrides};
 }
 test('watch discovery has every legacy name with no ranks or grading',()=>{
  const before=JSON.stringify(data),board=discoveryBoard(data);
@@ -40,7 +40,7 @@ test('public signup validates, uses double opt-in, protects origins and never ex
     process.env.BUTTONDOWN_API_KEY='test-provider-key';
     const calls=[];global.fetch=async(url,options)=>{calls.push({url,options});return {ok:true,json:async()=>({id:'private-provider-id'})};};
     res=response();await handler(request('subscribe',{email:'listener@example.com',consent:false}),res);assert.equal(res.code,400);assert.equal(calls.length,0);
-    res=response();await handler(request('subscribe',{email:'listener@example.com',consent:true},{headers:{origin:'https://evil.example',host:'afrobeats-index.vercel.app'}}),res);assert.equal(res.code,403);assert.equal(calls.length,0);
+    res=response();await handler(request('subscribe',{email:'listener@example.com',consent:true},{headers:{origin:'https://evil.example',host:'www.afriindex.ng'}}),res);assert.equal(res.code,403);assert.equal(calls.length,0);
     res=response();await handler(request('subscribe',{email:'listener@example.com',consent:true,source:'homepage'}),res);assert.equal(res.code,200);
     const body=JSON.parse(calls[0].options.body);assert.equal(body.type,'unactivated');assert.equal(body.email_address,'listener@example.com');assert.equal(body.utm_source,'homepage');
     assert.ok(!JSON.stringify(res.body).includes('private-provider-id'));

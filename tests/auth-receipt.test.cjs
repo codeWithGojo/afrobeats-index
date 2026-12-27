@@ -5,7 +5,8 @@ const vm = require('node:vm');
 const {webcrypto} = require('node:crypto');
 
 const read = path => fs.readFileSync(path, 'utf8');
-const accountSource = read('account-client.js').replace(/^import .*?;\r?\n/, '');
+const {SITE_URL} = require('../site-url.js');
+const accountSource = read('account-client.js').replace(/^import .*?;\r?\n/gm, '');
 
 function fixture(path, session = null) {
   const url = new URL(path, 'https://afrobeats-index.vercel.app');
@@ -22,9 +23,9 @@ function fixture(path, session = null) {
     },
     dispatchEvent(event) { for (const fn of listeners.get(event.type) || []) fn(event); },
   };
-  let authOptions;
+  let authOptions, signIn;
   const context = vm.createContext({
-    window, URL, URLSearchParams, crypto: webcrypto, TextEncoder,
+    window, SITE_URL, URL, URLSearchParams, crypto: webcrypto, TextEncoder,
     btoa: value => Buffer.from(value, 'binary').toString('base64'),
     document: {documentElement: {dataset: {}}, readyState: 'loading', addEventListener() {}},
     localStorage: {getItem: () => null},
@@ -45,6 +46,7 @@ function fixture(path, session = null) {
       return {auth: {
         getSession: async () => ({data: {session}}),
         onAuthStateChange() {},
+        signInWithOtp: async request => { signIn = request; return {}; },
         exchangeCodeForSession: async () => { exchanges.push('supabase-code'); return {}; },
         verifyOtp: async () => { exchanges.push('supabase-token'); return {}; },
         setSession: async () => { exchanges.push('supabase-session'); return {}; },
@@ -59,8 +61,15 @@ function fixture(path, session = null) {
       throw Error('Unexpected request');
     },
   });
-  return {context, window, navigations, exchanges, requests, storage, authOptions: () => authOptions};
+  return {context, window, navigations, exchanges, requests, storage, authOptions: () => authOptions, signIn: () => signIn};
 }
+
+test('email sign-in links return to the account page on the public address', async () => {
+  const f = fixture('/account');
+  await vm.runInContext('(async () => {' + accountSource + '})()', f.context);
+  await f.window.AfriAccount.signIn('listener@example.com');
+  assert.equal(f.signIn().options.emailRedirectTo, 'https://www.afriindex.ng/account');
+});
 
 test('early theme routing preserves Spotify receipt and playlist callbacks before the account client runs', async () => {
   for (const path of ['/music-receipt', '/studio/playlists']) {

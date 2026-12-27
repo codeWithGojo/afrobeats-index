@@ -4,7 +4,7 @@
    and every click is counted per platform (no personal data). AfriShare.card() draws personal cards in the browser. */
 (function(){
  'use strict';
- const SITE='https://afrobeats-index.vercel.app';
+ const {SITE_URL:SITE,SITE_HOST}=globalThis.AfriSite;
  const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
  const track=(name,data)=>{try{if(window.AfriTrack)return window.AfriTrack(name,data);window.va?.('event',{name,data});}catch{}};
  const toast=(m)=>window.AfriUI?.toast?window.AfriUI.toast(m):alert(m);
@@ -72,7 +72,7 @@
  }
 
  /* Personal share cards drawn in the browser (stats, My Index): story 1080x1920 or OG 1200x630. */
- async function card({title,kicker,items=[],footer='afrobeats-index.vercel.app',format='story'}){
+ async function card({title,kicker,items=[],footer=SITE_HOST,format='story'}){
   const story=format==='story',w=story?1080:1200,h=story?1920:630,c=document.createElement('canvas');c.width=w;c.height=h;const g=c.getContext('2d');
   await document.fonts?.ready;const font=(s,wt=700)=>`${wt} ${s}px "Space Grotesk",Inter,Arial,sans-serif`,pad=story?84:48;
   g.fillStyle='#0b1014';g.fillRect(0,0,w,h);g.fillStyle='rgba(217,242,74,.07)';g.beginPath();g.arc(w*.85,story?260:60,story?420:260,0,Math.PI*2);g.fill();

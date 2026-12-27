@@ -24,7 +24,7 @@ export async function renderAwards({root,index,e,eventMarkup}) {
     target.querySelectorAll('[data-save-date]').forEach(button=>button.onclick=()=>{
       const s=seasons.find(s=>s.id===button.dataset.saveDate),end=new Date((s.endDate||s.date)+'T12:00:00Z');end.setUTCDate(end.getUTCDate()+1);
       const escape=value=>String(value).replace(/\\/g,'\\\\').replace(/\n/g,'\\n').replace(/[,;]/g,c=>'\\'+c);
-      const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Afri Index//Awards//EN','BEGIN:VEVENT','UID:'+s.id+'@afrobeats-index.vercel.app','DTSTAMP:'+checkedAt.replaceAll('-','')+'T000000Z','DTSTART;VALUE=DATE:'+s.date.replaceAll('-',''),'DTEND;VALUE=DATE:'+end.toISOString().slice(0,10).replaceAll('-',''),'SUMMARY:'+escape(s.title),'LOCATION:'+escape([s.venue||'Venue to be announced',s.city].join(', ')),'URL:'+s.source,'END:VEVENT','END:VCALENDAR'];
+      const lines=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Afri Index//Awards//EN','BEGIN:VEVENT','UID:'+s.id+'@'+globalThis.AfriSite.CALENDAR_UID_HOST,'DTSTAMP:'+checkedAt.replaceAll('-','')+'T000000Z','DTSTART;VALUE=DATE:'+s.date.replaceAll('-',''),'DTEND;VALUE=DATE:'+end.toISOString().slice(0,10).replaceAll('-',''),'SUMMARY:'+escape(s.title),'LOCATION:'+escape([s.venue||'Venue to be announced',s.city].join(', ')),'URL:'+s.source,'END:VEVENT','END:VCALENDAR'];
       const url=URL.createObjectURL(new Blob([lines.join('\r\n')+'\r\n'],{type:'text/calendar;charset=utf-8'})),a=document.createElement('a');a.href=url;a.download=s.id+'.ics';a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);
     });
   }
