@@ -1,3 +1,4 @@
+const {SITE_URL}=require('../site-url.js');
 const fs=require('node:fs');
 const {shellHeader,bottomNav,sitemap}=require('../lib/ui-shell.cjs');
 const {escape:e,filter,icon}=require('../chart-model.js');
@@ -11,7 +12,7 @@ const date=value=>new Intl.DateTimeFormat('en-GB',{day:'numeric',month:'short',y
 const assets='<link rel="stylesheet" href="/ranking-hub.css"><script src="/chart-model.js" defer></script><script src="/ranking-hub.js" defer></script>';
 function page(path,title,description,body){
   const playerAssets=(['/top100','/streams'].includes(path) || songCharts.some(chart => path === '/turntable-' + chart.slug))?require('../lib/music-playback.cjs').assets:'';
-  fs.writeFileSync(path.slice(1)+'.html',`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(title)} · AFR/INDEX</title><meta name="description" content="${e(description)}"><link rel="canonical" href="https://afrobeats-index.vercel.app${path}"><meta name="theme-color" content="#0b0b0c"><meta property="og:title" content="${e(title)} · AFR/INDEX"><meta property="og:description" content="${e(description)}"><meta property="og:image" content="https://afrobeats-index.vercel.app/og.jpg"><link rel="icon" href="/afr-index-favicon.svg"><script src="/theme-init.js"></script><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/refinements.css"><link rel="stylesheet" href="/publication.css">${assets}${playerAssets}<script src="/refinements.js" defer></script></head><body data-design="premium" data-rankings-page="${e(path)}"><a class="afri-skip" href="#main-content">Skip to content</a>${shellHeader()}<main id="main-content" tabindex="-1">${body}</main><footer class="trust-footer">${sitemap()}</footer>${bottomNav()}</body></html>`);
+  fs.writeFileSync(path.slice(1)+'.html',`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(title)} · AFR/INDEX</title><meta name="description" content="${e(description)}"><link rel="canonical" href="${SITE_URL}${path}"><meta name="theme-color" content="#0b0b0c"><meta property="og:title" content="${e(title)} · AFR/INDEX"><meta property="og:description" content="${e(description)}"><meta property="og:image" content="${SITE_URL}/og.jpg"><link rel="icon" href="/afr-index-favicon.svg"><script src="/theme-init.js"></script><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/refinements.css"><link rel="stylesheet" href="/publication.css">${assets}${playerAssets}<script src="/refinements.js" defer></script></head><body data-design="premium" data-rankings-page="${e(path)}"><a class="afri-skip" href="#main-content">Skip to content</a>${shellHeader()}<main id="main-content" tabindex="-1">${body}</main><footer class="trust-footer">${sitemap()}</footer>${bottomNav()}</body></html>`);
 }
 
 // Keep the complete catalogue searchable without placing thousands of rows in the DOM.
@@ -89,7 +90,7 @@ for(const file of fs.readdirSync('.').filter(name=>name.endsWith('.html'))){
   fs.writeFileSync(file,html);
 }
 let xml=fs.readFileSync('sitemap.xml','utf8');
-for(const path of ['/rankings','/heat','/current-100','/streams','/top100-albums','/pro','/turntable',...turntableCategories.map(c=>'/turntable-'+c.slug)])if(!xml.includes(path+'</loc>'))xml=xml.replace('</urlset>',`<url><loc>https://afrobeats-index.vercel.app${path}</loc></url></urlset>`);
+for(const path of ['/rankings','/heat','/current-100','/streams','/top100-albums','/pro','/turntable',...turntableCategories.map(c=>'/turntable-'+c.slug)])if(!xml.includes(path+'</loc>'))xml=xml.replace('</urlset>',`<url><loc>${SITE_URL}${path}</loc></url></urlset>`);
 fs.writeFileSync('sitemap.xml',xml);
 console.log('Rendered Rankings hub, both TurnTable Top 100 tables, stream lookup and Pro overview.');
 module.exports={page};

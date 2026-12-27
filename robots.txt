@@ -6,4 +6,4 @@ Disallow: /account
 Disallow: /studio/api
 Disallow: /data-health
 
-Sitemap: https://afrobeats-index.vercel.app/sitemap.xml
+Sitemap: https://www.afriindex.ng/sitemap.xml

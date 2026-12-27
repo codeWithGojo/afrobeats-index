@@ -44,7 +44,7 @@ No page is under 90. Fixed: onboarding dots role, 44px footer links, and All-Tim
 
 1. `npm run build`, `npm test` (205 pass).
 2. Google Rich Results Test on `/current/<artist>` and `/current` once deployed.
-3. Submit `https://afrobeats-index.vercel.app/sitemap.xml` in Google Search Console.
+3. Submit `https://www.afriindex.ng/sitemap.xml` in Google Search Console.
 
 ## TODO (Phase 9)
 

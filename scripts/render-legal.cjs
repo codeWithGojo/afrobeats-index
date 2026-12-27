@@ -1,5 +1,6 @@
 // Terms, Privacy and Refund pages. Statements describe what the code actually does; update them
 // together with any change to data collection, providers or Pro billing.
+const {SITE_URL}=require('../site-url.js');
 const fs=require('node:fs');
 const {shellHeader,bottomNav,sitemap}=require('../lib/ui-shell.cjs');
 const {escape:e}=require('../lib/shared.cjs');
@@ -11,7 +12,7 @@ const mail=`<a href="mailto:${CONTACT}">${CONTACT}</a>`;
 function page(path,title,description,intro,sections){
   const toc=sections.map(([id,heading])=>`<li><a href="#${id}">${e(heading)}</a></li>`).join('');
   const body=sections.map(([id,heading,html])=>`<section id="${id}" aria-labelledby="${id}-title"><h2 id="${id}-title">${e(heading)}</h2>${html}</section>`).join('');
-  fs.writeFileSync(path.slice(1)+'.html',`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(title)} · AFR/INDEX</title><meta name="description" content="${e(description)}"><link rel="canonical" href="https://afrobeats-index.vercel.app${path}"><meta name="theme-color" content="#0b0b0c"><meta property="og:title" content="${e(title)} · AFR/INDEX"><meta property="og:description" content="${e(description)}"><meta property="og:image" content="https://afrobeats-index.vercel.app/og.jpg"><link rel="icon" href="/afr-index-favicon.svg"><script src="/theme-init.js"></script><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/refinements.css"><link rel="stylesheet" href="/publication.css"><script src="/refinements.js" defer></script></head><body data-design="premium"><a class="afri-skip" href="#main-content">Skip to content</a>${shellHeader()}<main id="main-content" tabindex="-1"><article class="legal-page"><header><p class="index-eyebrow">AFR/INDEX · POLICIES</p><h1>${e(title)}</h1><p class="legal-updated">Last updated ${UPDATED}</p><p class="legal-intro">${intro}</p></header><nav class="legal-toc" aria-label="On this page"><ol>${toc}</ol></nav>${body}<p class="legal-related">Also see: <a href="/terms">Terms of Use</a> · <a href="/privacy">Privacy Policy</a> · <a href="/refunds">Refund Policy</a></p></article></main><footer class="trust-footer">${sitemap()}</footer>${bottomNav()}</body></html>`);
+  fs.writeFileSync(path.slice(1)+'.html',`<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${e(title)} · AFR/INDEX</title><meta name="description" content="${e(description)}"><link rel="canonical" href="${SITE_URL}${path}"><meta name="theme-color" content="#0b0b0c"><meta property="og:title" content="${e(title)} · AFR/INDEX"><meta property="og:description" content="${e(description)}"><meta property="og:image" content="${SITE_URL}/og.jpg"><link rel="icon" href="/afr-index-favicon.svg"><script src="/theme-init.js"></script><link rel="stylesheet" href="/premium.css"><link rel="stylesheet" href="/refinements.css"><link rel="stylesheet" href="/publication.css"><script src="/refinements.js" defer></script></head><body data-design="premium"><a class="afri-skip" href="#main-content">Skip to content</a>${shellHeader()}<main id="main-content" tabindex="-1"><article class="legal-page"><header><p class="index-eyebrow">AFR/INDEX · POLICIES</p><h1>${e(title)}</h1><p class="legal-updated">Last updated ${UPDATED}</p><p class="legal-intro">${intro}</p></header><nav class="legal-toc" aria-label="On this page"><ol>${toc}</ol></nav>${body}<p class="legal-related">Also see: <a href="/terms">Terms of Use</a> · <a href="/privacy">Privacy Policy</a> · <a href="/refunds">Refund Policy</a></p></article></main><footer class="trust-footer">${sitemap()}</footer>${bottomNav()}</body></html>`);
 }
 
 page('/privacy','Privacy Policy','What AFR/INDEX collects, why, who processes it and how to access or delete your data.',
@@ -55,6 +56,6 @@ page('/refunds','Refund Policy','How refunds work for AFR/INDEX Pro passes.',
  ['failed','Failed payments',`<p>If a payment fails or is not confirmed by the provider, Pro is not activated and you are not charged by us. If money left your account but access did not start, email us with the reference and we will fix it or refund it.</p>`]
 ]);
 let xml=fs.readFileSync('sitemap.xml','utf8');
-for(const path of ['/terms','/privacy','/refunds'])if(!xml.includes(path+'</loc>'))xml=xml.replace('</urlset>',`<url><loc>https://afrobeats-index.vercel.app${path}</loc></url></urlset>`);
+for(const path of ['/terms','/privacy','/refunds'])if(!xml.includes(path+'</loc>'))xml=xml.replace('</urlset>',`<url><loc>${SITE_URL}${path}</loc></url></urlset>`);
 fs.writeFileSync('sitemap.xml',xml);
 console.log('Rendered Terms, Privacy and Refund pages.');

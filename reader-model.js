@@ -1,8 +1,8 @@
 /* Shared, read-only helpers for local reading tools. */
-(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory();else root.AfriReaderModel=factory();})(typeof globalThis==='undefined'?this:globalThis,function(){
+(function(root,factory){if(typeof module==='object'&&module.exports)module.exports=factory(require('./site-url.js'));else root.AfriReaderModel=factory(root.AfriSite);})(typeof globalThis==='undefined'?this:globalThis,function(site){
   const normalize=value=>String(value||'').normalize('NFKD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,' ').trim();
   const tabs=new Set(['current','alltime','vs','receipt','regions','artists','albums','yearly','networth','method','underground','top100','news','discuss']);
-  function publicPath(value,origin='https://afrobeats-index.vercel.app'){
+  function publicPath(value,origin=site.SITE_URL){
     try{const u=new URL(value,origin);if(u.username||u.password||u.origin!==origin||!/^https?:$/.test(u.protocol)||/\/(?:account|api|receipt|u)(?:\/|$)/.test(u.pathname))return null;
       if(!/^\/(?:$|(?:current|all-time|albums|net-worth|method|watch|compare|music-receipt|regions|releases|artists|discussion|news|top100)$|help(?:\.html)?$|offline(?:\.html)?$|newsletter(?:\.html)?$|underground(?:\.html)?$|current\/[a-z0-9-]+$|calendar\/(awards|live|certifications)$|boards(?:\/[a-z0-9-]+)?$|studio(?:\/[a-z0-9-]+)?$|vs\/[a-z0-9/-]+$|collaborations$|quiz(?:\/[a-z0-9-]+)?$|week\/[0-9W-]+$)/.test(u.pathname))return null;
       if([...u.searchParams.keys()].some(k=>!['tab','sort'].includes(k)))return null;

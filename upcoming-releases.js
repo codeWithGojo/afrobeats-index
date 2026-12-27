@@ -1,8 +1,8 @@
 /* The release calendar model is shared by the build, importer and browser. */
 (function (root, factory) {
-  if (typeof module === 'object' && module.exports) module.exports = factory(require('./music-embed.js'));
-  else root.AfriUpcoming = factory(root.AfriMusicEmbed);
-})(typeof globalThis !== 'undefined' ? globalThis : this, function (music) {
+  if (typeof module === 'object' && module.exports) module.exports = factory(require('./music-embed.js'),require('./site-url.js'));
+  else root.AfriUpcoming = factory(root.AfriMusicEmbed,root.AfriSite);
+})(typeof globalThis !== 'undefined' ? globalThis : this, function (music, site) {
   const zone = 'Africa/Lagos';
   const escape = value => String(value ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
   const dateKey = (now = new Date()) => {
@@ -42,12 +42,12 @@
   }
   function googleUrl(release) {
     const url = new URL('https://calendar.google.com/calendar/render');
-    url.search = new URLSearchParams({action:'TEMPLATE',text:`${release.artist} — ${release.title}`,dates:release.date.replaceAll('-','')+'/'+nextDate(release.date).replaceAll('-',''),details:`Scheduled ${release.type.toLowerCase()} release, listed in Release-Cal. Dates may change.\n${release.note}\nhttps://afrobeats-index.vercel.app/upcoming`,ctz:zone}).toString();
+    url.search = new URLSearchParams({action:'TEMPLATE',text:`${release.artist} — ${release.title}`,dates:release.date.replaceAll('-','')+'/'+nextDate(release.date).replaceAll('-',''),details:`Scheduled ${release.type.toLowerCase()} release, listed in Release-Cal. Dates may change.\n${release.note}\n${site.SITE_URL}/upcoming`,ctz:zone}).toString();
     return url.href;
   }
   function ics(release, checkedAt) {
     const text = v => String(v).replace(/\\/g,'\\\\').replace(/\r?\n/g,'\\n').replace(/,/g,'\\,').replace(/;/g,'\\;');
-    const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Afri Index//Upcoming Releases//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT',`UID:${release.id}@afrobeats-index.vercel.app`,`DTSTAMP:${new Date(checkedAt).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}`,`DTSTART;VALUE=DATE:${release.date.replaceAll('-','')}`,`DTEND;VALUE=DATE:${nextDate(release.date).replaceAll('-','')}`,`SUMMARY:${text(release.artist+' — '+release.title)}`,`DESCRIPTION:${text('Scheduled '+release.type.toLowerCase()+' release listed in Release-Cal. Dates may change.\n'+release.note)}`,'URL:https://afrobeats-index.vercel.app/upcoming','TRANSP:TRANSPARENT','BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:-P1D',`DESCRIPTION:${text(release.artist+' — '+release.title+' is scheduled for tomorrow.')}`,'END:VALARM','END:VEVENT','END:VCALENDAR'];
+    const lines = ['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Afri Index//Upcoming Releases//EN','CALSCALE:GREGORIAN','METHOD:PUBLISH','BEGIN:VEVENT',`UID:${release.id}@${site.CALENDAR_UID_HOST}`,`DTSTAMP:${new Date(checkedAt).toISOString().replace(/[-:]/g,'').replace(/\.\d{3}/,'')}`,`DTSTART;VALUE=DATE:${release.date.replaceAll('-','')}`,`DTEND;VALUE=DATE:${nextDate(release.date).replaceAll('-','')}`,`SUMMARY:${text(release.artist+' — '+release.title)}`,`DESCRIPTION:${text('Scheduled '+release.type.toLowerCase()+' release listed in Release-Cal. Dates may change.\n'+release.note)}`,'URL:'+site.SITE_URL+'/upcoming','TRANSP:TRANSPARENT','BEGIN:VALARM','ACTION:DISPLAY','TRIGGER:-P1D',`DESCRIPTION:${text(release.artist+' — '+release.title+' is scheduled for tomorrow.')}`,'END:VALARM','END:VEVENT','END:VCALENDAR'];
     // RFC 5545 folds at 75 UTF-8 octets, without splitting a code point.
     return lines.map(line=>{let result='',part='',bytes=0;for(const char of line){const size=new TextEncoder().encode(char).length;if(bytes+size>75){result+=part+'\r\n';part=' ';bytes=1;}part+=char;bytes+=size;}return result+part;}).join('\r\n')+'\r\n';
   }

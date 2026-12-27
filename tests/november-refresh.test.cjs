@@ -55,7 +55,7 @@ test('sponsor offers default off and are recorded separately without changing su
  try{
   process.env.BUTTONDOWN_API_KEY='test-only';global.fetch=async(url,options)=>{calls.push(JSON.parse(options.body));return {ok:true,json:async()=>({id:'private'})};};
   for(const sponsorConsent of [undefined,true]){
-   const response=res();await handler({method:'POST',headers:{host:'afrobeats-index.vercel.app',origin:'https://afrobeats-index.vercel.app','x-vercel-forwarded-for':'198.51.100.22'},body:{email:'listener@example.com',consent:true,sponsorConsent}},response,'subscribe');assert.equal(response.code,200);
+   const response=res();await handler({method:'POST',headers:{host:'www.afriindex.ng',origin:'https://www.afriindex.ng','x-vercel-forwarded-for':'198.51.100.22'},body:{email:'listener@example.com',consent:true,sponsorConsent}},response,'subscribe');assert.equal(response.code,200);
   }
   assert.equal(calls[0].type,'unactivated');assert.equal(calls[0].metadata.afri_sponsor_opt_in,'false');assert.equal(calls[1].metadata.afri_sponsor_opt_in,'true');
  }finally{global.fetch=old;if(key===undefined)delete process.env.BUTTONDOWN_API_KEY;else process.env.BUTTONDOWN_API_KEY=key;}

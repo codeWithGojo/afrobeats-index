@@ -1,4 +1,5 @@
 import { createClient } from '@supabase/supabase-js';
+import { SITE_URL } from './site-url.js';
 const config = await fetch('/community-config.json').then(r => { if (!r.ok) throw Error('Account configuration could not load.'); return r.json(); });
 // Only the account route owns Supabase callbacks; Spotify returns its own code elsewhere.
 const isAccountCallback = /^\/account\/?$/.test(location.pathname);
@@ -45,7 +46,7 @@ window.AfriAccount = {
   async session() { const {data, error} = await client.auth.getSession(); if (error) throw error; return data.session; },
   async user() { const {data, error} = await client.auth.getUser(); if (error || !data.user) throw Error('Sign in to My board to use this feature.'); return data.user; },
   async signIn(email) {
-    const {error} = await client.auth.signInWithOtp({email, options: {emailRedirectTo: (location.hostname === 'localhost' || location.hostname === '127.0.0.1' ? location.origin : 'https://afrobeats-index.vercel.app') + '/account'}});
+    const {error} = await client.auth.signInWithOtp({email, options: {emailRedirectTo: (location.hostname === 'localhost' || location.hostname === '127.0.0.1' ? location.origin : SITE_URL) + '/account'}});
     if (error) throw Error(describe(error));
   },
   async verify(email, token) { const {error} = await client.auth.verifyOtp({email, token, type: 'email'}); if (error) throw Error(describe(error)); },

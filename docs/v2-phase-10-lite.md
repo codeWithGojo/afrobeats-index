@@ -41,7 +41,7 @@ Served locally without compression, so timings are pessimistic. "Estimated produ
 | Home, full (now) | 99 | 455 KB | 905 KB | 4.2 to 5.1 s | 0.002 | 2.5 to 6.3 s |
 | /current, Lite (now) | 103 | 1,317 KB | 4,008 KB | 23.7 s | 0.05 | 9.7 s |
 
-Budget (home, Lite): **transfer under 300 KB: met (184 KB). CLS under 0.1: met (0). LCP under 2.5 s: not met in this local measurement (4.5 s).** Most of the gap is the uncompressed local server: the simulation downloads 605 KB instead of about 184 KB. Production needs a real check: run PageSpeed Insights on `https://afrobeats-index.vercel.app/?lite=1`.
+Budget (home, Lite): **transfer under 300 KB: met (184 KB). CLS under 0.1: met (0). LCP under 2.5 s: not met in this local measurement (4.5 s).** Most of the gap is the uncompressed local server: the simulation downloads 605 KB instead of about 184 KB. Production needs a real check: run PageSpeed Insights on `https://www.afriindex.ng/?lite=1`.
 
 ## TODO (Phase 10)
 

@@ -101,7 +101,7 @@ export async function finishPlaylist(request, report) {
       name: "Afri Index · " + draft.board + " · " + d.edition.slice(0, 10),
       public: false,
       description:
-        "One sourced recording per artist, in published board order. afrobeats-index.vercel.app",
+        "One sourced recording per artist, in published board order. " + globalThis.AfriSite.SITE_HOST,
     });
     // Preserve the created playlist URL if adding tracks fails. Retrying must not silently create duplicates.
     const url =

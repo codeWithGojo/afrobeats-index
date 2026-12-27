@@ -1,3 +1,4 @@
+const {SITE_URL}=require('../site-url.js');
 const fs=require('node:fs'),{element,replace}=require('../lib/html-fragments.cjs'),{shellHeader,bottomNav,sitemap,routes}=require('../lib/ui-shell.cjs'),{escape:e}=require('../lib/shared.cjs');
 const data=JSON.parse(fs.readFileSync('data/current.json')),releases=JSON.parse(fs.readFileSync('data/releases-2026.json'));
 const watch=JSON.parse(fs.readFileSync('data/watch-artists.json')).artists.filter(artist=>artist.checkedAt).slice(0,4);
@@ -41,7 +42,7 @@ function describe(html,title,description){
  if(description)html=html.replace(/(<meta name="description" content=")[^"]*/,`$1${e(description)}`).replace(/(<meta property="og:description" content=")[^"]*/,`$1${e(description)}`).replace(/(<meta name="twitter:description" content=")[^"]*/,`$1${e(description)}`);
  return html;
 }
-for(const [id,path]of Object.entries(routes)){const [title,description]=routeMeta[id]||[id,''];const html=describe(page(id),title,description).replace(/<link rel="canonical"[^>]*>/,`<link rel="canonical" href="https://afrobeats-index.vercel.app${path}">`);fs.writeFileSync(path.slice(1)+'.html',html);}
+for(const [id,path]of Object.entries(routes)){const [title,description]=routeMeta[id]||[id,''];const html=describe(page(id),title,description).replace(/<link rel="canonical"[^>]*>/,`<link rel="canonical" href="${SITE_URL}${path}">`).replace(/(<meta property="og:url" content=")[^"]*/,`$1${SITE_URL}${path}`);fs.writeFileSync(path.slice(1)+'.html',html);}
 const hero=full.match(/<section class="index-hero"[\s\S]*?<\/section>/)?.[0]||'';const signup=element(full,'home-signup')?.outer||'';
 const exploreCards=[
  ['/current','01 / THE PRESENT','Current 50','Published scores, daily streams and movement in one view.','Open the chart'],
@@ -59,5 +60,5 @@ home=home.replace('href="?tab=method"','href="/method"');
 // Keep only scripts needed by the homepage; no hidden chart database.
 home=home.replace(/<script\b[^>]*src="[^"]*"[^>]*><\/script>/g,'').replace('</body>','<script src="/theme-init.js"></script><script src="/refinements.js" defer></script><script src="/discovery.js" defer></script><script src="/route-client.js" defer></script><script src="/assets/chart-orbit.js" defer></script><script src="/reader-model.js" defer></script><script src="/reader-tools.js" defer></script><script src="/artist-desk.js" defer></script><script src="/install-app.js" defer></script><script defer src="/_vercel/insights/script.js"></script></body>');fs.writeFileSync('index.html',home.replace(/[ \t]+$/gm,''));
 // Retire the old file as well as redirecting its URL on Vercel.
-fs.writeFileSync('underground.html','<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/watch"><link rel="canonical" href="https://afrobeats-index.vercel.app/watch"><title>Artists to Watch</title><a href="/watch">Continue to Artists to Watch</a>');
+fs.writeFileSync('underground.html','<!doctype html><meta charset="utf-8"><meta http-equiv="refresh" content="0;url=/watch"><link rel="canonical" href="'+SITE_URL+'/watch"><title>Artists to Watch</title><a href="/watch">Continue to Artists to Watch</a>');
 console.log('Rendered dedicated routes, SSR evidence and lean homepage.');

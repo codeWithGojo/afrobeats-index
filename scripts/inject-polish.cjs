@@ -31,6 +31,8 @@ for(const file of pages){
   let html=fs.readFileSync(file,'utf8');const before=html;
   if(!html.includes('</head>'))continue;
   html=responsive(webp(html));
+  // The public address must load before any script that builds links from it.
+  if(!html.includes('src="/site-url.js"'))html=html.replace('</title>','</title><script src="/site-url.js"></script>');
   if(!html.includes(link))html=html.replace('</head>',link+'</head>');
   if(!html.includes('src="/share-sheet.js"'))html=html.replace(/<link rel="stylesheet" href="\/afri-ui.css"><script src="\/afri-ui.js" defer><\/script>/,'').replace('</head>',ui+'</head>');
   if(html!==before){fs.writeFileSync(file,html);count++;}

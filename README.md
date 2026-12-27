@@ -15,7 +15,7 @@ An editorial Afrobeats ranking that shows its work across eras.
 
 ## Live site
 
-https://afrobeats-index.vercel.app/
+https://www.afriindex.ng/
 
 ## Data note
 

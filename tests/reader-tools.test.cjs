@@ -25,10 +25,10 @@ test('draft recovery excludes account and secret inputs while allowing public co
 test('reading estimates have a one-minute minimum and scale with article length',()=>{
  assert.equal(M.readingMinutes(''),1);assert.equal(M.readingMinutes(Array(441).fill('word').join(' ')),3);
 });
-function worker(){const events={};const cached={offline:true};const context={URL,Response,self:{addEventListener:(type,fn)=>events[type]=fn,skipWaiting:()=>Promise.resolve(),registration:{}},location:{origin:'https://afrobeats-index.vercel.app'},clients:{claim:()=>Promise.resolve()},caches:{match:async()=>cached},fetch:async()=>{throw Error('offline')}};vm.runInNewContext(fs.readFileSync('sw.js','utf8'),context);return {events,cached};}
+function worker(){const events={};const cached={offline:true};const context={URL,Response,self:{addEventListener:(type,fn)=>events[type]=fn,skipWaiting:()=>Promise.resolve(),registration:{}},location:{origin:'https://www.afriindex.ng'},clients:{claim:()=>Promise.resolve()},caches:{match:async()=>cached},fetch:async()=>{throw Error('offline')}};vm.runInNewContext(fs.readFileSync('sw.js','utf8'),context);return {events,cached};}
 test('offline navigation falls back to the saved public edition when the network fails',async()=>{
- const {events,cached}=worker();let response;events.fetch({request:{url:'https://afrobeats-index.vercel.app/calendar/awards',method:'GET',mode:'navigate'},respondWith:p=>response=p});assert.equal(await response,cached);
+ const {events,cached}=worker();let response;events.fetch({request:{url:'https://www.afriindex.ng/calendar/awards',method:'GET',mode:'navigate'},respondWith:p=>response=p});assert.equal(await response,cached);
 });
 test('offline worker never intercepts private routes, auth callbacks, APIs or writes',()=>{
- const {events}=worker();for(const [path,method] of [['/account','GET'],['/receipt/private','GET'],['/u/person','GET'],['/?code=secret','GET'],['/api/product','GET'],['/current/wizkid','POST']]){let intercepted=false;events.fetch({request:{url:'https://afrobeats-index.vercel.app'+path,method,mode:'navigate'},respondWith:()=>intercepted=true});assert.equal(intercepted,false,path);}
+ const {events}=worker();for(const [path,method] of [['/account','GET'],['/receipt/private','GET'],['/u/person','GET'],['/?code=secret','GET'],['/api/product','GET'],['/current/wizkid','POST']]){let intercepted=false;events.fetch({request:{url:'https://www.afriindex.ng'+path,method,mode:'navigate'},respondWith:()=>intercepted=true});assert.equal(intercepted,false,path);}
 });

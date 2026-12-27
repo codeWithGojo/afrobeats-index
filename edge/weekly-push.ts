@@ -1,4 +1,6 @@
 import webpush from 'npm:web-push@3.6.7';
+// Deployed on its own to Supabase, so it cannot import site-url.js. tests/site-url.test.cjs keeps the two equal.
+const SITE_URL='https://www.afriindex.ng';
 const base=Deno.env.get('SUPABASE_URL')!,key=Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
 async function db(path:string,method='GET',body?:unknown,extra={}){const r=await fetch(base+'/rest/v1/'+path,{method,headers:{apikey:key,Authorization:'Bearer '+key,'Content-Type':'application/json',Prefer:'return=representation',...extra},body:body?JSON.stringify(body):undefined});if(!r.ok)throw Error('Database operation failed');const text=await r.text();return text?JSON.parse(text):[];}
 Deno.serve(async req=>{try{
@@ -12,7 +14,7 @@ Deno.serve(async req=>{try{
  // Subscription endpoints are user data: allow only known public push services.
  const u=new URL(s.endpoint);if(u.protocol!=='https:'||!['fcm.googleapis.com','updates.push.services.mozilla.com','web.push.apple.com'].includes(u.hostname)||u.port||u.username||u.password){skipped++;continue;}
  const claim=await db('notification_deliveries?on_conflict=week,endpoint','POST',{week:edition.week,endpoint:s.endpoint},{Prefer:'resolution=ignore-duplicates,return=representation'});if(!claim.length){skipped++;continue;}
- try{await webpush.sendNotification(s.subscription,payload,{vapidDetails:{subject:'https://afrobeats-index.vercel.app',publicKey:settings.public_key,privateKey:settings.private_key},TTL:86400,timeout:8000});sent++;await db('notification_deliveries?week=eq.'+edition.week+'&endpoint=eq.'+encodeURIComponent(s.endpoint),'PATCH',{status:'sent',updated_at:new Date().toISOString()});}
+ try{await webpush.sendNotification(s.subscription,payload,{vapidDetails:{subject:SITE_URL,publicKey:settings.public_key,privateKey:settings.private_key},TTL:86400,timeout:8000});sent++;await db('notification_deliveries?week=eq.'+edition.week+'&endpoint=eq.'+encodeURIComponent(s.endpoint),'PATCH',{status:'sent',updated_at:new Date().toISOString()});}
  catch(error){failed++;if([404,410].includes(error.statusCode))await db('push_subscriptions?endpoint=eq.'+encodeURIComponent(s.endpoint),'DELETE');await db('notification_deliveries?week=eq.'+edition.week+'&endpoint=eq.'+encodeURIComponent(s.endpoint),'PATCH',{status:'failed',updated_at:new Date().toISOString()});}
  }}));return Response.json({week:edition.week,sent,failed,skipped});
  }catch{return Response.json({error:'Delivery job failed'},{status:500});}});

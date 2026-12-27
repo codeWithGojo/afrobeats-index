@@ -62,7 +62,7 @@
    state.snapshot=M.matchSnapshot(index,{artists,tracks});
    const s=state.snapshot;status(`${s.artists.length} African artists and ${s.tracks.length} African tracks matched. ${s.unmatched.artists+s.unmatched.tracks} unmatched entries left out.`,'ok');
    renderDashboard();
-   $('#stats-share')?.addEventListener('click',()=>{const s=state.snapshot;window.AfriShare?.open({kind:'personal-stats',url:'/stats',title:'My top African artists · AFR/INDEX',text:`My top African artist right now is ${s.artists[0]?.name}. What is yours?`,imageName:'my-african-music-stats.png',image:()=>window.AfriShare.card({title:'My top African artists',kicker:RANGES[state.range],items:s.artists.slice(0,10).map(a=>({label:a.name,sub:[a.country,a.currentRank?'Current #'+a.currentRank:null].filter(Boolean).join(' · ')})),footer:'afrobeats-index.vercel.app/stats · find yours'})});});
+   $('#stats-share')?.addEventListener('click',()=>{const s=state.snapshot;window.AfriShare?.open({kind:'personal-stats',url:'/stats',title:'My top African artists · AFR/INDEX',text:`My top African artist right now is ${s.artists[0]?.name}. What is yours?`,imageName:'my-african-music-stats.png',image:()=>window.AfriShare.card({title:'My top African artists',kicker:RANGES[state.range],items:s.artists.slice(0,10).map(a=>({label:a.name,sub:[a.country,a.currentRank?'Current #'+a.currentRank:null].filter(Boolean).join(' · ')})),footer:AfriSite.SITE_HOST+'/stats · find yours'})});});
    if(state.user&&state.profile)await db.from('personal_profiles').update({taste:M.tasteVector(s.artists),updated_at:new Date().toISOString()}).eq('user_id',state.user.id);
   }catch(err){status(err.message,'error');}
  }
