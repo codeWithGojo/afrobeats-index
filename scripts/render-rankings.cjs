@@ -33,7 +33,7 @@ fs.writeFileSync('data/stream-counter.json',JSON.stringify({asOf:catalogue.asOf,
 const cards=[
   ['01','The present','Current 50','The artists leading the index, with scores and movement.','/current'],
   ['02','Rising now','Heat 25','Ranked only by momentum: who is growing fastest against their own baseline.','/heat'],
-  ['03','The next 50','Current 100','The Current 50 plus ranks 51 to 100, with promotion watch around the line.','/current-100'],
+  ['03','Measured','Current 100','One scale for everyone: daily streams and growth, with a likely range for every rank.','/current-100'],
   ['04','Your rules','My Index','Grade artists on what you care about and build your own chart. See the fan-powered Community Index.','/my-index'],
   ['05','The legacy','All-Time 50','Career rankings, shared placements and the records behind them.','/all-time'],
   ['06','The numbers','Stream counter','Search songs, albums and artists. Compare totals and daily streams in a table.','/streams'],

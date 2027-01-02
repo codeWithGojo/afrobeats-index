@@ -1,18 +1,18 @@
 {
  "note": "Current 100 extension candidates. Collected by scripts/research/collect-extension.py. Editors complete bio, bioSource, editorialScore (0-100), reviewedAt, image (webp) and imageCredit; until then the artist ranks as provisional.",
- "checkedAt": "2026-12-25T12:04:28+00:00",
+ "checkedAt": "2027-01-02T04:42:39+00:00",
  "pool": [
   {
    "chart": "NG",
    "url": "https://kworb.net/spotify/country/ng_weekly.html",
-   "date": "2026-12-17",
-   "artists": 108
+   "date": "2026-12-31",
+   "artists": 115
   },
   {
    "chart": "ZA",
    "url": "https://kworb.net/spotify/country/za_weekly.html",
-   "date": "2026-12-17",
-   "artists": 345
+   "date": "2026-12-31",
+   "artists": 348
   }
  ],
  "candidates": [
@@ -29,7 +29,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/DJ_Zinhle",
     "description": "South African DJ and producer",
     "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Zinhle%20dj.jpg",
    "image": null,
@@ -44,7 +44,7 @@
      "chart": "Spotify weekly ZA (via Kworb)",
      "best": 1,
      "entries": 3,
-     "date": "2026-12-17",
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
@@ -70,7 +70,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Young_Stunna",
     "description": "South African singer",
     "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -84,58 +84,17 @@
     {
      "chart": "Spotify weekly ZA (via Kworb)",
      "best": 1,
-     "entries": 6,
-     "date": "2026-12-17",
+     "entries": 4,
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
    "streams": {
     "url": "https://kworb.net/spotify/artist/6WQFTzqYHmh8Ph2X0L0QLQ_songs.html",
-    "source_date": "2026-12-06",
-    "total": 409182892,
-    "daily": 583341,
-    "count": 90
-   },
-   "addedAt": "2026-11-27"
-  },
-  {
-   "slug": "sjava",
-   "name": "Sjava",
-   "spotifyId": "4RfOLIFy2xEmlWzXEVmLJn",
-   "country": "South Africa",
-   "countryCodes": [
-    "ZA"
-   ],
-   "identity": {
-    "wikidata": "http://www.wikidata.org/entity/Q47308060",
-    "wikipedia": "https://en.wikipedia.org/wiki/Sjava",
-    "description": "South African singer, rapper and actor",
-    "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
-   },
-   "photoSource": null,
-   "image": null,
-   "imageCredit": null,
-   "allTime": null,
-   "bio": null,
-   "bioSource": null,
-   "editorialScore": null,
-   "reviewedAt": null,
-   "charts": [
-    {
-     "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 5,
-     "entries": 5,
-     "date": "2026-12-17",
-     "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
-    }
-   ],
-   "streams": {
-    "url": "https://kworb.net/spotify/artist/4RfOLIFy2xEmlWzXEVmLJn_songs.html",
-    "source_date": "2026-12-05",
-    "total": 457005826,
-    "daily": 411850,
-    "count": 135
+    "source_date": "2026-12-28",
+    "total": 423810791,
+    "daily": 704030,
+    "count": 89
    },
    "addedAt": "2026-11-27"
   },
@@ -152,7 +111,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/DJ_Maphorisa",
     "description": "South African record producer, DJ, musician",
     "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -165,25 +124,25 @@
    "charts": [
     {
      "chart": "Spotify weekly NG (via Kworb)",
-     "best": 60,
+     "best": 53,
      "entries": 1,
-     "date": "2026-12-17",
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
     },
     {
      "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 6,
-     "entries": 7,
-     "date": "2026-12-17",
+     "best": 2,
+     "entries": 10,
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
    "streams": {
     "url": "https://kworb.net/spotify/artist/0mMqD2uqwvCjFvlzo6ayGi_songs.html",
-    "source_date": "2026-12-23",
-    "total": 1255538217,
-    "daily": 1245252,
-    "count": 312
+    "source_date": "2026-12-31",
+    "total": 1198626136,
+    "daily": 1148302,
+    "count": 289
    },
    "addedAt": "2026-11-27"
   },
@@ -200,7 +159,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Tyler_ICU",
     "description": "South African record producer",
     "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -213,9 +172,9 @@
    "charts": [
     {
      "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 6,
+     "best": 2,
      "entries": 1,
-     "date": "2026-12-17",
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
@@ -229,60 +188,19 @@
    "addedAt": "2026-11-27"
   },
   {
-   "slug": "mayorkun",
-   "name": "Mayorkun",
-   "spotifyId": "3DNCUaKdMZcMVJIS7yTskd",
-   "country": "Nigeria",
-   "countryCodes": [
-    "NG"
-   ],
-   "identity": {
-    "wikidata": "http://www.wikidata.org/entity/Q59655841",
-    "wikipedia": "https://en.wikipedia.org/wiki/Mayorkun",
-    "description": "Nigerian Singer, Songwriter and pianist",
-    "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
-   },
-   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Mayorkun%20Photo.jpeg",
-   "image": null,
-   "imageCredit": null,
-   "allTime": null,
-   "bio": null,
-   "bioSource": null,
-   "editorialScore": null,
-   "reviewedAt": null,
-   "charts": [
-    {
-     "chart": "Spotify weekly NG (via Kworb)",
-     "best": 14,
-     "entries": 2,
-     "date": "2026-12-17",
-     "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
-    }
-   ],
-   "streams": {
-    "url": "https://kworb.net/spotify/artist/3DNCUaKdMZcMVJIS7yTskd_songs.html",
-    "source_date": "2026-12-06",
-    "total": 404414235,
-    "daily": 449525,
-    "count": 71
-   },
-   "addedAt": "2026-11-27"
-  },
-  {
-   "slug": "zawadi-yamungu",
-   "name": "Zawadi Yamungu",
-   "spotifyId": "1cfkRhGxegzAt8KlgVF0vl",
+   "slug": "sjava",
+   "name": "Sjava",
+   "spotifyId": "4RfOLIFy2xEmlWzXEVmLJn",
    "country": "South Africa",
    "countryCodes": [
     "ZA"
    ],
    "identity": {
-    "wikidata": "http://www.wikidata.org/entity/Q139797959",
-    "wikipedia": null,
-    "description": null,
-    "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "wikidata": "http://www.wikidata.org/entity/Q47308060",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sjava",
+    "description": "South African singer, rapper and actor",
+    "match": "name",
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -295,59 +213,18 @@
    "charts": [
     {
      "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 16,
-     "entries": 2,
-     "date": "2026-12-17",
+     "best": 8,
+     "entries": 4,
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
    "streams": {
-    "url": "https://kworb.net/spotify/artist/1cfkRhGxegzAt8KlgVF0vl_songs.html",
-    "source_date": "2026-03-31",
-    "total": 12004425,
-    "daily": 10107,
-    "count": 10
-   },
-   "addedAt": "2026-11-27"
-  },
-  {
-   "slug": "lwah-ndlunkulu",
-   "name": "Lwah Ndlunkulu",
-   "spotifyId": "2h9NlcdGxIEnnh5aQuSeZ1",
-   "country": "South Africa",
-   "countryCodes": [
-    "ZA"
-   ],
-   "identity": {
-    "wikidata": "http://www.wikidata.org/entity/Q121505783",
-    "wikipedia": "https://en.wikipedia.org/wiki/Lwah_Ndlunkulu",
-    "description": "musical artist",
-    "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
-   },
-   "photoSource": null,
-   "image": null,
-   "imageCredit": null,
-   "allTime": null,
-   "bio": null,
-   "bioSource": null,
-   "editorialScore": null,
-   "reviewedAt": null,
-   "charts": [
-    {
-     "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 17,
-     "entries": 1,
-     "date": "2026-12-17",
-     "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
-    }
-   ],
-   "streams": {
-    "url": "https://kworb.net/spotify/artist/2h9NlcdGxIEnnh5aQuSeZ1_songs.html",
-    "source_date": "2026-06-10",
-    "total": 119852064,
-    "daily": 59436,
-    "count": 46
+    "url": "https://kworb.net/spotify/artist/4RfOLIFy2xEmlWzXEVmLJn_songs.html",
+    "source_date": "2026-12-25",
+    "total": 465552724,
+    "daily": 399081,
+    "count": 139
    },
    "addedAt": "2026-11-27"
   },
@@ -364,7 +241,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Naledi_Aphiwe",
     "description": "South African internet celebrity and singer",
     "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -377,9 +254,9 @@
    "charts": [
     {
      "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 18,
+     "best": 11,
      "entries": 1,
-     "date": "2026-12-17",
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
@@ -393,21 +270,21 @@
    "addedAt": "2026-12-21"
   },
   {
-   "slug": "zaylevelten",
-   "name": "Zaylevelten",
-   "spotifyId": "6eEW31SqGa8zKe3ibfTCdH",
+   "slug": "mayorkun",
+   "name": "Mayorkun",
+   "spotifyId": "3DNCUaKdMZcMVJIS7yTskd",
    "country": "Nigeria",
    "countryCodes": [
     "NG"
    ],
    "identity": {
-    "wikidata": "http://www.wikidata.org/entity/Q141626166",
-    "wikipedia": "https://en.wikipedia.org/wiki/Zaylevelten",
-    "description": "Nigerian singer (born 2003)",
+    "wikidata": "http://www.wikidata.org/entity/Q59655841",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mayorkun",
+    "description": "Nigerian Singer, Songwriter and pianist",
     "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
-   "photoSource": null,
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Mayorkun%20Photo.jpeg",
    "image": null,
    "imageCredit": null,
    "allTime": null,
@@ -418,61 +295,20 @@
    "charts": [
     {
      "chart": "Spotify weekly NG (via Kworb)",
-     "best": 19,
-     "entries": 6,
-     "date": "2026-12-17",
+     "best": 13,
+     "entries": 2,
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
     }
    ],
    "streams": {
-    "url": "https://kworb.net/spotify/artist/6eEW31SqGa8zKe3ibfTCdH_songs.html",
-    "source_date": "2026-12-15",
-    "total": 158432052,
-    "daily": 474337,
-    "count": 52
+    "url": "https://kworb.net/spotify/artist/3DNCUaKdMZcMVJIS7yTskd_songs.html",
+    "source_date": "2026-12-06",
+    "total": 404414235,
+    "daily": 449525,
+    "count": 71
    },
    "addedAt": "2026-11-27"
-  },
-  {
-   "slug": "jae5",
-   "name": "JAE5",
-   "spotifyId": "3NbqBIc16CNAe5nYSmHR3p",
-   "country": "Ghana",
-   "countryCodes": [
-    "GH"
-   ],
-   "identity": {
-    "wikidata": "http://www.wikidata.org/entity/Q109333506",
-    "wikipedia": "https://en.wikipedia.org/wiki/Jae5",
-    "description": "British-Ghanaian producer, engineer, songwriter",
-    "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
-   },
-   "photoSource": null,
-   "image": null,
-   "imageCredit": null,
-   "allTime": null,
-   "bio": null,
-   "bioSource": null,
-   "editorialScore": null,
-   "reviewedAt": null,
-   "charts": [
-    {
-     "chart": "Spotify weekly NG (via Kworb)",
-     "best": 22,
-     "entries": 1,
-     "date": "2026-12-17",
-     "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
-    }
-   ],
-   "streams": {
-    "url": "https://kworb.net/spotify/artist/3NbqBIc16CNAe5nYSmHR3p_songs.html",
-    "source_date": "2026-09-26",
-    "total": 283241095,
-    "daily": 164233,
-    "count": 23
-   },
-   "addedAt": "2026-12-21"
   },
   {
    "slug": "dlala-thukzin",
@@ -487,7 +323,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Dlala_Thukzin",
     "description": "South African Dance Music Producer",
     "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -500,18 +336,101 @@
    "charts": [
     {
      "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 23,
-     "entries": 5,
-     "date": "2026-12-17",
+     "best": 15,
+     "entries": 7,
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
    "streams": {
     "url": "https://kworb.net/spotify/artist/5kmceQl1Y7lveTVbcy5ycD_songs.html",
-    "source_date": "2026-12-20",
-    "total": 339728750,
-    "daily": 545240,
+    "source_date": "2026-12-31",
+    "total": 346145953,
+    "daily": 591134,
     "count": 100
+   },
+   "addedAt": "2026-11-27"
+  },
+  {
+   "slug": "mr-eazi",
+   "name": "Mr Eazi",
+   "spotifyId": "4TAoP0f9OuWZUesao43xUW",
+   "country": "Ghana / Nigeria",
+   "countryCodes": [
+    "GH",
+    "NG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q25345201",
+    "wikipedia": "https://en.wikipedia.org/wiki/Mr_Eazi",
+    "description": "Nigerian singer-songwriter (born 1991)",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T04:42:39+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Mr%20Eazi.png",
+   "image": null,
+   "imageCredit": null,
+   "allTime": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [
+    {
+     "chart": "Spotify weekly NG (via Kworb)",
+     "best": 16,
+     "entries": 2,
+     "date": "2026-12-31",
+     "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
+    }
+   ],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/4TAoP0f9OuWZUesao43xUW_songs.html",
+    "source_date": "2026-12-27",
+    "total": 1646730256,
+    "daily": 461545,
+    "count": 130
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "lwah-ndlunkulu",
+   "name": "Lwah Ndlunkulu",
+   "spotifyId": "2h9NlcdGxIEnnh5aQuSeZ1",
+   "country": "South Africa",
+   "countryCodes": [
+    "ZA"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q121505783",
+    "wikipedia": "https://en.wikipedia.org/wiki/Lwah_Ndlunkulu",
+    "description": "musical artist",
+    "match": "name",
+    "checkedAt": "2027-01-02T04:42:39+00:00"
+   },
+   "photoSource": null,
+   "image": null,
+   "imageCredit": null,
+   "allTime": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [
+    {
+     "chart": "Spotify weekly ZA (via Kworb)",
+     "best": 18,
+     "entries": 1,
+     "date": "2026-12-31",
+     "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
+    }
+   ],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/2h9NlcdGxIEnnh5aQuSeZ1_songs.html",
+    "source_date": "2026-06-10",
+    "total": 119852064,
+    "daily": 59436,
+    "count": 46
    },
    "addedAt": "2026-11-27"
   },
@@ -528,7 +447,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Boohle",
     "description": "South African singer",
     "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -541,9 +460,9 @@
    "charts": [
     {
      "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 24,
-     "entries": 2,
-     "date": "2026-12-17",
+     "best": 19,
+     "entries": 3,
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
@@ -569,7 +488,7 @@
     "wikipedia": null,
     "description": "Singer",
     "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -582,9 +501,9 @@
    "charts": [
     {
      "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 25,
-     "entries": 3,
-     "date": "2026-12-17",
+     "best": 21,
+     "entries": 2,
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
@@ -594,6 +513,88 @@
     "total": 75319990,
     "daily": 118002,
     "count": 80
+   },
+   "addedAt": "2026-11-27"
+  },
+  {
+   "slug": "zaylevelten",
+   "name": "Zaylevelten",
+   "spotifyId": "6eEW31SqGa8zKe3ibfTCdH",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q141626166",
+    "wikipedia": "https://en.wikipedia.org/wiki/Zaylevelten",
+    "description": "Nigerian singer (born 2003)",
+    "match": "name",
+    "checkedAt": "2027-01-02T04:42:39+00:00"
+   },
+   "photoSource": null,
+   "image": null,
+   "imageCredit": null,
+   "allTime": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [
+    {
+     "chart": "Spotify weekly NG (via Kworb)",
+     "best": 22,
+     "entries": 7,
+     "date": "2026-12-31",
+     "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
+    }
+   ],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/6eEW31SqGa8zKe3ibfTCdH_songs.html",
+    "source_date": "2026-12-25",
+    "total": 169885610,
+    "daily": 1145332,
+    "count": 52
+   },
+   "addedAt": "2026-11-27"
+  },
+  {
+   "slug": "zawadi-yamungu",
+   "name": "Zawadi Yamungu",
+   "spotifyId": "1cfkRhGxegzAt8KlgVF0vl",
+   "country": "South Africa",
+   "countryCodes": [
+    "ZA"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q139797959",
+    "wikipedia": null,
+    "description": null,
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T04:42:39+00:00"
+   },
+   "photoSource": null,
+   "image": null,
+   "imageCredit": null,
+   "allTime": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [
+    {
+     "chart": "Spotify weekly ZA (via Kworb)",
+     "best": 23,
+     "entries": 2,
+     "date": "2026-12-31",
+     "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
+    }
+   ],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/1cfkRhGxegzAt8KlgVF0vl_songs.html",
+    "source_date": "2026-03-31",
+    "total": 12004425,
+    "daily": 10107,
+    "count": 10
    },
    "addedAt": "2026-11-27"
   },
@@ -610,7 +611,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Kabza_de_Small",
     "description": "South African producer and DJ (born 1992)",
     "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -622,19 +623,26 @@
    "reviewedAt": null,
    "charts": [
     {
+     "chart": "Spotify weekly NG (via Kworb)",
+     "best": 179,
+     "entries": 1,
+     "date": "2026-12-31",
+     "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
+    },
+    {
      "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 29,
-     "entries": 12,
-     "date": "2026-12-17",
+     "best": 24,
+     "entries": 10,
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
    "streams": {
     "url": "https://kworb.net/spotify/artist/1bNjWBFWsAAzZSR59lRdpR_songs.html",
-    "source_date": "2026-12-23",
-    "total": 956714943,
-    "daily": 1071846,
-    "count": 342
+    "source_date": "2026-12-31",
+    "total": 947785569,
+    "daily": 995223,
+    "count": 339
    },
    "addedAt": "2026-11-27"
   },
@@ -651,7 +659,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Nkosazana_Daughter",
     "description": "Musical artist",
     "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Nkosazana%20Daughter%20at%20SXSW%202025%2002.jpg",
    "image": null,
@@ -664,9 +672,9 @@
    "charts": [
     {
      "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 29,
-     "entries": 2,
-     "date": "2026-12-17",
+     "best": 24,
+     "entries": 3,
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
@@ -693,7 +701,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Zee_Nxumalo",
     "description": "Swati-South African singer and songwriter",
     "match": "name",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -706,9 +714,9 @@
    "charts": [
     {
      "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 30,
+     "best": 28,
      "entries": 6,
-     "date": "2026-12-17",
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
@@ -722,21 +730,21 @@
    "addedAt": "2026-11-27"
   },
   {
-   "slug": "zinoleesky",
-   "name": "Zinoleesky",
-   "spotifyId": "6Kp3KWPiVgi33DkJqo9T4g",
-   "country": "Nigeria",
+   "slug": "tiakola",
+   "name": "Tiakola",
+   "spotifyId": "3vUMXQ9kPnZAQkMkZZ7Hfh",
+   "country": "Democratic Republic of the Congo",
    "countryCodes": [
-    "NG"
+    "CD"
    ],
    "identity": {
-    "wikidata": "http://www.wikidata.org/entity/Q108181101",
-    "wikipedia": "https://en.wikipedia.org/wiki/Zinoleesky",
-    "description": "Nigerian singer-songwriter and rapper",
+    "wikidata": "http://www.wikidata.org/entity/Q110409381",
+    "wikipedia": "https://en.wikipedia.org/wiki/Tiakola",
+    "description": "French singer",
     "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
-   "photoSource": null,
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/TiakolaConcert.jpg",
    "image": null,
    "imageCredit": null,
    "allTime": null,
@@ -747,20 +755,20 @@
    "charts": [
     {
      "chart": "Spotify weekly NG (via Kworb)",
-     "best": 32,
-     "entries": 9,
-     "date": "2026-12-17",
+     "best": 31,
+     "entries": 2,
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
     }
    ],
    "streams": {
-    "url": "https://kworb.net/spotify/artist/6Kp3KWPiVgi33DkJqo9T4g_songs.html",
-    "source_date": "2026-12-22",
-    "total": 649286818,
-    "daily": 1355734,
-    "count": 69
+    "url": "https://kworb.net/spotify/artist/3vUMXQ9kPnZAQkMkZZ7Hfh_songs.html",
+    "source_date": "2026-12-30",
+    "total": 4584004404,
+    "daily": 4475002,
+    "count": 153
    },
-   "addedAt": "2026-11-27"
+   "addedAt": "2027-01-02"
   },
   {
    "slug": "simmy",
@@ -775,7 +783,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Simmy",
     "description": "South African singer-songwriter",
     "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Simmy.png",
    "image": null,
@@ -788,9 +796,9 @@
    "charts": [
     {
      "chart": "Spotify weekly ZA (via Kworb)",
-     "best": 48,
-     "entries": 1,
-     "date": "2026-12-17",
+     "best": 47,
+     "entries": 2,
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
@@ -804,57 +812,19 @@
    "addedAt": "2026-11-27"
   },
   {
-   "slug": "dremo",
-   "name": "Dremo",
-   "spotifyId": "47fErV0VDIx6PmuhtWGTYu",
-   "country": "Nigeria",
+   "slug": "babalwa-m",
+   "name": "Babalwa M",
+   "spotifyId": "0dUHzfa2msKEpMevzsdwqG",
+   "country": "South Africa",
    "countryCodes": [
-    "NG"
+    "ZA"
    ],
    "identity": {
-    "wikidata": "http://www.wikidata.org/entity/Q108333151",
-    "wikipedia": "https://en.wikipedia.org/wiki/Dremo",
-    "description": "Nigerian songwriter, singer, record producer, recording artist, and stage performer",
-    "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
-   },
-   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Dremo.jpg",
-   "image": null,
-   "imageCredit": null,
-   "allTime": null,
-   "bio": null,
-   "bioSource": null,
-   "editorialScore": null,
-   "reviewedAt": null,
-   "charts": [
-    {
-     "chart": "Spotify weekly NG (via Kworb)",
-     "best": 54,
-     "entries": 1,
-     "date": "2026-12-17",
-     "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
-    }
-   ],
-   "streams": {
-    "url": "https://kworb.net/spotify/artist/47fErV0VDIx6PmuhtWGTYu_songs.html",
-    "error": "HTTP Error 404: Not Found"
-   },
-   "addedAt": "2026-12-21"
-  },
-  {
-   "slug": "qing-madi",
-   "name": "Qing Madi",
-   "spotifyId": "0ZvsEkINadmEV4qzS4ollh",
-   "country": "Nigeria",
-   "countryCodes": [
-    "NG"
-   ],
-   "identity": {
-    "wikidata": "http://www.wikidata.org/entity/Q120001835",
-    "wikipedia": "https://en.wikipedia.org/wiki/Qing_Madi",
-    "description": "Nigerian singer, songwriter and dancer",
-    "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "wikidata": "http://www.wikidata.org/entity/Q131118725",
+    "wikipedia": "https://en.wikipedia.org/wiki/Babalwa_M",
+    "description": "South African singer-songwriter",
+    "match": "name",
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -866,21 +836,21 @@
    "reviewedAt": null,
    "charts": [
     {
-     "chart": "Spotify weekly NG (via Kworb)",
-     "best": 56,
-     "entries": 2,
-     "date": "2026-12-17",
-     "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
+     "chart": "Spotify weekly ZA (via Kworb)",
+     "best": 50,
+     "entries": 3,
+     "date": "2026-12-31",
+     "sourceUrl": "https://kworb.net/spotify/country/za_weekly.html"
     }
    ],
    "streams": {
-    "url": "https://kworb.net/spotify/artist/0ZvsEkINadmEV4qzS4ollh_songs.html",
-    "source_date": "2026-12-13",
-    "total": 311506057,
-    "daily": 295106,
-    "count": 53
+    "url": "https://kworb.net/spotify/artist/0dUHzfa2msKEpMevzsdwqG_songs.html",
+    "source_date": "2026-10-28",
+    "total": 354449131,
+    "daily": 288194,
+    "count": 88
    },
-   "addedAt": "2026-12-14"
+   "addedAt": "2027-01-02"
   },
   {
    "slug": "txc",
@@ -895,7 +865,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/TxC",
     "description": "South African DJ and record production duo",
     "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -908,17 +878,17 @@
    "charts": [
     {
      "chart": "Spotify weekly NG (via Kworb)",
-     "best": 57,
+     "best": 54,
      "entries": 1,
-     "date": "2026-12-17",
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
     }
    ],
    "streams": {
     "url": "https://kworb.net/spotify/artist/25j9xL1MTyuycuB2xy2Q9g_songs.html",
-    "source_date": "2026-12-11",
-    "total": 133277070,
-    "daily": 215800,
+    "source_date": "2026-12-28",
+    "total": 137448926,
+    "daily": 245389,
     "count": 27
    },
    "addedAt": "2026-11-27"
@@ -936,7 +906,7 @@
     "wikipedia": null,
     "description": "South African musician",
     "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -949,9 +919,9 @@
    "charts": [
     {
      "chart": "Spotify weekly NG (via Kworb)",
-     "best": 57,
+     "best": 54,
      "entries": 1,
-     "date": "2026-12-17",
+     "date": "2026-12-31",
      "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
     }
    ],
@@ -961,47 +931,6 @@
     "total": 383063775,
     "daily": 375799,
     "count": 98
-   },
-   "addedAt": "2026-11-27"
-  },
-  {
-   "slug": "dj-snake",
-   "name": "DJ Snake",
-   "spotifyId": "540vIaP2JwjQb9dm3aArA4",
-   "country": "Algeria",
-   "countryCodes": [
-    "DZ"
-   ],
-   "identity": {
-    "wikidata": "http://www.wikidata.org/entity/Q16728588",
-    "wikipedia": "https://en.wikipedia.org/wiki/DJ_Snake",
-    "description": "French record producer (born 1986)",
-    "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
-   },
-   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/DJS-Presskit05%20%28cropped%29.jpg",
-   "image": null,
-   "imageCredit": null,
-   "allTime": null,
-   "bio": null,
-   "bioSource": null,
-   "editorialScore": null,
-   "reviewedAt": null,
-   "charts": [
-    {
-     "chart": "Spotify weekly NG (via Kworb)",
-     "best": 63,
-     "entries": 1,
-     "date": "2026-12-17",
-     "sourceUrl": "https://kworb.net/spotify/country/ng_weekly.html"
-    }
-   ],
-   "streams": {
-    "url": "https://kworb.net/spotify/artist/540vIaP2JwjQb9dm3aArA4_songs.html",
-    "source_date": "2026-12-24",
-    "total": 16625113740,
-    "daily": 4717677,
-    "count": 227
    },
    "addedAt": "2026-11-27"
   },
@@ -1018,7 +947,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/D%27banj",
     "description": "Nigerian singer",
     "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/D%27banjawards.jpg",
    "image": "/artists/d-banj.jpg",
@@ -1054,7 +983,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Yemi_Alade",
     "description": "Nigerian singer and songwriter",
     "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Yemi%20Alade%20studio%20portrait.jpg",
    "image": "yemialade.jpg",
@@ -1090,7 +1019,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Sarkodie_(rapper)",
     "description": "Ghanaian rapper, songwriter, and entrepreneur (born 1985)",
     "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Sarkodie-1%20%28cropped%29.jpg",
    "image": "/artists/sarkodie.jpg",
@@ -1126,7 +1055,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/KiDi",
     "description": "Ghanaian musician",
     "match": "spotify-id",
-    "checkedAt": "2026-12-25T12:04:28+00:00"
+    "checkedAt": "2027-01-02T04:42:39+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Kidi%20at%203%20Music%20Awards%2022%2045.jpg",
    "image": "/artists/kidi.jpg",
@@ -1170,61 +1099,6 @@
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "16Sxr5Kd5KJIUXTUVtmVOV",
-   "name": "Mshinwemali",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "7a3R5VMZYPhutTAMipMBAc",
-   "name": "Sne Ntuli",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "0FbbF0rKiD7zN90OMJqCn7",
-   "name": "G-Jealous",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "0lHE0lpGvHJWcbieicn5wM",
-   "name": "Terry Apala",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "6Wqpl1YTjgy5TiTluzFzjx",
-   "name": "Tman Xpress",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "5MJ5f1XKD9yu7aWfG8OGjz",
-   "name": "Mellow & Sleazy",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "2Ns3GuAU2LYllDr7z20d0e",
-   "name": "No Limit",
-   "reason": "no Wikidata item with an African country"
-  },
-  {
-   "spotifyId": "3vUMXQ9kPnZAQkMkZZ7Hfh",
-   "name": "Tiakola",
-   "reason": "no Wikidata item with an African country"
-  },
-  {
-   "spotifyId": "6BbceEVcjow8mhQPYK3eBK",
-   "name": "Skread",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "1g6DVpTS6w8meqwY8QGy1L",
-   "name": "Thatohatsi",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "1rz8BeoVHWRTcj2253dM85",
-   "name": "Shaunmusiq",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
    "spotifyId": "5QsdUm4JfKqNnFEplkhV1i",
    "name": "Xduppy",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
@@ -1260,8 +1134,13 @@
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "5ywjxFhmhHGQBsK3DundNf",
-   "name": "Peruzzi",
+   "spotifyId": "6Wqpl1YTjgy5TiTluzFzjx",
+   "name": "Tman Xpress",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "5MJ5f1XKD9yu7aWfG8OGjz",
+   "name": "Mellow & Sleazy",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
@@ -1285,53 +1164,63 @@
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "3I2EdUYrhKmG2ghjrSPojl",
-   "name": "Abefe",
+   "spotifyId": "16Sxr5Kd5KJIUXTUVtmVOV",
+   "name": "Mshinwemali",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "58JKLeDfIeeOYujvF1UMQS",
-   "name": "Muyeez",
+   "spotifyId": "7a3R5VMZYPhutTAMipMBAc",
+   "name": "Sne Ntuli",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "0121YCqriy1eZhzFjZFCjg",
-   "name": "Skopoloti",
+   "spotifyId": "0FbbF0rKiD7zN90OMJqCn7",
+   "name": "G-Jealous",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "4s71T1xXbURAEiIiRs8psm",
-   "name": "Malebuli",
+   "spotifyId": "3TAuv0wVtWx12GLfYwKR3N",
+   "name": "KaMaphanga",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "6AmSiS6uXD734FEQmoRAMx",
-   "name": "DJ Lace",
+   "spotifyId": "5ywjxFhmhHGQBsK3DundNf",
+   "name": "Peruzzi",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "5e20FnH1vyHXZId8SMW4H8",
-   "name": "FunkTone",
+   "spotifyId": "4DWfKYzfyjWyiUiQKvUG7W",
+   "name": "CalebX",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "6d55WqAPu5RQ3HDxdYsPwo",
-   "name": "Thobani White",
+   "spotifyId": "7teZ4zNMpfoL08Xl6WapTS",
+   "name": "Inter B",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "1UwTwoC4T1i6vzwsQgIWB0",
-   "name": "Feza",
+   "spotifyId": "4OpHjO2THasGGUeAoSqJLy",
+   "name": "Draad",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "3XpBO9TZxfQtfKXg8guWYI",
-   "name": "Kidd Carder",
+   "spotifyId": "7AE6YSdoxlOzzW4kaYcNdi",
+   "name": "Jay Music",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "5mcQQWaTilvZ99xmDg9LCU",
-   "name": "Nkeshemba",
+   "spotifyId": "7dNuDxuZN795qebo6RlTwK",
+   "name": "255",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "1g6DVpTS6w8meqwY8QGy1L",
+   "name": "Thatohatsi",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "1rz8BeoVHWRTcj2253dM85",
+   "name": "Shaunmusiq",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
@@ -1360,23 +1249,28 @@
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "4DWfKYzfyjWyiUiQKvUG7W",
-   "name": "CalebX",
+   "spotifyId": "6AmSiS6uXD734FEQmoRAMx",
+   "name": "DJ Lace",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "7teZ4zNMpfoL08Xl6WapTS",
-   "name": "Inter B",
+   "spotifyId": "5e20FnH1vyHXZId8SMW4H8",
+   "name": "FunkTone",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "4OpHjO2THasGGUeAoSqJLy",
-   "name": "Draad",
+   "spotifyId": "6d55WqAPu5RQ3HDxdYsPwo",
+   "name": "Thobani White",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "7AE6YSdoxlOzzW4kaYcNdi",
-   "name": "Jay Music",
+   "spotifyId": "3I2EdUYrhKmG2ghjrSPojl",
+   "name": "Abefe",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "58JKLeDfIeeOYujvF1UMQS",
+   "name": "Muyeez",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
@@ -1385,8 +1279,108 @@
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "2ckRDcWI4kPdGiPZxEPJrx",
-   "name": "OmaThwala",
+   "spotifyId": "0121YCqriy1eZhzFjZFCjg",
+   "name": "Skopoloti",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "4s71T1xXbURAEiIiRs8psm",
+   "name": "Malebuli",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "4v7teU7vW1QTe4GPPCSLD3",
+   "name": "Benzoo",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "1nVEvn7RMNxj27rn0WE13E",
+   "name": "Mr JazziQ",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "1UwTwoC4T1i6vzwsQgIWB0",
+   "name": "Feza",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "6jUYsFkr46ErYnMV82HgQ8",
+   "name": "MK Productions",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "42UXAwhimj87O57qHgAHAv",
+   "name": "Blaqseed",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "3Zitl6LH3wMw1j9KSDKNcJ",
+   "name": "I 2thousand",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "0lHE0lpGvHJWcbieicn5wM",
+   "name": "Terry Apala",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "5csAaiFcC1qKkVPgUJfXID",
+   "name": "Zulu Queens",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "5kwZB1xNLgB3lln1JGS2B9",
+   "name": "MaWhoo",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "3XpBO9TZxfQtfKXg8guWYI",
+   "name": "Kidd Carder",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "46R9PUVbIOMjSUtMsQZbQq",
+   "name": "Sam Deep",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "7kIugQ8wJXbh4k72hgMuyK",
+   "name": "Nia Pearl",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "3NzhVoa20crNtp1p4zE8um",
+   "name": "Mano",
+   "reason": "no Wikidata item with an African country"
+  },
+  {
+   "spotifyId": "5mcQQWaTilvZ99xmDg9LCU",
+   "name": "Nkeshemba",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "2k4BorccGemzBPjIRkT5Pa",
+   "name": "Txmmyily",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "0iy6SpAZnBvSYpBw2bFoUQ",
+   "name": "PLG Chanty",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "0JQngxUcKlWPmUklxDidWb",
+   "name": "Gusba Banana",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "1bdFOgbMj88P4JSQURSjlT",
+   "name": "Primo ZA",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "3CyKLwlqtYmQxNt4cWflKx",
+   "name": "scottyolorin",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
@@ -1410,28 +1404,33 @@
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "5csAaiFcC1qKkVPgUJfXID",
-   "name": "Zulu Queens",
+   "spotifyId": "0rkl0hmiFT3sfcRFm7gzHi",
+   "name": "W4DE",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "5kwZB1xNLgB3lln1JGS2B9",
-   "name": "MaWhoo",
+   "spotifyId": "35l6bXa97M4hhvQ3e058PZ",
+   "name": "WAVE$TAR",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "2k4BorccGemzBPjIRkT5Pa",
-   "name": "Txmmyily",
+   "spotifyId": "5KbCVC6DvprtEp30AA093z",
+   "name": "DaveTheOracle",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "04YRKHV66wdlYt3hQ92HRZ",
-   "name": "SIHAYO",
+   "spotifyId": "7zlPsI1JA3iBmLOZIlLRQ7",
+   "name": "Sami'Kay",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "6OtlecLaA62XUdzRZDSeBz",
-   "name": "Shenge Wasehlalankosi",
+   "spotifyId": "097avcLSXeGUxB4yg58Qom",
+   "name": "Rox Roberson",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "7ch05S0MB1zfGB50F7PRCL",
+   "name": "Misokuhle",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
@@ -1465,98 +1464,28 @@
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "0rkl0hmiFT3sfcRFm7gzHi",
-   "name": "W4DE",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "4v7teU7vW1QTe4GPPCSLD3",
-   "name": "Benzoo",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "1nVEvn7RMNxj27rn0WE13E",
-   "name": "Mr JazziQ",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "6jUYsFkr46ErYnMV82HgQ8",
-   "name": "MK Productions",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "42UXAwhimj87O57qHgAHAv",
-   "name": "Blaqseed",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "46R9PUVbIOMjSUtMsQZbQq",
-   "name": "Sam Deep",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "7kIugQ8wJXbh4k72hgMuyK",
-   "name": "Nia Pearl",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "3NzhVoa20crNtp1p4zE8um",
-   "name": "Mano",
-   "reason": "no Wikidata item with an African country"
-  },
-  {
-   "spotifyId": "3CyKLwlqtYmQxNt4cWflKx",
-   "name": "scottyolorin",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "35l6bXa97M4hhvQ3e058PZ",
-   "name": "WAVE$TAR",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "5KbCVC6DvprtEp30AA093z",
-   "name": "DaveTheOracle",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "1X7glgDhqNq1qn0Qv9g3K4",
-   "name": "Tempoe",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "7qW54SKGCLpQmny8mOL9wT",
-   "name": "Empro",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "09CY8fzqhZHR7rQAULoreI",
-   "name": "Mlindo The Vocalist",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "4jhZ5khxnhWSQyH9GM9WZZ",
-   "name": "Culture Motion",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
-   "spotifyId": "73BxSTlHA75wmlJ4yPxaBc",
-   "name": "Pro-Tee",
-   "reason": "no unique Wikidata musician for this Spotify ID or name"
-  },
-  {
    "spotifyId": "1raznef8uIDK0SAlPabb86",
    "name": "Funky Qla",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "1MSTGFMPxpZD05uY1EnD5w",
-   "name": "Mahostela 97",
+   "spotifyId": "6OnsnxQ7sqm2kbreJrhQjS",
+   "name": "Kaycherlow NLL",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   },
   {
-   "spotifyId": "0iy6SpAZnBvSYpBw2bFoUQ",
-   "name": "PLG Chanty",
+   "spotifyId": "4MunDlTichtF1P0MiseovJ",
+   "name": "Cliff Kayden",
+   "reason": "no unique Wikidata musician for this Spotify ID or name"
+  },
+  {
+   "spotifyId": "2Ns3GuAU2LYllDr7z20d0e",
+   "name": "No Limit",
+   "reason": "no Wikidata item with an African country"
+  },
+  {
+   "spotifyId": "6BbceEVcjow8mhQPYK3eBK",
+   "name": "Skread",
    "reason": "no unique Wikidata musician for this Spotify ID or name"
   }
  ]

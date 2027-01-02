@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-24T16:56:57.423341+00:00",
+  "asOf": "2026-12-25T11:58:21.930066+00:00",
   "artists": [
     {
-      "slug": "asake",
-      "name": "Asake",
+      "slug": "seyi-vibez",
+      "name": "Seyi Vibez",
       "rank": 1,
-      "score": 85.090452,
+      "score": 90.228548,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -16,42 +16,137 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 97.81699638559255,
-          "momentum": 62.61801445981835,
-          "editorial": 100,
-          "activity": 68
+          "recentStreams": 92.90643997037016,
+          "momentum": 88.94517446985972,
+          "editorial": 96.9,
+          "activity": 75
         },
         "points": {
-          "recentStreams": 34.23594873495739,
-          "momentum": 15.654503614954587,
-          "editorial": 25,
-          "activity": 10.2
+          "recentStreams": 32.51725398962956,
+          "momentum": 22.23629361746493,
+          "editorial": 24.225,
+          "activity": 11.25
         },
-        "rawScore": 85.090452,
+        "rawScore": 90.228548,
         "smoothedEditions": 1,
         "targetRank": 1,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
-          "dailyAverage": 5650063.333333333,
-          "readings": 3,
-          "from": "2026-12-21",
-          "to": "2026-12-23",
+          "dailyAverage": 4296840,
+          "readings": 2,
+          "from": "2026-12-22",
+          "to": "2026-12-24",
           "windowDays": 3,
-          "staleDays": 2,
-          "maximumDaily": 6508359,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
-          "ratio": 1.0786761279219437,
+          "ratio": 1.263331796890333,
           "available": true,
           "basis": "prior-days",
           "freshness": 1,
-          "unfadedScore": 62.61801445981835,
-          "thisWeek": 6029600,
-          "baseline": 5589815,
+          "unfadedScore": 88.94517446985972,
+          "thisWeek": 4940319,
+          "baseline": 3910547.5,
           "baselineFrom": "2026-12-20",
           "baselineTo": "2026-12-22"
+        },
+        "editorial": {
+          "score": 96.9,
+          "effective": 96.9,
+          "reviewedAt": "2026-12-24",
+          "ageDays": 1,
+          "factor": 1,
+          "median": 86.41346068181645,
+          "rawEditorialContribution": 83.08093492437362,
+          "editorialMaximum": 87.06840185755347
+        },
+        "activity": {
+          "score": 75,
+          "signals": [
+            {
+              "kind": "release",
+              "label": "New release: Korin (feat. Burna Boy)",
+              "points": 40,
+              "date": "2026-12-17",
+              "sourceUrl": "https://open.spotify.com/track/3DeUqiIXw3wKmSdBnkHcBT"
+            },
+            {
+              "kind": "chart",
+              "label": "7 TurnTable Top 100 entries, best #6",
+              "points": 35,
+              "date": "2026-12-10",
+              "sourceUrl": "https://www.turntablecharts.com/charts/1"
+            }
+          ]
+        },
+        "editorialContribution": 24.225,
+        "editorialWeight": 25,
+        "streamWeight": 35,
+        "listenerWeight": 0,
+        "streamsIndex": 92.90643997037016,
+        "streamCoverage": [
+          "spotify"
+        ],
+        "rawEditorialContribution": 83.08093492437362,
+        "editorialMaximum": 87.06840185755347,
+        "baselineDate": "2026-10-05",
+        "previousScore": 74.736192
+      }
+    },
+    {
+      "slug": "asake",
+      "name": "Asake",
+      "rank": 2,
+      "score": 86.205765,
+      "scoreBreakdown": {
+        "version": 2,
+        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
+        "weights": {
+          "recentStreams": 35,
+          "momentum": 25,
+          "editorial": 25,
+          "activity": 15
+        },
+        "components": {
+          "recentStreams": 98.06141257624152,
+          "momentum": 66.73708349938023,
+          "editorial": 100,
+          "activity": 68
+        },
+        "points": {
+          "recentStreams": 34.32149440168453,
+          "momentum": 16.68427087484506,
+          "editorial": 25,
+          "activity": 10.2
+        },
+        "rawScore": 86.205765,
+        "smoothedEditions": 1,
+        "targetRank": 2,
+        "capped": false,
+        "maxMovePlaces": 15,
+        "recentStreams": {
+          "dailyAverage": 6015214.666666667,
+          "readings": 3,
+          "from": "2026-12-22",
+          "to": "2026-12-24",
+          "windowDays": 3,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
+          "logFloorDaily": 10000
+        },
+        "momentum": {
+          "ratio": 1.1056766632111126,
+          "available": true,
+          "basis": "prior-days",
+          "freshness": 1,
+          "unfadedScore": 66.73708349938023,
+          "thisWeek": 6302093,
+          "baseline": 5699761.25,
+          "baselineFrom": "2026-12-20",
+          "baselineTo": "2026-12-23"
         },
         "editorial": {
           "score": 100,
@@ -93,21 +188,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 97.81699638559255,
+        "streamsIndex": 98.06141257624152,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 86.1244785300025,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 79.518433
+        "previousScore": 85.090452
       }
     },
     {
-      "slug": "wizkid",
-      "name": "Wizkid",
-      "rank": 2,
-      "score": 82.134159,
+      "slug": "rema",
+      "name": "Rema",
+      "rank": 3,
+      "score": 82.645791,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -118,42 +213,137 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 97.95434380528188,
-          "momentum": 55.50055319513233,
+          "recentStreams": 95.06063225435797,
+          "momentum": 61.498279190428434,
+          "editorial": 100,
+          "activity": 60
+        },
+        "points": {
+          "recentStreams": 33.27122128902529,
+          "momentum": 15.37456979760711,
+          "editorial": 25,
+          "activity": 9
+        },
+        "rawScore": 82.645791,
+        "smoothedEditions": 1,
+        "targetRank": 3,
+        "capped": false,
+        "maxMovePlaces": 15,
+        "recentStreams": {
+          "dailyAverage": 4945420,
+          "readings": 3,
+          "from": "2026-12-22",
+          "to": "2026-12-24",
+          "windowDays": 3,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
+          "logFloorDaily": 10000
+        },
+        "momentum": {
+          "ratio": 1.0714509177182332,
+          "available": true,
+          "basis": "prior-days",
+          "freshness": 1,
+          "unfadedScore": 61.498279190428434,
+          "thisWeek": 5105563,
+          "baseline": 4765092.75,
+          "baselineFrom": "2026-12-20",
+          "baselineTo": "2026-12-23"
+        },
+        "editorial": {
+          "score": 100,
+          "effective": 100,
+          "reviewedAt": "2026-12-24",
+          "ageDays": 1,
+          "factor": 1,
+          "median": 86.41346068181645,
+          "rawEditorialContribution": 85.79666009486992,
+          "editorialMaximum": 87.06840185755347
+        },
+        "activity": {
+          "score": 60,
+          "signals": [
+            {
+              "kind": "release",
+              "label": "New release: Velvet",
+              "points": 25,
+              "date": "2026-11-20",
+              "sourceUrl": "https://open.spotify.com/track/46eFAhTemPWwNG0Z8yIsKl"
+            },
+            {
+              "kind": "chart",
+              "label": "5 TurnTable Top 100 entries, best #7",
+              "points": 35,
+              "date": "2026-12-10",
+              "sourceUrl": "https://www.turntablecharts.com/charts/1"
+            }
+          ]
+        },
+        "editorialContribution": 25,
+        "editorialWeight": 25,
+        "streamWeight": 35,
+        "listenerWeight": 0,
+        "streamsIndex": 95.06063225435797,
+        "streamCoverage": [
+          "spotify"
+        ],
+        "rawEditorialContribution": 85.79666009486992,
+        "editorialMaximum": 87.06840185755347,
+        "baselineDate": "2026-10-05",
+        "previousScore": 81.21604
+      }
+    },
+    {
+      "slug": "wizkid",
+      "name": "Wizkid",
+      "rank": 4,
+      "score": 82.007674,
+      "scoreBreakdown": {
+        "version": 2,
+        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
+        "weights": {
+          "recentStreams": 35,
+          "momentum": 25,
+          "editorial": 25,
+          "activity": 15
+        },
+        "components": {
+          "recentStreams": 97.73280422748323,
+          "momentum": 55.304768905111075,
           "editorial": 98.1,
           "activity": 63
         },
         "points": {
-          "recentStreams": 34.28402033184866,
-          "momentum": 13.875138298783083,
+          "recentStreams": 34.20648147961913,
+          "momentum": 13.826192226277769,
           "editorial": 24.525,
           "activity": 9.45
         },
-        "rawScore": 82.134159,
+        "rawScore": 82.007674,
         "smoothedEditions": 1,
-        "targetRank": 2,
+        "targetRank": 4,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
-          "dailyAverage": 5700560.333333333,
+          "dailyAverage": 5887592.333333333,
           "readings": 3,
-          "from": "2026-12-21",
-          "to": "2026-12-23",
+          "from": "2026-12-22",
+          "to": "2026-12-24",
           "windowDays": 3,
-          "staleDays": 2,
-          "maximumDaily": 6508359,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
-          "ratio": 1.0335658622558594,
+          "ratio": 1.0323520165505644,
           "available": true,
           "basis": "prior-days",
           "freshness": 1,
-          "unfadedScore": 55.50055319513233,
-          "thisWeek": 5922423,
-          "baseline": 5730087.666666667,
+          "unfadedScore": 55.304768905111075,
+          "thisWeek": 5965107,
+          "baseline": 5778171.5,
           "baselineFrom": "2026-12-20",
-          "baselineTo": "2026-12-22"
+          "baselineTo": "2026-12-23"
         },
         "editorial": {
           "score": 98.1,
@@ -195,21 +385,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 97.95434380528188,
+        "streamsIndex": 97.73280422748323,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 81.51368589089539,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 80.873006
+        "previousScore": 82.134159
       }
     },
     {
-      "slug": "fola",
-      "name": "FOLA",
-      "rank": 3,
-      "score": 81.462921,
+      "slug": "davido",
+      "name": "Davido",
+      "rank": 5,
+      "score": 80.661671,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -220,42 +410,137 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 89.1239852460031,
-          "momentum": 56.17810565940165,
+          "recentStreams": 86.39126988340699,
+          "momentum": 71.69890707754735,
+          "editorial": 100,
+          "activity": 50
+        },
+        "points": {
+          "recentStreams": 30.236944459192447,
+          "momentum": 17.924726769386837,
+          "editorial": 25,
+          "activity": 7.5
+        },
+        "rawScore": 80.661671,
+        "smoothedEditions": 1,
+        "targetRank": 5,
+        "capped": false,
+        "maxMovePlaces": 15,
+        "recentStreams": {
+          "dailyAverage": 2808643.3333333335,
+          "readings": 3,
+          "from": "2026-12-22",
+          "to": "2026-12-24",
+          "windowDays": 3,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
+          "logFloorDaily": 10000
+        },
+        "momentum": {
+          "ratio": 1.1391004059511325,
+          "available": true,
+          "basis": "prior-days",
+          "freshness": 1,
+          "unfadedScore": 71.69890707754735,
+          "thisWeek": 3018769,
+          "baseline": 2650134.25,
+          "baselineFrom": "2026-12-20",
+          "baselineTo": "2026-12-23"
+        },
+        "editorial": {
+          "score": 100,
+          "effective": 100,
+          "reviewedAt": "2026-12-24",
+          "ageDays": 1,
+          "factor": 1,
+          "median": 86.41346068181645,
+          "rawEditorialContribution": 87.06840185755347,
+          "editorialMaximum": 87.06840185755347
+        },
+        "activity": {
+          "score": 50,
+          "signals": [
+            {
+              "kind": "release",
+              "label": "New release: PARTY",
+              "points": 25,
+              "date": "2026-11-05",
+              "sourceUrl": "https://open.spotify.com/track/4uyr0Cw61kDhk0JBJOfDAK"
+            },
+            {
+              "kind": "chart",
+              "label": "5 TurnTable Top 100 entries, best #12",
+              "points": 25,
+              "date": "2026-12-10",
+              "sourceUrl": "https://www.turntablecharts.com/charts/1"
+            }
+          ]
+        },
+        "editorialContribution": 25,
+        "editorialWeight": 25,
+        "streamWeight": 35,
+        "listenerWeight": 0,
+        "streamsIndex": 86.39126988340699,
+        "streamCoverage": [
+          "spotify"
+        ],
+        "rawEditorialContribution": 87.06840185755347,
+        "editorialMaximum": 87.06840185755347,
+        "baselineDate": "2026-10-05",
+        "previousScore": 77.138763
+      }
+    },
+    {
+      "slug": "fola",
+      "name": "FOLA",
+      "rank": 6,
+      "score": 79.902336,
+      "scoreBreakdown": {
+        "version": 2,
+        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
+        "weights": {
+          "recentStreams": 35,
+          "momentum": 25,
+          "editorial": 25,
+          "activity": 15
+        },
+        "components": {
+          "recentStreams": 88.54143361495078,
+          "momentum": 50.751335829805484,
           "editorial": 99.9,
           "activity": 75
         },
         "points": {
-          "recentStreams": 31.193394836101085,
-          "momentum": 14.044526414850413,
+          "recentStreams": 30.98950176523277,
+          "momentum": 12.687833957451371,
           "editorial": 24.975,
           "activity": 11.25
         },
-        "rawScore": 81.462921,
+        "rawScore": 79.902336,
         "smoothedEditions": 1,
-        "targetRank": 3,
+        "targetRank": 6,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
-          "dailyAverage": 3217199,
+          "dailyAverage": 3231740,
           "readings": 1,
-          "from": "2026-12-20",
-          "to": "2026-12-20",
+          "from": "2026-12-24",
+          "to": "2026-12-24",
           "windowDays": 3,
-          "staleDays": 5,
-          "maximumDaily": 6508359,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
-          "ratio": 1.053285346390601,
+          "ratio": 1.0045197701478834,
           "available": true,
-          "basis": "latest-4-readings",
-          "freshness": 0.7142857142857143,
-          "unfadedScore": 58.64934792316232,
-          "thisWeek": 3217199,
-          "baseline": 3054442,
-          "baselineFrom": "2026-11-27",
-          "baselineTo": "2026-12-12"
+          "basis": "prior-days",
+          "freshness": 1,
+          "unfadedScore": 50.751335829805484,
+          "thisWeek": 3231740,
+          "baseline": 3217199,
+          "baselineFrom": "2026-12-20",
+          "baselineTo": "2026-12-20"
         },
         "editorial": {
           "score": 99.9,
@@ -275,7 +560,7 @@
               "label": "New release: swagged out",
               "points": 40,
               "date": "2026-12-10",
-              "sourceUrl": "https://music.apple.com/ng/album/swagged-out/6844559746?i=6844559758&uo=4"
+              "sourceUrl": "https://open.spotify.com/track/1p3Soc1xfFdEr90DAloqEX"
             },
             {
               "kind": "chart",
@@ -290,116 +575,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 89.1239852460031,
+        "streamsIndex": 88.54143361495078,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 83.0660934167635,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 78.945557
-      }
-    },
-    {
-      "slug": "rema",
-      "name": "Rema",
-      "rank": 4,
-      "score": 81.21604,
-      "scoreBreakdown": {
-        "version": 2,
-        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
-        "weights": {
-          "recentStreams": 35,
-          "momentum": 25,
-          "editorial": 25,
-          "activity": 15
-        },
-        "components": {
-          "recentStreams": 94.96723404544213,
-          "momentum": 55.910030831572364,
-          "editorial": 100,
-          "activity": 60
-        },
-        "points": {
-          "recentStreams": 33.238531915904744,
-          "momentum": 13.977507707893091,
-          "editorial": 25,
-          "activity": 9
-        },
-        "rawScore": 81.21604,
-        "smoothedEditions": 1,
-        "targetRank": 4,
-        "capped": false,
-        "maxMovePlaces": 15,
-        "recentStreams": {
-          "dailyAverage": 4697600.333333333,
-          "readings": 3,
-          "from": "2026-12-21",
-          "to": "2026-12-23",
-          "windowDays": 3,
-          "staleDays": 2,
-          "maximumDaily": 6508359,
-          "logFloorDaily": 10000
-        },
-        "momentum": {
-          "ratio": 1.0361092043450502,
-          "available": true,
-          "basis": "prior-days",
-          "freshness": 1,
-          "unfadedScore": 55.910030831572364,
-          "thisWeek": 4892986,
-          "baseline": 4722461.666666667,
-          "baselineFrom": "2026-12-20",
-          "baselineTo": "2026-12-22"
-        },
-        "editorial": {
-          "score": 100,
-          "effective": 100,
-          "reviewedAt": "2026-12-24",
-          "ageDays": 1,
-          "factor": 1,
-          "median": 86.41346068181645,
-          "rawEditorialContribution": 85.79666009486992,
-          "editorialMaximum": 87.06840185755347
-        },
-        "activity": {
-          "score": 60,
-          "signals": [
-            {
-              "kind": "release",
-              "label": "New release: Velvet",
-              "points": 25,
-              "date": "2026-11-20",
-              "sourceUrl": "https://open.spotify.com/track/46eFAhTemPWwNG0Z8yIsKl"
-            },
-            {
-              "kind": "chart",
-              "label": "5 TurnTable Top 100 entries, best #7",
-              "points": 35,
-              "date": "2026-12-10",
-              "sourceUrl": "https://www.turntablecharts.com/charts/1"
-            }
-          ]
-        },
-        "editorialContribution": 25,
-        "editorialWeight": 25,
-        "streamWeight": 35,
-        "listenerWeight": 0,
-        "streamsIndex": 94.96723404544213,
-        "streamCoverage": [
-          "spotify"
-        ],
-        "rawEditorialContribution": 85.79666009486992,
-        "editorialMaximum": 87.06840185755347,
-        "baselineDate": "2026-10-05",
-        "previousScore": 78.269518
+        "previousScore": 81.462921
       }
     },
     {
       "slug": "burna-boy",
       "name": "Burna Boy",
-      "rank": 5,
-      "score": 77.183688,
+      "rank": 7,
+      "score": 79.210464,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -411,41 +601,41 @@
         },
         "components": {
           "recentStreams": 100,
-          "momentum": 54.43475398780519,
+          "momentum": 62.54185700047261,
           "editorial": 93.3,
           "activity": 35
         },
         "points": {
           "recentStreams": 35,
-          "momentum": 13.608688496951297,
+          "momentum": 15.635464250118153,
           "editorial": 23.325,
           "activity": 5.25
         },
-        "rawScore": 77.183688,
+        "rawScore": 79.210464,
         "smoothedEditions": 1,
-        "targetRank": 5,
+        "targetRank": 7,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
-          "dailyAverage": 6508359,
+          "dailyAverage": 6826443,
           "readings": 3,
-          "from": "2026-12-21",
-          "to": "2026-12-23",
+          "from": "2026-12-22",
+          "to": "2026-12-24",
           "windowDays": 3,
-          "staleDays": 2,
-          "maximumDaily": 6508359,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
-          "ratio": 1.0269752186001613,
+          "ratio": 1.0781831733523473,
           "available": true,
           "basis": "prior-days",
           "freshness": 1,
-          "unfadedScore": 54.43475398780519,
-          "thisWeek": 6754847,
-          "baseline": 6577419.666666667,
+          "unfadedScore": 62.54185700047261,
+          "thisWeek": 7139488,
+          "baseline": 6621776.5,
           "baselineFrom": "2026-12-20",
-          "baselineTo": "2026-12-22"
+          "baselineTo": "2026-12-23"
         },
         "editorial": {
           "score": 93.3,
@@ -487,14 +677,14 @@
         "rawEditorialContribution": 80.35422346981875,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 77.232836
+        "previousScore": 77.183688
       }
     },
     {
-      "slug": "davido",
-      "name": "Davido",
-      "rank": 6,
-      "score": 77.138763,
+      "slug": "tems",
+      "name": "Tems",
+      "rank": 8,
+      "score": 78.483033,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -505,40 +695,40 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 85.95531174214199,
-          "momentum": 58.21761536573923,
+          "recentStreams": 94.99681141809471,
+          "momentum": 55.13659629420019,
           "editorial": 100,
-          "activity": 50
+          "activity": 43
         },
         "points": {
-          "recentStreams": 30.084359109749695,
-          "momentum": 14.554403841434807,
+          "recentStreams": 33.24888399633315,
+          "momentum": 13.784149073550047,
           "editorial": 25,
-          "activity": 7.5
+          "activity": 6.45
         },
-        "rawScore": 77.138763,
+        "rawScore": 78.483033,
         "smoothedEditions": 1,
-        "targetRank": 6,
+        "targetRank": 8,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
-          "dailyAverage": 2620162.3333333335,
-          "readings": 3,
-          "from": "2026-12-21",
-          "to": "2026-12-23",
+          "dailyAverage": 4924865.5,
+          "readings": 2,
+          "from": "2026-12-22",
+          "to": "2026-12-24",
           "windowDays": 3,
-          "staleDays": 2,
-          "maximumDaily": 6508359,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
-          "ratio": 1.0505595029527466,
+          "ratio": 1.0313104991094206,
           "available": true,
           "basis": "prior-days",
           "freshness": 1,
-          "unfadedScore": 58.21761536573923,
-          "thisWeek": 2749372,
-          "baseline": 2617055,
+          "unfadedScore": 55.13659629420019,
+          "thisWeek": 5089507,
+          "baseline": 4934990,
           "baselineFrom": "2026-12-20",
           "baselineTo": "2026-12-22"
         },
@@ -549,25 +739,32 @@
           "ageDays": 1,
           "factor": 1,
           "median": 86.41346068181645,
-          "rawEditorialContribution": 87.06840185755347,
+          "rawEditorialContribution": 86.0436118387998,
           "editorialMaximum": 87.06840185755347
         },
         "activity": {
-          "score": 50,
+          "score": 43,
           "signals": [
             {
               "kind": "release",
-              "label": "New release: PARTY",
+              "label": "New release: African Love Story (From Children of Blood and Bone)",
               "points": 25,
-              "date": "2026-11-05",
-              "sourceUrl": "https://open.spotify.com/track/4uyr0Cw61kDhk0JBJOfDAK"
+              "date": "2026-11-20",
+              "sourceUrl": "https://open.spotify.com/track/1hZZUYSBu8xpyTGxgsI8Wn"
             },
             {
               "kind": "chart",
-              "label": "5 TurnTable Top 100 entries, best #12",
-              "points": 25,
+              "label": "2 TurnTable Top 100 entries, best #88",
+              "points": 10,
               "date": "2026-12-10",
               "sourceUrl": "https://www.turntablecharts.com/charts/1"
+            },
+            {
+              "kind": "awards",
+              "label": "Nomination: Grammy Awards · Best African Music Performance",
+              "points": 8,
+              "date": "2026-11-16",
+              "sourceUrl": "https://www.grammy.com/news/2027-grammys-full-nominations-full-winners-nominees-list/"
             }
           ]
         },
@@ -575,21 +772,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 85.95531174214199,
+        "streamsIndex": 94.99681141809471,
         "streamCoverage": [
           "spotify"
         ],
-        "rawEditorialContribution": 87.06840185755347,
+        "rawEditorialContribution": 86.0436118387998,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 74.390647
+        "previousScore": 74.503535
       }
     },
     {
-      "slug": "bnxn",
-      "name": "BNXN",
-      "rank": 7,
-      "score": 76.979762,
+      "slug": "ayra-starr",
+      "name": "Ayra Starr",
+      "rank": 9,
+      "score": 78.10723,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -600,20 +797,122 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 88.30967702989368,
+          "recentStreams": 85.42795744417936,
+          "momentum": 61.02977827155843,
+          "editorial": 100,
+          "activity": 53
+        },
+        "points": {
+          "recentStreams": 29.899785105462776,
+          "momentum": 15.257444567889607,
+          "editorial": 25,
+          "activity": 7.95
+        },
+        "rawScore": 78.10723,
+        "smoothedEditions": 1,
+        "targetRank": 9,
+        "capped": false,
+        "maxMovePlaces": 15,
+        "recentStreams": {
+          "dailyAverage": 2637512,
+          "readings": 2,
+          "from": "2026-12-22",
+          "to": "2026-12-24",
+          "windowDays": 3,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
+          "logFloorDaily": 10000
+        },
+        "momentum": {
+          "ratio": 1.0684422453780278,
+          "available": true,
+          "basis": "prior-days",
+          "freshness": 1,
+          "unfadedScore": 61.02977827155843,
+          "thisWeek": 2793813,
+          "baseline": 2614847,
+          "baselineFrom": "2026-12-20",
+          "baselineTo": "2026-12-22"
+        },
+        "editorial": {
+          "score": 100,
+          "effective": 100,
+          "reviewedAt": "2026-12-24",
+          "ageDays": 1,
+          "factor": 1,
+          "median": 86.41346068181645,
+          "rawEditorialContribution": 86.86395710510979,
+          "editorialMaximum": 87.06840185755347
+        },
+        "activity": {
+          "score": 53,
+          "signals": [
+            {
+              "kind": "release",
+              "label": "New release: All The People",
+              "points": 25,
+              "date": "2026-11-06",
+              "sourceUrl": "https://open.spotify.com/track/4lYmmth0qGELlYGE5LPzkx"
+            },
+            {
+              "kind": "chart",
+              "label": "2 TurnTable Top 100 entries, best #38",
+              "points": 20,
+              "date": "2026-12-10",
+              "sourceUrl": "https://www.turntablecharts.com/charts/1"
+            },
+            {
+              "kind": "awards",
+              "label": "Nomination: Grammy Awards · Best African Music Performance",
+              "points": 8,
+              "date": "2026-11-16",
+              "sourceUrl": "https://www.grammy.com/news/2027-grammys-full-nominations-full-winners-nominees-list/"
+            }
+          ]
+        },
+        "editorialContribution": 25,
+        "editorialWeight": 25,
+        "streamWeight": 35,
+        "listenerWeight": 0,
+        "streamsIndex": 85.42795744417936,
+        "streamCoverage": [
+          "spotify"
+        ],
+        "rawEditorialContribution": 86.86395710510979,
+        "editorialMaximum": 87.06840185755347,
+        "baselineDate": "2026-10-05",
+        "previousScore": 71.262275
+      }
+    },
+    {
+      "slug": "bnxn",
+      "name": "BNXN",
+      "rank": 10,
+      "score": 76.753767,
+      "scoreBreakdown": {
+        "version": 2,
+        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
+        "weights": {
+          "recentStreams": 35,
+          "momentum": 25,
+          "editorial": 25,
+          "activity": 15
+        },
+        "components": {
+          "recentStreams": 87.6639773053266,
           "momentum": 49.485500432141876,
           "editorial": 98.8,
           "activity": 60
         },
         "points": {
-          "recentStreams": 30.908386960462785,
+          "recentStreams": 30.68239205686431,
           "momentum": 12.37137510803547,
           "editorial": 24.7,
           "activity": 9
         },
-        "rawScore": 76.979762,
+        "rawScore": 76.753767,
         "smoothedEditions": 1,
-        "targetRank": 7,
+        "targetRank": 10,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
@@ -623,7 +922,7 @@
           "to": "2026-12-23",
           "windowDays": 3,
           "staleDays": 2,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -670,313 +969,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 88.30967702989368,
+        "streamsIndex": 87.6639773053266,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 83.42805253855585,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 77.187778
-      }
-    },
-    {
-      "slug": "victony",
-      "name": "Victony",
-      "rank": 8,
-      "score": 75.246585,
-      "scoreBreakdown": {
-        "version": 2,
-        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
-        "weights": {
-          "recentStreams": 35,
-          "momentum": 25,
-          "editorial": 25,
-          "activity": 15
-        },
-        "components": {
-          "recentStreams": 79.62079907071391,
-          "momentum": 64.33647352080621,
-          "editorial": 98.18074637636892,
-          "activity": 45
-        },
-        "points": {
-          "recentStreams": 27.86727967474987,
-          "momentum": 16.084118380201552,
-          "editorial": 24.54518659409223,
-          "activity": 6.75
-        },
-        "rawScore": 75.246585,
-        "smoothedEditions": 1,
-        "targetRank": 8,
-        "capped": false,
-        "maxMovePlaces": 15,
-        "recentStreams": {
-          "dailyAverage": 1738235,
-          "readings": 1,
-          "from": "2026-12-20",
-          "to": "2026-12-20",
-          "windowDays": 3,
-          "staleDays": 5,
-          "maximumDaily": 6508359,
-          "logFloorDaily": 10000
-        },
-        "momentum": {
-          "ratio": 1.1280250533070662,
-          "available": true,
-          "basis": "latest-4-readings",
-          "freshness": 0.7142857142857143,
-          "unfadedScore": 70.07106292912869,
-          "thisWeek": 1738235,
-          "baseline": 1540954.25,
-          "baselineFrom": "2026-11-26",
-          "baselineTo": "2026-12-12"
-        },
-        "editorial": {
-          "score": 98.18074637636892,
-          "effective": 98.18074637636892,
-          "reviewedAt": "2026-12-24",
-          "ageDays": 1,
-          "factor": 1,
-          "median": 86.41346068181645,
-          "rawEditorialContribution": 85.48440680172226,
-          "editorialMaximum": 87.06840185755347
-        },
-        "activity": {
-          "score": 45,
-          "signals": [
-            {
-              "kind": "release",
-              "label": "New release: LISTEN TO MY VOICE",
-              "points": 25,
-              "date": "2026-11-20",
-              "sourceUrl": "https://music.apple.com/ng/album/listen-to-my-voice/6826240720?i=6826242372&uo=4"
-            },
-            {
-              "kind": "chart",
-              "label": "1 TurnTable Top 100 entry, best #29",
-              "points": 20,
-              "date": "2026-12-10",
-              "sourceUrl": "https://www.turntablecharts.com/charts/1"
-            }
-          ]
-        },
-        "editorialContribution": 24.54518659409223,
-        "editorialWeight": 25,
-        "streamWeight": 35,
-        "listenerWeight": 0,
-        "streamsIndex": 79.62079907071391,
-        "streamCoverage": [
-          "spotify"
-        ],
-        "rawEditorialContribution": 85.48440680172226,
-        "editorialMaximum": 87.06840185755347,
-        "baselineDate": "2026-10-05",
-        "previousScore": 69.237336
-      }
-    },
-    {
-      "slug": "seyi-vibez",
-      "name": "Seyi Vibez",
-      "rank": 9,
-      "score": 74.736192,
-      "scoreBreakdown": {
-        "version": 2,
-        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
-        "weights": {
-          "recentStreams": 35,
-          "momentum": 25,
-          "editorial": 25,
-          "activity": 15
-        },
-        "components": {
-          "recentStreams": 92.13662071851999,
-          "momentum": 28.053498624352553,
-          "editorial": 96.9,
-          "activity": 75
-        },
-        "points": {
-          "recentStreams": 32.247817251482,
-          "momentum": 7.013374656088137,
-          "editorial": 24.225,
-          "activity": 11.25
-        },
-        "rawScore": 74.736192,
-        "smoothedEditions": 1,
-        "targetRank": 9,
-        "capped": false,
-        "maxMovePlaces": 15,
-        "recentStreams": {
-          "dailyAverage": 3910547.5,
-          "readings": 2,
-          "from": "2026-12-20",
-          "to": "2026-12-22",
-          "windowDays": 3,
-          "staleDays": 3,
-          "maximumDaily": 6508359,
-          "logFloorDaily": 10000
-        },
-        "momentum": {
-          "ratio": 0.8765820947306138,
-          "available": true,
-          "basis": "prior-days",
-          "freshness": 1,
-          "unfadedScore": 28.053498624352553,
-          "thisWeek": 3653361,
-          "baseline": 4167734,
-          "baselineFrom": "2026-12-20",
-          "baselineTo": "2026-12-20"
-        },
-        "editorial": {
-          "score": 96.9,
-          "effective": 96.9,
-          "reviewedAt": "2026-12-24",
-          "ageDays": 1,
-          "factor": 1,
-          "median": 86.41346068181645,
-          "rawEditorialContribution": 83.08093492437362,
-          "editorialMaximum": 87.06840185755347
-        },
-        "activity": {
-          "score": 75,
-          "signals": [
-            {
-              "kind": "release",
-              "label": "New release: Korin (feat. Burna Boy)",
-              "points": 40,
-              "date": "2026-12-17",
-              "sourceUrl": "https://open.spotify.com/track/3DeUqiIXw3wKmSdBnkHcBT"
-            },
-            {
-              "kind": "chart",
-              "label": "7 TurnTable Top 100 entries, best #6",
-              "points": 35,
-              "date": "2026-12-10",
-              "sourceUrl": "https://www.turntablecharts.com/charts/1"
-            }
-          ]
-        },
-        "editorialContribution": 24.225,
-        "editorialWeight": 25,
-        "streamWeight": 35,
-        "listenerWeight": 0,
-        "streamsIndex": 92.13662071851999,
-        "streamCoverage": [
-          "spotify"
-        ],
-        "rawEditorialContribution": 83.08093492437362,
-        "editorialMaximum": 87.06840185755347,
-        "baselineDate": "2026-10-05",
-        "previousScore": 78.444598
-      }
-    },
-    {
-      "slug": "tems",
-      "name": "Tems",
-      "rank": 10,
-      "score": 74.503535,
-      "scoreBreakdown": {
-        "version": 2,
-        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
-        "weights": {
-          "recentStreams": 35,
-          "momentum": 25,
-          "editorial": 25,
-          "activity": 15
-        },
-        "components": {
-          "recentStreams": 95.72822317416131,
-          "momentum": 38.19462790845082,
-          "editorial": 100,
-          "activity": 43
-        },
-        "points": {
-          "recentStreams": 33.50487811095646,
-          "momentum": 9.548656977112705,
-          "editorial": 25,
-          "activity": 6.45
-        },
-        "rawScore": 74.503535,
-        "smoothedEditions": 1,
-        "targetRank": 10,
-        "capped": false,
-        "maxMovePlaces": 15,
-        "recentStreams": {
-          "dailyAverage": 4934990,
-          "readings": 2,
-          "from": "2026-12-20",
-          "to": "2026-12-22",
-          "windowDays": 3,
-          "staleDays": 3,
-          "maximumDaily": 6508359,
-          "logFloorDaily": 10000
-        },
-        "momentum": {
-          "ratio": 0.9315951681450152,
-          "available": true,
-          "basis": "prior-days",
-          "freshness": 1,
-          "unfadedScore": 38.19462790845082,
-          "thisWeek": 4760224,
-          "baseline": 5109756,
-          "baselineFrom": "2026-12-20",
-          "baselineTo": "2026-12-20"
-        },
-        "editorial": {
-          "score": 100,
-          "effective": 100,
-          "reviewedAt": "2026-12-24",
-          "ageDays": 1,
-          "factor": 1,
-          "median": 86.41346068181645,
-          "rawEditorialContribution": 86.0436118387998,
-          "editorialMaximum": 87.06840185755347
-        },
-        "activity": {
-          "score": 43,
-          "signals": [
-            {
-              "kind": "release",
-              "label": "New release: African Love Story (From Children of Blood and Bone)",
-              "points": 25,
-              "date": "2026-11-20",
-              "sourceUrl": "https://open.spotify.com/track/1hZZUYSBu8xpyTGxgsI8Wn"
-            },
-            {
-              "kind": "chart",
-              "label": "2 TurnTable Top 100 entries, best #88",
-              "points": 10,
-              "date": "2026-12-10",
-              "sourceUrl": "https://www.turntablecharts.com/charts/1"
-            },
-            {
-              "kind": "awards",
-              "label": "Nomination: Grammy Awards · Best African Music Performance",
-              "points": 8,
-              "date": "2026-11-16",
-              "sourceUrl": "https://www.grammy.com/news/2027-grammys-full-nominations-full-winners-nominees-list/"
-            }
-          ]
-        },
-        "editorialContribution": 25,
-        "editorialWeight": 25,
-        "streamWeight": 35,
-        "listenerWeight": 0,
-        "streamsIndex": 95.72822317416131,
-        "streamCoverage": [
-          "spotify"
-        ],
-        "rawEditorialContribution": 86.0436118387998,
-        "editorialMaximum": 87.06840185755347,
-        "baselineDate": "2026-10-05",
-        "previousScore": 77.328805
+        "previousScore": 76.979762
       }
     },
     {
       "slug": "blaqbonez",
       "name": "Blaqbonez",
       "rank": 11,
-      "score": 73.555448,
+      "score": 73.365278,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -987,18 +994,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 74.31076586168611,
+          "recentStreams": 73.76742290468472,
           "momentum": 77.08671931231541,
           "editorial": 74.1,
           "activity": 65
         },
         "points": {
-          "recentStreams": 26.00876805159014,
+          "recentStreams": 25.818598016639655,
           "momentum": 19.271679828078852,
           "editorial": 18.525,
           "activity": 9.75
         },
-        "rawScore": 73.555448,
+        "rawScore": 73.365278,
         "smoothedEditions": 1,
         "targetRank": 11,
         "capped": false,
@@ -1010,7 +1017,7 @@
           "to": "2026-12-23",
           "windowDays": 3,
           "staleDays": 2,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -1057,21 +1064,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 74.31076586168611,
+        "streamsIndex": 73.76742290468472,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 63.212689546129425,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 66.80855
+        "previousScore": 73.555448
       }
     },
     {
       "slug": "olamide",
       "name": "Olamide",
       "rank": 12,
-      "score": 72.308801,
+      "score": 72.114998,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -1082,18 +1089,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 75.73050990560341,
+          "recentStreams": 75.17678611188123,
           "momentum": 43.612491089707326,
           "editorial": 94.6,
           "activity": 75
         },
         "points": {
-          "recentStreams": 26.505678466961193,
+          "recentStreams": 26.311875139158428,
           "momentum": 10.903122772426832,
           "editorial": 23.65,
           "activity": 11.25
         },
-        "rawScore": 72.308801,
+        "rawScore": 72.114998,
         "smoothedEditions": 1,
         "targetRank": 12,
         "capped": false,
@@ -1105,7 +1112,7 @@
           "to": "2026-12-23",
           "windowDays": 3,
           "staleDays": 2,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -1137,7 +1144,7 @@
               "label": "New release: swagged out",
               "points": 40,
               "date": "2026-12-10",
-              "sourceUrl": "https://open.spotify.com/track/1p3Soc1xfFdEr90DAloqEX"
+              "sourceUrl": "https://music.apple.com/ng/album/swagged-out/6844559746?i=6844559758&uo=4"
             },
             {
               "kind": "chart",
@@ -1152,21 +1159,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 75.73050990560341,
+        "streamsIndex": 75.17678611188123,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 78.4762884694872,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 72.891402
+        "previousScore": 72.308801
       }
     },
     {
       "slug": "young-jonn",
       "name": "Young Jonn",
       "rank": 13,
-      "score": 72.229175,
+      "score": 72.032658,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -1177,18 +1184,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 76.79115792193802,
+          "recentStreams": 76.22967891774465,
           "momentum": 55.71984934088965,
           "editorial": 86.68923142694159,
           "activity": 65
         },
         "points": {
-          "recentStreams": 26.87690527267831,
+          "recentStreams": 26.68038762121063,
           "momentum": 13.929962335222413,
           "editorial": 21.672307856735397,
           "activity": 9.75
         },
-        "rawScore": 72.229175,
+        "rawScore": 72.032658,
         "smoothedEditions": 1,
         "targetRank": 13,
         "capped": false,
@@ -1200,7 +1207,7 @@
           "to": "2026-12-21",
           "windowDays": 3,
           "staleDays": 4,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -1247,21 +1254,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 76.79115792193802,
+        "streamsIndex": 76.22967891774465,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 75.47892838603404,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 70.741995
+        "previousScore": 72.229175
       }
     },
     {
-      "slug": "ayra-starr",
-      "name": "Ayra Starr",
+      "slug": "victony",
+      "name": "Victony",
       "rank": 14,
-      "score": 71.262275,
+      "score": 71.008922,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -1272,98 +1279,91 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 85.92396553633509,
-          "momentum": 32.955546460231076,
-          "editorial": 100,
-          "activity": 53
+          "recentStreams": 78.89203513630098,
+          "momentum": 48.40609434365711,
+          "editorial": 98.18074637636892,
+          "activity": 45
         },
         "points": {
-          "recentStreams": 30.07338793771728,
-          "momentum": 8.238886615057769,
-          "editorial": 25,
-          "activity": 7.95
+          "recentStreams": 27.61221229770534,
+          "momentum": 12.101523585914276,
+          "editorial": 24.54518659409223,
+          "activity": 6.75
         },
-        "rawScore": 71.262275,
+        "rawScore": 71.008922,
         "smoothedEditions": 1,
         "targetRank": 14,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
-          "dailyAverage": 2614847,
-          "readings": 2,
-          "from": "2026-12-20",
-          "to": "2026-12-22",
+          "dailyAverage": 1721685,
+          "readings": 1,
+          "from": "2026-12-24",
+          "to": "2026-12-24",
           "windowDays": 3,
-          "staleDays": 3,
-          "maximumDaily": 6508359,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
-          "ratio": 0.9027565387888519,
+          "ratio": 0.9904788477967593,
           "available": true,
           "basis": "prior-days",
           "freshness": 1,
-          "unfadedScore": 32.955546460231076,
-          "thisWeek": 2481211,
-          "baseline": 2748483,
+          "unfadedScore": 48.40609434365711,
+          "thisWeek": 1721685,
+          "baseline": 1738235,
           "baselineFrom": "2026-12-20",
           "baselineTo": "2026-12-20"
         },
         "editorial": {
-          "score": 100,
-          "effective": 100,
+          "score": 98.18074637636892,
+          "effective": 98.18074637636892,
           "reviewedAt": "2026-12-24",
           "ageDays": 1,
           "factor": 1,
           "median": 86.41346068181645,
-          "rawEditorialContribution": 86.86395710510979,
+          "rawEditorialContribution": 85.48440680172226,
           "editorialMaximum": 87.06840185755347
         },
         "activity": {
-          "score": 53,
+          "score": 45,
           "signals": [
             {
               "kind": "release",
-              "label": "New release: All The People",
+              "label": "New release: LISTEN TO MY VOICE (feat. Omah Lay & Victony)",
               "points": 25,
-              "date": "2026-11-06",
-              "sourceUrl": "https://open.spotify.com/track/4lYmmth0qGELlYGE5LPzkx"
+              "date": "2026-11-20",
+              "sourceUrl": "https://open.spotify.com/track/6oPxzXNPMY7VjNbYLVkMLZ"
             },
             {
               "kind": "chart",
-              "label": "2 TurnTable Top 100 entries, best #38",
+              "label": "1 TurnTable Top 100 entry, best #29",
               "points": 20,
               "date": "2026-12-10",
               "sourceUrl": "https://www.turntablecharts.com/charts/1"
-            },
-            {
-              "kind": "awards",
-              "label": "Nomination: Grammy Awards · Best African Music Performance",
-              "points": 8,
-              "date": "2026-11-16",
-              "sourceUrl": "https://www.grammy.com/news/2027-grammys-full-nominations-full-winners-nominees-list/"
             }
           ]
         },
-        "editorialContribution": 25,
+        "editorialContribution": 24.54518659409223,
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 85.92396553633509,
+        "streamsIndex": 78.89203513630098,
         "streamCoverage": [
           "spotify"
         ],
-        "rawEditorialContribution": 86.86395710510979,
+        "rawEditorialContribution": 85.48440680172226,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 71.411211
+        "previousScore": 75.246585
       }
     },
     {
       "slug": "zlatan",
       "name": "Zlatan",
       "rank": 15,
-      "score": 70.921862,
+      "score": 70.728866,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -1374,18 +1374,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 75.41503021445972,
+          "recentStreams": 74.86361313452622,
           "momentum": 55.80640512944927,
           "editorial": 77.3,
           "activity": 75
         },
         "points": {
-          "recentStreams": 26.395260575060902,
+          "recentStreams": 26.202264597084177,
           "momentum": 13.951601282362317,
           "editorial": 19.325,
           "activity": 11.25
         },
-        "rawScore": 70.921862,
+        "rawScore": 70.728866,
         "smoothedEditions": 1,
         "targetRank": 15,
         "capped": false,
@@ -1397,7 +1397,7 @@
           "to": "2026-12-21",
           "windowDays": 3,
           "staleDays": 4,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -1444,21 +1444,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 75.41503021445972,
+        "streamsIndex": 74.86361313452622,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 64.67794462721754,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 68.234294
+        "previousScore": 70.921862
       }
     },
     {
-      "slug": "kizz-daniel",
-      "name": "Kizz Daniel",
+      "slug": "tyla",
+      "name": "Tyla",
       "rank": 16,
-      "score": 70.303387,
+      "score": 70.63138,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -1469,20 +1469,100 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 70.67475248497219,
+          "recentStreams": 84.41604696542032,
+          "momentum": 64.63803064328233,
+          "editorial": 99.70502174557937,
+          "activity": 0
+        },
+        "points": {
+          "recentStreams": 29.54561643789711,
+          "momentum": 16.159507660820584,
+          "editorial": 24.926255436394843,
+          "activity": 0
+        },
+        "rawScore": 70.63138,
+        "smoothedEditions": 1,
+        "targetRank": 16,
+        "capped": false,
+        "maxMovePlaces": 15,
+        "recentStreams": {
+          "dailyAverage": 2468965,
+          "readings": 3,
+          "from": "2026-12-22",
+          "to": "2026-12-24",
+          "windowDays": 3,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
+          "logFloorDaily": 10000
+        },
+        "momentum": {
+          "ratio": 1.0918339490050817,
+          "available": true,
+          "basis": "prior-days",
+          "freshness": 1,
+          "unfadedScore": 64.63803064328233,
+          "thisWeek": 2581631,
+          "baseline": 2364490.5,
+          "baselineFrom": "2026-12-20",
+          "baselineTo": "2026-12-23"
+        },
+        "editorial": {
+          "score": 99.70502174557937,
+          "effective": 99.70502174557937,
+          "reviewedAt": "2026-12-24",
+          "ageDays": 1,
+          "factor": 1,
+          "median": 86.41346068181645,
+          "rawEditorialContribution": 86.81156900560212,
+          "editorialMaximum": 87.06840185755347
+        },
+        "activity": {
+          "score": 0,
+          "signals": []
+        },
+        "editorialContribution": 24.926255436394843,
+        "editorialWeight": 25,
+        "streamWeight": 35,
+        "listenerWeight": 0,
+        "streamsIndex": 84.41604696542032,
+        "streamCoverage": [
+          "spotify"
+        ],
+        "rawEditorialContribution": 86.81156900560212,
+        "editorialMaximum": 87.06840185755347,
+        "baselineDate": "2026-10-05",
+        "previousScore": 68.738333
+      }
+    },
+    {
+      "slug": "kizz-daniel",
+      "name": "Kizz Daniel",
+      "rank": 17,
+      "score": 70.122522,
+      "scoreBreakdown": {
+        "version": 2,
+        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
+        "weights": {
+          "recentStreams": 35,
+          "momentum": 25,
+          "editorial": 25,
+          "activity": 15
+        },
+        "components": {
+          "recentStreams": 70.15799520821365,
           "momentum": 55.350209663934606,
           "editorial": 90.91868324505279,
           "activity": 60
         },
         "points": {
-          "recentStreams": 24.736163369740265,
+          "recentStreams": 24.555298322874776,
           "momentum": 13.83755241598365,
           "editorial": 22.7296708112632,
           "activity": 9
         },
-        "rawScore": 70.303387,
+        "rawScore": 70.122522,
         "smoothedEditions": 1,
-        "targetRank": 16,
+        "targetRank": 17,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
@@ -1492,7 +1572,7 @@
           "to": "2026-12-17",
           "windowDays": 3,
           "staleDays": 8,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -1539,21 +1619,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 70.67475248497219,
+        "streamsIndex": 70.15799520821365,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 79.1614444913987,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 69.72988
+        "previousScore": 70.303387
       }
     },
     {
       "slug": "odumodublvck",
       "name": "ODUMODUBLVCK",
-      "rank": 17,
-      "score": 70.158512,
+      "rank": 18,
+      "score": 70.118164,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -1564,42 +1644,42 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 74.89049167032705,
-          "momentum": 50.3569822002634,
+          "recentStreams": 74.42131113414779,
+          "momentum": 50.85244355564697,
           "editorial": 89.43037720972494,
           "activity": 60
         },
         "points": {
-          "recentStreams": 26.21167208461447,
-          "momentum": 12.58924555006585,
+          "recentStreams": 26.047458896951724,
+          "momentum": 12.713110888911743,
           "editorial": 22.357594302431234,
           "activity": 9
         },
-        "rawScore": 70.158512,
+        "rawScore": 70.118164,
         "smoothedEditions": 1,
-        "targetRank": 17,
+        "targetRank": 18,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
-          "dailyAverage": 1279448,
+          "dailyAverage": 1286011,
           "readings": 1,
-          "from": "2026-12-17",
-          "to": "2026-12-17",
+          "from": "2026-12-24",
+          "to": "2026-12-24",
           "windowDays": 3,
-          "staleDays": 8,
-          "maximumDaily": 6508359,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
-          "ratio": 1.0075274295627412,
+          "ratio": 1.0051295558709694,
           "available": true,
           "basis": "prior-days",
-          "freshness": 0.2857142857142857,
-          "unfadedScore": 51.24943770092191,
-          "thisWeek": 1279448,
-          "baseline": 1269889,
-          "baselineFrom": "2026-12-10",
-          "baselineTo": "2026-12-10"
+          "freshness": 1,
+          "unfadedScore": 50.85244355564697,
+          "thisWeek": 1286011,
+          "baseline": 1279448,
+          "baselineFrom": "2026-12-17",
+          "baselineTo": "2026-12-17"
         },
         "editorial": {
           "score": 89.43037720972494,
@@ -1634,21 +1714,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 74.89049167032705,
+        "streamsIndex": 74.42131113414779,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 77.86560021168921,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 71.176114
+        "previousScore": 70.158512
       }
     },
     {
       "slug": "ruger",
       "name": "Ruger",
-      "rank": 18,
-      "score": 69.992188,
+      "rank": 19,
+      "score": 69.81218,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -1659,20 +1739,20 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 70.33983690154864,
+          "recentStreams": 69.82552844928186,
           "momentum": 51.311203099668354,
           "editorial": 94.18177848271266,
           "activity": 60
         },
         "points": {
-          "recentStreams": 24.618942915542025,
+          "recentStreams": 24.43893495724865,
           "momentum": 12.827800774917089,
           "editorial": 23.545444620678165,
           "activity": 9
         },
-        "rawScore": 69.992188,
+        "rawScore": 69.81218,
         "smoothedEditions": 1,
-        "targetRank": 18,
+        "targetRank": 19,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
@@ -1682,7 +1762,7 @@
           "to": "2026-12-21",
           "windowDays": 3,
           "staleDays": 4,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -1729,21 +1809,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 70.33983690154864,
+        "streamsIndex": 69.82552844928186,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 82.00256936591909,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 68.974887
+        "previousScore": 69.992188
       }
     },
     {
       "slug": "mavo",
       "name": "Mavo",
-      "rank": 19,
-      "score": 69.891321,
+      "rank": 20,
+      "score": 69.691688,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -1754,20 +1834,20 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 78.00849690369111,
+          "recentStreams": 77.43811700129882,
           "momentum": 49.486762384728344,
           "editorial": 93.86662449409144,
           "activity": 45
         },
         "points": {
-          "recentStreams": 27.30297391629189,
+          "recentStreams": 27.103340950454584,
           "momentum": 12.371690596182086,
           "editorial": 23.466656123522863,
           "activity": 6.75
         },
-        "rawScore": 69.891321,
+        "rawScore": 69.691688,
         "smoothedEditions": 1,
-        "targetRank": 19,
+        "targetRank": 20,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
@@ -1777,7 +1857,7 @@
           "to": "2026-12-23",
           "windowDays": 3,
           "staleDays": 2,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -1824,21 +1904,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 78.00849690369111,
+        "streamsIndex": 77.43811700129882,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 81.72816982463625,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 70.64987
+        "previousScore": 69.891321
       }
     },
     {
       "slug": "omah-lay",
       "name": "OMAH LAY",
-      "rank": 20,
-      "score": 69.693708,
+      "rank": 21,
+      "score": 69.47219,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -1849,20 +1929,20 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 86.56023493443159,
+          "recentStreams": 85.92732672170305,
           "momentum": 44.373723705678714,
           "editorial": 98.21678068354542,
           "activity": 25
         },
         "points": {
-          "recentStreams": 30.296082227051055,
+          "recentStreams": 30.074564352596067,
           "momentum": 11.093430926419678,
           "editorial": 24.554195170886356,
           "activity": 3.75
         },
-        "rawScore": 69.693708,
+        "rawScore": 69.47219,
         "smoothedEditions": 1,
-        "targetRank": 20,
+        "targetRank": 21,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
@@ -1872,7 +1952,7 @@
           "to": "2026-12-23",
           "windowDays": 3,
           "staleDays": 2,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -1901,10 +1981,10 @@
           "signals": [
             {
               "kind": "release",
-              "label": "New release: LISTEN TO MY VOICE (feat. Omah Lay & Victony)",
+              "label": "New release: LISTEN TO MY VOICE",
               "points": 25,
               "date": "2026-11-20",
-              "sourceUrl": "https://open.spotify.com/track/6oPxzXNPMY7VjNbYLVkMLZ"
+              "sourceUrl": "https://music.apple.com/ng/album/listen-to-my-voice/6826240720?i=6826242372&uo=4"
             }
           ]
         },
@@ -1912,21 +1992,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 86.56023493443159,
+        "streamsIndex": 85.92732672170305,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 85.51578129710127,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 71.437409
+        "previousScore": 69.693708
       }
     },
     {
       "slug": "fireboy-dml",
       "name": "Fireboy DML",
-      "rank": 21,
-      "score": 69.240812,
+      "rank": 22,
+      "score": 68.373623,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -1937,42 +2017,42 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 78.03331944654039,
-          "momentum": 53.41660119916605,
+          "recentStreams": 77.52359424402242,
+          "momentum": 50.661461774656836,
           "editorial": 99.3,
           "activity": 25
         },
         "points": {
-          "recentStreams": 27.311661806289134,
-          "momentum": 13.354150299791513,
+          "recentStreams": 27.133257985407845,
+          "momentum": 12.665365443664209,
           "editorial": 24.825,
           "activity": 3.75
         },
-        "rawScore": 69.240812,
+        "rawScore": 68.373623,
         "smoothedEditions": 1,
-        "targetRank": 21,
+        "targetRank": 22,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
-          "dailyAverage": 1568358,
+          "dailyAverage": 1574597,
           "readings": 1,
-          "from": "2026-12-20",
-          "to": "2026-12-20",
+          "from": "2026-12-24",
+          "to": "2026-12-24",
           "windowDays": 3,
-          "staleDays": 5,
-          "maximumDaily": 6508359,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
-          "ratio": 1.029125544670619,
+          "ratio": 1.0039780458288223,
           "available": true,
-          "basis": "latest-4-readings",
-          "freshness": 0.7142857142857143,
-          "unfadedScore": 54.783241678832475,
-          "thisWeek": 1568358,
-          "baseline": 1523971.5,
-          "baselineFrom": "2026-11-26",
-          "baselineTo": "2026-12-12"
+          "basis": "prior-days",
+          "freshness": 1,
+          "unfadedScore": 50.661461774656836,
+          "thisWeek": 1574597,
+          "baseline": 1568358,
+          "baselineFrom": "2026-12-20",
+          "baselineTo": "2026-12-20"
         },
         "editorial": {
           "score": 99.3,
@@ -2000,101 +2080,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 78.03331944654039,
+        "streamsIndex": 77.52359424402242,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 85.11467014573309,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 67.188584
-      }
-    },
-    {
-      "slug": "tyla",
-      "name": "Tyla",
-      "rank": 22,
-      "score": 68.738333,
-      "scoreBreakdown": {
-        "version": 2,
-        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
-        "weights": {
-          "recentStreams": 35,
-          "momentum": 25,
-          "editorial": 25,
-          "activity": 15
-        },
-        "components": {
-          "recentStreams": 84.12830065241049,
-          "momentum": 57.46868925892325,
-          "editorial": 99.70502174557937,
-          "activity": 0
-        },
-        "points": {
-          "recentStreams": 29.444905228343668,
-          "momentum": 14.367172314730812,
-          "editorial": 24.926255436394843,
-          "activity": 0
-        },
-        "rawScore": 68.738333,
-        "smoothedEditions": 1,
-        "targetRank": 22,
-        "capped": false,
-        "maxMovePlaces": 15,
-        "recentStreams": {
-          "dailyAverage": 2327693.3333333335,
-          "readings": 3,
-          "from": "2026-12-21",
-          "to": "2026-12-23",
-          "windowDays": 3,
-          "staleDays": 2,
-          "maximumDaily": 6508359,
-          "logFloorDaily": 10000
-        },
-        "momentum": {
-          "ratio": 1.0458477064596936,
-          "available": true,
-          "basis": "prior-days",
-          "freshness": 1,
-          "unfadedScore": 57.46868925892325,
-          "thisWeek": 2444874,
-          "baseline": 2337696,
-          "baselineFrom": "2026-12-20",
-          "baselineTo": "2026-12-22"
-        },
-        "editorial": {
-          "score": 99.70502174557937,
-          "effective": 99.70502174557937,
-          "reviewedAt": "2026-12-24",
-          "ageDays": 1,
-          "factor": 1,
-          "median": 86.41346068181645,
-          "rawEditorialContribution": 86.81156900560212,
-          "editorialMaximum": 87.06840185755347
-        },
-        "activity": {
-          "score": 0,
-          "signals": []
-        },
-        "editorialContribution": 24.926255436394843,
-        "editorialWeight": 25,
-        "streamWeight": 35,
-        "listenerWeight": 0,
-        "streamsIndex": 84.12830065241049,
-        "streamCoverage": [
-          "spotify"
-        ],
-        "rawEditorialContribution": 86.81156900560212,
-        "editorialMaximum": 87.06840185755347,
-        "baselineDate": "2026-10-05",
-        "previousScore": 65.174699
+        "previousScore": 69.240812
       }
     },
     {
       "slug": "shoday",
       "name": "Shoday",
       "rank": 23,
-      "score": 67.874887,
+      "score": 67.69776,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -2105,18 +2105,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 69.2139615815387,
+          "recentStreams": 68.707885266547,
           "momentum": 50,
           "editorial": 79.6,
           "activity": 75
         },
         "points": {
-          "recentStreams": 24.224886553538546,
+          "recentStreams": 24.047759843291445,
           "momentum": 12.5,
           "editorial": 19.9,
           "activity": 11.25
         },
-        "rawScore": 67.874887,
+        "rawScore": 67.69776,
         "smoothedEditions": 1,
         "targetRank": 23,
         "capped": false,
@@ -2128,7 +2128,7 @@
           "to": "2026-12-15",
           "windowDays": 3,
           "staleDays": 10,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -2175,21 +2175,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 69.2139615815387,
+        "streamsIndex": 68.707885266547,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 66.68651714778545,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 70.844913
+        "previousScore": 67.874887
       }
     },
     {
       "slug": "joeboy",
       "name": "Joeboy",
       "rank": 24,
-      "score": 67.427401,
+      "score": 67.262971,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -2200,18 +2200,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 64.25254718418991,
+          "recentStreams": 63.7827475720192,
           "momentum": 68.85603840132899,
           "editorial": 83.9,
           "activity": 45
         },
         "points": {
-          "recentStreams": 22.488391514466468,
+          "recentStreams": 22.32396165020672,
           "momentum": 17.214009600332247,
           "editorial": 20.975,
           "activity": 6.75
         },
-        "rawScore": 67.427401,
+        "rawScore": 67.262971,
         "smoothedEditions": 1,
         "targetRank": 24,
         "capped": false,
@@ -2223,7 +2223,7 @@
           "to": "2026-12-21",
           "windowDays": 3,
           "staleDays": 4,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -2270,21 +2270,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 64.25254718418991,
+        "streamsIndex": 63.7827475720192,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 71.73943741857885,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 65.413647
+        "previousScore": 67.427401
       }
     },
     {
       "slug": "adekunle-gold",
       "name": "Adekunle Gold",
       "rank": 25,
-      "score": 66.165674,
+      "score": 66.005722,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -2295,18 +2295,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 62.50275047779954,
+          "recentStreams": 62.04574497029962,
           "momentum": 55.021156215489164,
           "editorial": 86.1376899366913,
           "activity": 60
         },
         "points": {
-          "recentStreams": 21.87596266722984,
+          "recentStreams": 21.71601073960487,
           "momentum": 13.755289053872291,
           "editorial": 21.534422484172822,
           "activity": 9
         },
-        "rawScore": 66.165674,
+        "rawScore": 66.005722,
         "smoothedEditions": 1,
         "targetRank": 25,
         "capped": false,
@@ -2318,7 +2318,7 @@
           "to": "2026-12-20",
           "windowDays": 3,
           "staleDays": 5,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -2365,21 +2365,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 62.50275047779954,
+        "streamsIndex": 62.04574497029962,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 74.99871002489178,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 65.61735
+        "previousScore": 66.165674
       }
     },
     {
       "slug": "moliy",
       "name": "MOLIY",
       "rank": 26,
-      "score": 65.061758,
+      "score": 64.876713,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -2390,18 +2390,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 72.30786951362697,
+          "recentStreams": 71.77917126673862,
           "momentum": 50,
           "editorial": 97.01601292493598,
           "activity": 20
         },
         "points": {
-          "recentStreams": 25.30775432976944,
+          "recentStreams": 25.122709943358515,
           "momentum": 12.5,
           "editorial": 24.254003231233995,
           "activity": 3
         },
-        "rawScore": 65.061758,
+        "rawScore": 64.876713,
         "smoothedEditions": 1,
         "targetRank": 26,
         "capped": false,
@@ -2413,7 +2413,7 @@
           "to": "2026-12-15",
           "windowDays": 3,
           "staleDays": 10,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -2460,21 +2460,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 72.30786951362697,
+        "streamsIndex": 71.77917126673862,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 84.47029199965928,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 64.660691
+        "previousScore": 65.061758
       }
     },
     {
       "slug": "ckay",
       "name": "CKay",
       "rank": 27,
-      "score": 63.820895,
+      "score": 64.547924,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -2485,42 +2485,42 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 71.92737901792285,
-          "momentum": 56.62085945463202,
+          "recentStreams": 72.29592906578101,
+          "momentum": 59.01300499922666,
           "editorial": 97.96439141292403,
           "activity": 0
         },
         "points": {
-          "recentStreams": 25.174582656272996,
-          "momentum": 14.155214863658005,
+          "recentStreams": 25.303575173023354,
+          "momentum": 14.753251249806665,
           "editorial": 24.491097853231008,
           "activity": 0
         },
-        "rawScore": 63.820895,
+        "rawScore": 64.547924,
         "smoothedEditions": 1,
         "targetRank": 27,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
-          "dailyAverage": 1055981.5,
+          "dailyAverage": 1119456.5,
           "readings": 2,
-          "from": "2026-12-21",
-          "to": "2026-12-23",
+          "from": "2026-12-23",
+          "to": "2026-12-24",
           "windowDays": 3,
-          "staleDays": 2,
-          "maximumDaily": 6508359,
+          "staleDays": 1,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
-          "ratio": 1.0405391648600244,
+          "ratio": 1.0555868665111658,
           "available": true,
           "basis": "prior-days",
           "freshness": 1,
-          "unfadedScore": 56.62085945463202,
-          "thisWeek": 1103908,
-          "baseline": 1060900,
+          "unfadedScore": 59.01300499922666,
+          "thisWeek": 1135005,
+          "baseline": 1075236,
           "baselineFrom": "2026-12-20",
-          "baselineTo": "2026-12-21"
+          "baselineTo": "2026-12-23"
         },
         "editorial": {
           "score": 97.96439141292403,
@@ -2540,21 +2540,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 71.92737901792285,
+        "streamsIndex": 72.29592906578101,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 85.2960299927113,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 61.683899
+        "previousScore": 63.820895
       }
     },
     {
       "slug": "sarz",
       "name": "Sarz",
       "rank": 28,
-      "score": 63.693767,
+      "score": 63.51909,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -2565,18 +2565,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 68.25667703073017,
+          "recentStreams": 67.75760015670099,
           "momentum": 58.37675872228684,
           "editorial": 88.83896145918719,
           "activity": 20
         },
         "points": {
-          "recentStreams": 23.88983696075556,
+          "recentStreams": 23.715160054845345,
           "momentum": 14.59418968057171,
           "editorial": 22.209740364796797,
           "activity": 3
         },
-        "rawScore": 63.693767,
+        "rawScore": 63.51909,
         "smoothedEditions": 1,
         "targetRank": 28,
         "capped": false,
@@ -2588,7 +2588,7 @@
           "to": "2026-12-20",
           "windowDays": 3,
           "staleDays": 5,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -2628,21 +2628,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 68.25667703073017,
+        "streamsIndex": 67.75760015670099,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 77.35066396936215,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 60.277961
+        "previousScore": 63.693767
       }
     },
     {
       "slug": "bella-shmurda",
       "name": "Bella Shmurda",
       "rank": 29,
-      "score": 62.701806,
+      "score": 62.528161,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -2653,18 +2653,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 67.85367756337766,
+          "recentStreams": 67.35754732729147,
           "momentum": 46.47502630624768,
           "editorial": 73.33705027780387,
           "activity": 60
         },
         "points": {
-          "recentStreams": 23.748787147182178,
+          "recentStreams": 23.575141564552013,
           "momentum": 11.618756576561918,
           "editorial": 18.334262569450967,
           "activity": 9
         },
-        "rawScore": 62.701806,
+        "rawScore": 62.528161,
         "smoothedEditions": 1,
         "targetRank": 29,
         "capped": false,
@@ -2676,7 +2676,7 @@
           "to": "2026-12-20",
           "windowDays": 3,
           "staleDays": 5,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -2723,21 +2723,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 67.85367756337766,
+        "streamsIndex": 67.35754732729147,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 63.85339764635431,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 61.58269
+        "previousScore": 62.701806
       }
     },
     {
       "slug": "darkoo",
       "name": "Darkoo",
       "rank": 30,
-      "score": 61.710053,
+      "score": 61.555637,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -2748,18 +2748,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 60.33977989349123,
+          "recentStreams": 59.89858952151788,
           "momentum": 65.94271833188297,
           "editorial": 78.42180294420389,
           "activity": 30
         },
         "points": {
-          "recentStreams": 21.118922962721932,
+          "recentStreams": 20.964506332531254,
           "momentum": 16.485679582970743,
           "editorial": 19.605450736050972,
           "activity": 4.5
         },
-        "rawScore": 61.710053,
+        "rawScore": 61.555637,
         "smoothedEditions": 1,
         "targetRank": 30,
         "capped": false,
@@ -2771,7 +2771,7 @@
           "to": "2026-12-23",
           "windowDays": 3,
           "staleDays": 2,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -2803,7 +2803,7 @@
               "label": "New release: hold u down",
               "points": 10,
               "date": "2026-10-08",
-              "sourceUrl": "https://open.spotify.com/track/0qPYDDT68ksyAPm1pc7lPL"
+              "sourceUrl": "https://music.apple.com/ng/album/hold-u-down/6810267024?i=6810267598&uo=4"
             },
             {
               "kind": "chart",
@@ -2818,21 +2818,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 60.33977989349123,
+        "streamsIndex": 59.89858952151788,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 68.28061053139814,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 60.767692
+        "previousScore": 61.710053
       }
     },
     {
       "slug": "jazzwrld",
       "name": "JAZZWRLD",
       "rank": 31,
-      "score": 61.602874,
+      "score": 61.428522,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -2843,18 +2843,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 68.12949322021917,
+          "recentStreams": 67.63134628449548,
           "momentum": 50,
           "editorial": 80.03020475575067,
           "activity": 35
         },
         "points": {
-          "recentStreams": 23.845322627076712,
+          "recentStreams": 23.67097119957342,
           "momentum": 12.5,
           "editorial": 20.00755118893767,
           "activity": 5.25
         },
-        "rawScore": 61.602874,
+        "rawScore": 61.428522,
         "smoothedEditions": 1,
         "targetRank": 31,
         "capped": false,
@@ -2866,7 +2866,7 @@
           "to": "2026-12-15",
           "windowDays": 3,
           "staleDays": 10,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -2913,21 +2913,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 68.12949322021917,
+        "streamsIndex": 67.63134628449548,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 69.68102028415986,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 65.20937
+        "previousScore": 61.602874
       }
     },
     {
       "slug": "odeal",
       "name": "Odeal",
       "rank": 32,
-      "score": 61.337378,
+      "score": 61.160338,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -2938,18 +2938,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 69.18013327131474,
+          "recentStreams": 68.6743043010233,
           "momentum": 40.9551963180735,
           "editorial": 92.54212983318335,
           "activity": 25
         },
         "points": {
-          "recentStreams": 24.21304664496016,
+          "recentStreams": 24.036006505358156,
           "momentum": 10.238799079518374,
           "editorial": 23.135532458295838,
           "activity": 3.75
         },
-        "rawScore": 61.337378,
+        "rawScore": 61.160338,
         "smoothedEditions": 1,
         "targetRank": 32,
         "capped": false,
@@ -2961,7 +2961,7 @@
           "to": "2026-12-21",
           "windowDays": 3,
           "staleDays": 4,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -3001,116 +3001,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 69.18013327131474,
+        "streamsIndex": 68.6743043010233,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 80.57495349069495,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 63.1961
-      }
-    },
-    {
-      "slug": "tiwa-savage",
-      "name": "Tiwa Savage",
-      "rank": 33,
-      "score": 59.985111,
-      "scoreBreakdown": {
-        "version": 2,
-        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
-        "weights": {
-          "recentStreams": 35,
-          "momentum": 25,
-          "editorial": 25,
-          "activity": 15
-        },
-        "components": {
-          "recentStreams": 55.88841196133758,
-          "momentum": 50,
-          "editorial": 81.69666697358795,
-          "activity": 50
-        },
-        "points": {
-          "recentStreams": 19.560944186468152,
-          "momentum": 12.5,
-          "editorial": 20.424166743396988,
-          "activity": 7.5
-        },
-        "rawScore": 59.985111,
-        "smoothedEditions": 1,
-        "targetRank": 33,
-        "capped": false,
-        "maxMovePlaces": 15,
-        "recentStreams": {
-          "dailyAverage": 373598,
-          "readings": 1,
-          "from": "2026-12-05",
-          "to": "2026-12-05",
-          "windowDays": 3,
-          "staleDays": 20,
-          "maximumDaily": 6508359,
-          "logFloorDaily": 10000
-        },
-        "momentum": {
-          "ratio": 1.0030519953417973,
-          "available": true,
-          "basis": "latest-4-readings",
-          "freshness": 0,
-          "unfadedScore": 50.50771423282967,
-          "thisWeek": 373598,
-          "baseline": 372461.25,
-          "baselineFrom": "2026-09-21",
-          "baselineTo": "2026-11-25"
-        },
-        "editorial": {
-          "score": 81.69666697358795,
-          "effective": 81.69666697358795,
-          "reviewedAt": "2026-12-24",
-          "ageDays": 1,
-          "factor": 1,
-          "median": 86.41346068181645,
-          "rawEditorialContribution": 71.13198230479072,
-          "editorialMaximum": 87.06840185755347
-        },
-        "activity": {
-          "score": 50,
-          "signals": [
-            {
-              "kind": "release",
-              "label": "New release: TENSION",
-              "points": 40,
-              "date": "2026-11-27",
-              "sourceUrl": "https://music.apple.com/ng/album/tension/6824441834?i=6824441837&uo=4"
-            },
-            {
-              "kind": "chart",
-              "label": "1 TurnTable Top 100 entry, best #57",
-              "points": 10,
-              "date": "2026-12-10",
-              "sourceUrl": "https://www.turntablecharts.com/charts/1"
-            }
-          ]
-        },
-        "editorialContribution": 20.424166743396988,
-        "editorialWeight": 25,
-        "streamWeight": 35,
-        "listenerWeight": 0,
-        "streamsIndex": 55.88841196133758,
-        "streamCoverage": [
-          "spotify"
-        ],
-        "rawEditorialContribution": 71.13198230479072,
-        "editorialMaximum": 87.06840185755347,
-        "baselineDate": "2026-10-05",
-        "previousScore": 61.149301
+        "previousScore": 61.337378
       }
     },
     {
       "slug": "lojay",
       "name": "Lojay",
-      "rank": 34,
-      "score": 57.779209,
+      "rank": 33,
+      "score": 57.639301,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -3121,20 +3026,20 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 54.67035812761419,
+          "recentStreams": 54.27062124291202,
           "momentum": 50,
           "editorial": 80.57833570946238,
           "activity": 40
         },
         "points": {
-          "recentStreams": 19.13462534466497,
+          "recentStreams": 18.994717435019208,
           "momentum": 12.5,
           "editorial": 20.144583927365595,
           "activity": 6
         },
-        "rawScore": 57.779209,
+        "rawScore": 57.639301,
         "smoothedEditions": 1,
-        "targetRank": 34,
+        "targetRank": 33,
         "capped": false,
         "maxMovePlaces": 15,
         "recentStreams": {
@@ -3144,7 +3049,7 @@
           "to": "2026-12-06",
           "windowDays": 3,
           "staleDays": 19,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -3184,21 +3089,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 54.67035812761419,
+        "streamsIndex": 54.27062124291202,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 70.1582691456432,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 57.15953
+        "previousScore": 57.779209
       }
     },
     {
-      "slug": "oxlade",
-      "name": "Oxlade",
-      "rank": 35,
-      "score": 56.97184,
+      "slug": "tiwa-savage",
+      "name": "Tiwa Savage",
+      "rank": 34,
+      "score": 57.592086,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -3209,18 +3114,113 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 58.038024505885325,
+          "recentStreams": 55.47976895160591,
+          "momentum": 50,
+          "editorial": 81.69666697358795,
+          "activity": 35
+        },
+        "points": {
+          "recentStreams": 19.417919133062068,
+          "momentum": 12.5,
+          "editorial": 20.424166743396988,
+          "activity": 5.25
+        },
+        "rawScore": 57.592086,
+        "smoothedEditions": 1,
+        "targetRank": 34,
+        "capped": false,
+        "maxMovePlaces": 15,
+        "recentStreams": {
+          "dailyAverage": 373598,
+          "readings": 1,
+          "from": "2026-12-05",
+          "to": "2026-12-05",
+          "windowDays": 3,
+          "staleDays": 20,
+          "maximumDaily": 6826443,
+          "logFloorDaily": 10000
+        },
+        "momentum": {
+          "ratio": 1.0030519953417973,
+          "available": true,
+          "basis": "latest-4-readings",
+          "freshness": 0,
+          "unfadedScore": 50.50771423282967,
+          "thisWeek": 373598,
+          "baseline": 372461.25,
+          "baselineFrom": "2026-09-21",
+          "baselineTo": "2026-11-25"
+        },
+        "editorial": {
+          "score": 81.69666697358795,
+          "effective": 81.69666697358795,
+          "reviewedAt": "2026-12-24",
+          "ageDays": 1,
+          "factor": 1,
+          "median": 86.41346068181645,
+          "rawEditorialContribution": 71.13198230479072,
+          "editorialMaximum": 87.06840185755347
+        },
+        "activity": {
+          "score": 35,
+          "signals": [
+            {
+              "kind": "release",
+              "label": "New release: TENSION",
+              "points": 25,
+              "date": "2026-11-27",
+              "sourceUrl": "https://music.apple.com/ng/album/tension/6824441834?i=6824441837&uo=4"
+            },
+            {
+              "kind": "chart",
+              "label": "1 TurnTable Top 100 entry, best #57",
+              "points": 10,
+              "date": "2026-12-10",
+              "sourceUrl": "https://www.turntablecharts.com/charts/1"
+            }
+          ]
+        },
+        "editorialContribution": 20.424166743396988,
+        "editorialWeight": 25,
+        "streamWeight": 35,
+        "listenerWeight": 0,
+        "streamsIndex": 55.47976895160591,
+        "streamCoverage": [
+          "spotify"
+        ],
+        "rawEditorialContribution": 71.13198230479072,
+        "editorialMaximum": 87.06840185755347,
+        "baselineDate": "2026-10-05",
+        "previousScore": 59.985111
+      }
+    },
+    {
+      "slug": "oxlade",
+      "name": "Oxlade",
+      "rank": 35,
+      "score": 56.823313,
+      "scoreBreakdown": {
+        "version": 2,
+        "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
+        "weights": {
+          "recentStreams": 35,
+          "momentum": 25,
+          "editorial": 25,
+          "activity": 15
+        },
+        "components": {
+          "recentStreams": 57.613664031492675,
           "momentum": 56.568529256650706,
           "editorial": 84.06559469483291,
           "activity": 10
         },
         "points": {
-          "recentStreams": 20.313308577059864,
+          "recentStreams": 20.164782411022436,
           "momentum": 14.142132314162676,
           "editorial": 21.016398673708228,
           "activity": 1.5
         },
-        "rawScore": 56.97184,
+        "rawScore": 56.823313,
         "smoothedEditions": 1,
         "targetRank": 35,
         "capped": false,
@@ -3232,7 +3232,7 @@
           "to": "2026-12-23",
           "windowDays": 3,
           "staleDays": 2,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -3272,21 +3272,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 58.038024505885325,
+        "streamsIndex": 57.613664031492675,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 73.19456981283928,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 57.102506
+        "previousScore": 56.97184
       }
     },
     {
       "slug": "black-sherif",
       "name": "Black Sherif",
       "rank": 36,
-      "score": 56.441544,
+      "score": 56.276445,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -3297,18 +3297,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 64.51406159935883,
+          "recentStreams": 64.04234985488819,
           "momentum": 57.53133831522457,
           "editorial": 77.91515176578004,
           "activity": 0
         },
         "points": {
-          "recentStreams": 22.57992155977559,
+          "recentStreams": 22.414822449210863,
           "momentum": 14.382834578806143,
           "editorial": 19.47878794144501,
           "activity": 0
         },
-        "rawScore": 56.441544,
+        "rawScore": 56.276445,
         "smoothedEditions": 1,
         "targetRank": 36,
         "capped": false,
@@ -3320,7 +3320,7 @@
           "to": "2026-12-23",
           "windowDays": 3,
           "staleDays": 2,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -3352,21 +3352,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 64.51406159935883,
+        "streamsIndex": 64.04234985488819,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 67.83947744735202,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 55.53389
+        "previousScore": 56.441544
       }
     },
     {
       "slug": "shallipopi",
       "name": "Shallipopi",
       "rank": 37,
-      "score": 56.358483,
+      "score": 56.193426,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -3377,18 +3377,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 64.49789045994831,
+          "recentStreams": 64.0262969550706,
           "momentum": 50,
           "editorial": 85.13688653078727,
           "activity": 0
         },
         "points": {
-          "recentStreams": 22.574261660981907,
+          "recentStreams": 22.40920393427471,
           "momentum": 12.5,
           "editorial": 21.284221632696816,
           "activity": 0
         },
-        "rawScore": 56.358483,
+        "rawScore": 56.193426,
         "smoothedEditions": 1,
         "targetRank": 37,
         "capped": false,
@@ -3400,7 +3400,7 @@
           "to": "2026-12-15",
           "windowDays": 3,
           "staleDays": 10,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -3432,21 +3432,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 64.49789045994831,
+        "streamsIndex": 64.0262969550706,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 74.12732649363517,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 55.389243
+        "previousScore": 56.358483
       }
     },
     {
       "slug": "khaid",
       "name": "Khaid",
       "rank": 38,
-      "score": 55.372629,
+      "score": 55.235902,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -3457,18 +3457,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 53.42722985630009,
+          "recentStreams": 53.03658243505635,
           "momentum": 50.83888470583271,
           "editorial": 71.85350766440996,
           "activity": 40
         },
         "points": {
-          "recentStreams": 18.69953044970503,
+          "recentStreams": 18.562803852269724,
           "momentum": 12.70972117645818,
           "editorial": 17.96337691610249,
           "activity": 6
         },
-        "rawScore": 55.372629,
+        "rawScore": 55.235902,
         "smoothedEditions": 1,
         "targetRank": 38,
         "capped": false,
@@ -3480,7 +3480,7 @@
           "to": "2026-12-20",
           "windowDays": 3,
           "staleDays": 5,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -3520,21 +3520,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 53.42722985630009,
+        "streamsIndex": 53.03658243505635,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 62.56170080199644,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 59.469363
+        "previousScore": 55.372629
       }
     },
     {
       "slug": "focalistic",
       "name": "Focalistic",
       "rank": 39,
-      "score": 54.69889,
+      "score": 54.558667,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -3545,18 +3545,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 54.79375562122634,
+          "recentStreams": 54.39311648288315,
           "momentum": 50,
           "editorial": 68.0843037260535,
           "activity": 40
         },
         "points": {
-          "recentStreams": 19.17781446742922,
+          "recentStreams": 19.037590769009103,
           "momentum": 12.5,
           "editorial": 17.021075931513376,
           "activity": 6
         },
-        "rawScore": 54.69889,
+        "rawScore": 54.558667,
         "smoothedEditions": 1,
         "targetRank": 39,
         "capped": false,
@@ -3568,7 +3568,7 @@
           "to": "2026-11-26",
           "windowDays": 3,
           "staleDays": 29,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -3608,21 +3608,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 54.79375562122634,
+        "streamsIndex": 54.39311648288315,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 59.27991517011751,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 54.19444
+        "previousScore": 54.69889
       }
     },
     {
       "slug": "fave",
       "name": "FAVE",
       "rank": 40,
-      "score": 53.298807,
+      "score": 53.153175,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -3633,18 +3633,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 56.907112952891794,
+          "recentStreams": 56.49102143953305,
           "momentum": 50,
           "editorial": 83.52527178324071,
           "activity": 0
         },
         "points": {
-          "recentStreams": 19.91748953351213,
+          "recentStreams": 19.771857503836568,
           "momentum": 12.5,
           "editorial": 20.881317945810178,
           "activity": 0
         },
-        "rawScore": 53.298807,
+        "rawScore": 53.153175,
         "smoothedEditions": 1,
         "targetRank": 40,
         "capped": false,
@@ -3656,7 +3656,7 @@
           "to": "2026-12-12",
           "windowDays": 3,
           "staleDays": 13,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -3688,21 +3688,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 56.907112952891794,
+        "streamsIndex": 56.49102143953305,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 72.72411928884574,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 54.707483
+        "previousScore": 53.298807
       }
     },
     {
       "slug": "diamond-platnumz",
       "name": "Diamond Platnumz",
       "rank": 41,
-      "score": 53.231974,
+      "score": 53.106069,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -3713,18 +3713,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 49.19846876536239,
+          "recentStreams": 48.838741057150266,
           "momentum": 50,
           "editorial": 70.05003790864824,
           "activity": 40
         },
         "points": {
-          "recentStreams": 17.21946406787684,
+          "recentStreams": 17.09355937000259,
           "momentum": 12.5,
           "editorial": 17.51250947716206,
           "activity": 6
         },
-        "rawScore": 53.231974,
+        "rawScore": 53.106069,
         "smoothedEditions": 1,
         "targetRank": 41,
         "capped": false,
@@ -3736,7 +3736,7 @@
           "to": "2026-12-13",
           "windowDays": 3,
           "staleDays": 12,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -3776,21 +3776,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 49.19846876536239,
+        "streamsIndex": 48.838741057150266,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 60.991448507670384,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 51.270497
+        "previousScore": 53.231974
       }
     },
     {
       "slug": "king-promise",
       "name": "King Promise",
       "rank": 42,
-      "score": 51.147724,
+      "score": 51.030682,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -3801,18 +3801,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 45.735013278504425,
+          "recentStreams": 45.4006095475633,
           "momentum": 50,
           "editorial": 75.56187631385801,
           "activity": 25
         },
         "points": {
-          "recentStreams": 16.007254647476547,
+          "recentStreams": 15.890213341647154,
           "momentum": 12.5,
           "editorial": 18.890469078464502,
           "activity": 3.75
         },
-        "rawScore": 51.147724,
+        "rawScore": 51.030682,
         "smoothedEditions": 1,
         "targetRank": 42,
         "capped": false,
@@ -3824,7 +3824,7 @@
           "to": "2026-11-29",
           "windowDays": 3,
           "staleDays": 26,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -3864,21 +3864,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 45.735013278504425,
+        "streamsIndex": 45.4006095475633,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 65.7905181200574,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 50.067102
+        "previousScore": 51.147724
       }
     },
     {
       "slug": "chike",
       "name": "Chike",
       "rank": 43,
-      "score": 51.070609,
+      "score": 50.94571,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -3889,18 +3889,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 48.80557471392866,
+          "recentStreams": 48.44871975521949,
           "momentum": 50,
           "editorial": 70.954632378861,
           "activity": 25
         },
         "points": {
-          "recentStreams": 17.08195114987503,
+          "recentStreams": 16.957051914326822,
           "momentum": 12.5,
           "editorial": 17.73865809471525,
           "activity": 3.75
         },
-        "rawScore": 51.070609,
+        "rawScore": 50.94571,
         "smoothedEditions": 1,
         "targetRank": 43,
         "capped": false,
@@ -3912,7 +3912,7 @@
           "to": "2026-11-25",
           "windowDays": 3,
           "staleDays": 30,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -3952,21 +3952,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 48.80557471392866,
+        "streamsIndex": 48.44871975521949,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 61.77906445617645,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 51.828277
+        "previousScore": 51.070609
       }
     },
     {
       "slug": "ciza",
       "name": "CIZA",
       "rank": 44,
-      "score": 50.580842,
+      "score": 50.471949,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -3977,18 +3977,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 42.55106093740175,
+          "recentStreams": 42.23993752203679,
           "momentum": 50,
           "editorial": 77.75188389350014,
           "activity": 25
         },
         "points": {
-          "recentStreams": 14.892871328090612,
+          "recentStreams": 14.783978132712878,
           "momentum": 12.5,
           "editorial": 19.437970973375034,
           "activity": 3.75
         },
-        "rawScore": 50.580842,
+        "rawScore": 50.471949,
         "smoothedEditions": 1,
         "targetRank": 44,
         "capped": false,
@@ -4000,7 +4000,7 @@
           "to": "2026-11-29",
           "windowDays": 3,
           "staleDays": 26,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -4040,21 +4040,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 42.55106093740175,
+        "streamsIndex": 42.23993752203679,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 67.69732272021109,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 51.64549
+        "previousScore": 50.580842
       }
     },
     {
       "slug": "uncle-waffles",
       "name": "Uncle Waffles",
       "rank": 45,
-      "score": 50.35432,
+      "score": 50.24467,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -4065,18 +4065,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 42.84663066204959,
+          "recentStreams": 42.53334610991894,
           "momentum": 50,
           "editorial": 67.4319952471146,
           "activity": 40
         },
         "points": {
-          "recentStreams": 14.996320731717358,
+          "recentStreams": 14.886671138471629,
           "momentum": 12.5,
           "editorial": 16.85799881177865,
           "activity": 6
         },
-        "rawScore": 50.35432,
+        "rawScore": 50.24467,
         "smoothedEditions": 1,
         "targetRank": 45,
         "capped": false,
@@ -4088,7 +4088,7 @@
           "to": "2026-11-29",
           "windowDays": 3,
           "staleDays": 26,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -4128,21 +4128,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 42.84663066204959,
+        "streamsIndex": 42.53334610991894,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 58.7119606023241,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 51.143337
+        "previousScore": 50.35432
       }
     },
     {
       "slug": "phyno",
       "name": "Phyno",
       "rank": 46,
-      "score": 46.653685,
+      "score": 46.498969,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -4153,18 +4153,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 60.45667020340907,
+          "recentStreams": 60.014625156801436,
           "momentum": 22.07540058407209,
           "editorial": 67.9,
           "activity": 20
         },
         "points": {
-          "recentStreams": 21.159834571193173,
+          "recentStreams": 21.005118804880503,
           "momentum": 5.518850146018022,
           "editorial": 16.975,
           "activity": 3
         },
-        "rawScore": 46.653685,
+        "rawScore": 46.498969,
         "smoothedEditions": 1,
         "targetRank": 46,
         "capped": false,
@@ -4176,7 +4176,7 @@
           "to": "2026-12-23",
           "windowDays": 3,
           "staleDays": 2,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -4223,21 +4223,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 60.45667020340907,
+        "streamsIndex": 60.014625156801436,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 57.77173688595124,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 56.41293
+        "previousScore": 46.653685
       }
     },
     {
       "slug": "tekno",
       "name": "Tekno",
       "rank": 47,
-      "score": 46.60933,
+      "score": 46.485732,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -4248,18 +4248,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 48.29717594608535,
+          "recentStreams": 47.944038280377455,
           "momentum": 50,
           "editorial": 68.82127560136149,
           "activity": 0
         },
         "points": {
-          "recentStreams": 16.904011581129872,
+          "recentStreams": 16.780413398132108,
           "momentum": 12.5,
           "editorial": 17.205318900340373,
           "activity": 0
         },
-        "rawScore": 46.60933,
+        "rawScore": 46.485732,
         "smoothedEditions": 1,
         "targetRank": 47,
         "capped": false,
@@ -4271,7 +4271,7 @@
           "to": "2026-12-13",
           "windowDays": 3,
           "staleDays": 12,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -4303,21 +4303,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 48.29717594608535,
+        "streamsIndex": 47.944038280377455,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 59.921584804087814,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 49.530595
+        "previousScore": 46.60933
       }
     },
     {
       "slug": "amaarae",
       "name": "Amaarae",
       "rank": 48,
-      "score": 46.545188,
+      "score": 46.390644,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -4328,18 +4328,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 60.38961817240047,
+          "recentStreams": 59.94806339457662,
           "momentum": 14.285714285714285,
           "editorial": 87.34957361132457,
           "activity": 0
         },
         "points": {
-          "recentStreams": 21.136366360340162,
+          "recentStreams": 20.98182218810182,
           "momentum": 3.571428571428571,
           "editorial": 21.837393402831143,
           "activity": 0
         },
-        "rawScore": 46.545188,
+        "rawScore": 46.390644,
         "smoothedEditions": 1,
         "targetRank": 48,
         "capped": false,
@@ -4351,7 +4351,7 @@
           "to": "2026-12-20",
           "windowDays": 3,
           "staleDays": 5,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -4383,21 +4383,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 60.38961817240047,
+        "streamsIndex": 59.94806339457662,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 76.05387777276756,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 50.255292
+        "previousScore": 46.545188
       }
     },
     {
       "slug": "shatta-wale",
       "name": "Shatta Wale",
       "rank": 49,
-      "score": 44.77837,
+      "score": 44.661961,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -4408,18 +4408,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 45.48817853589191,
+          "recentStreams": 45.15557960291494,
           "momentum": 50,
           "editorial": 65.43003188330196,
           "activity": 0
         },
         "points": {
-          "recentStreams": 15.92086248756217,
+          "recentStreams": 15.804452861020229,
           "momentum": 12.5,
           "editorial": 16.35750797082549,
           "activity": 0
         },
-        "rawScore": 44.77837,
+        "rawScore": 44.661961,
         "smoothedEditions": 1,
         "targetRank": 49,
         "capped": false,
@@ -4431,7 +4431,7 @@
           "to": "2026-11-30",
           "windowDays": 3,
           "staleDays": 25,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -4463,21 +4463,21 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 45.48817853589191,
+        "streamsIndex": 45.15557960291494,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 56.96888309567871,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 47.879117
+        "previousScore": 44.77837
       }
     },
     {
       "slug": "stonebwoy",
       "name": "Stonebwoy",
       "rank": 50,
-      "score": 42.300552,
+      "score": 42.211917,
       "scoreBreakdown": {
         "version": 2,
         "method": "Weighted mean of recent streams (log scale), momentum, editorial (with review-date decay) and activity, recalculated for every daily edition, with a movement cap per edition",
@@ -4488,18 +4488,18 @@
           "activity": 15
         },
         "components": {
-          "recentStreams": 34.63521196140593,
+          "recentStreams": 34.381967384186694,
           "momentum": 50,
           "editorial": 64.71291179753442,
           "activity": 10
         },
         "points": {
-          "recentStreams": 12.122324186492076,
+          "recentStreams": 12.033688584465342,
           "momentum": 12.5,
           "editorial": 16.178227949383604,
           "activity": 1.5
         },
-        "rawScore": 42.300552,
+        "rawScore": 42.211917,
         "smoothedEditions": 1,
         "targetRank": 50,
         "capped": false,
@@ -4511,7 +4511,7 @@
           "to": "2026-09-28",
           "windowDays": 3,
           "staleDays": 88,
-          "maximumDaily": 6508359,
+          "maximumDaily": 6826443,
           "logFloorDaily": 10000
         },
         "momentum": {
@@ -4551,14 +4551,14 @@
         "editorialWeight": 25,
         "streamWeight": 35,
         "listenerWeight": 0,
-        "streamsIndex": 34.63521196140593,
+        "streamsIndex": 34.381967384186694,
         "streamCoverage": [
           "spotify"
         ],
         "rawEditorialContribution": 56.344498097601395,
         "editorialMaximum": 87.06840185755347,
         "baselineDate": "2026-10-05",
-        "previousScore": 44.018278
+        "previousScore": 42.300552
       }
     }
   ]
