@@ -1,6 +1,6 @@
 {
  "note": "Current 100 extension candidates. Collected by scripts/research/collect-extension.py. Editors complete bio, bioSource, editorialScore (0-100), reviewedAt, image (webp) and imageCredit; until then the artist ranks as provisional.",
- "checkedAt": "2027-01-02T11:46:43+00:00",
+ "checkedAt": "2027-01-02T13:24:00+00:00",
  "pool": [
   {
    "chart": "NG",
@@ -29,7 +29,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/DJ_Zinhle",
     "description": "South African DJ and producer",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Zinhle%20dj.jpg",
    "image": null,
@@ -70,7 +70,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Young_Stunna",
     "description": "South African singer",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -111,7 +111,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/DJ_Maphorisa",
     "description": "South African record producer, DJ, musician",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -159,7 +159,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Tyler_ICU",
     "description": "South African record producer",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -200,7 +200,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Sjava",
     "description": "South African singer, rapper and actor",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -241,7 +241,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Naledi_Aphiwe",
     "description": "South African internet celebrity and singer",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -282,7 +282,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Mayorkun",
     "description": "Nigerian Singer, Songwriter and pianist",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Mayorkun%20Photo.jpeg",
    "image": null,
@@ -323,7 +323,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Dlala_Thukzin",
     "description": "South African Dance Music Producer",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -365,7 +365,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Mr_Eazi",
     "description": "Nigerian singer-songwriter (born 1991)",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Mr%20Eazi.png",
    "image": null,
@@ -406,7 +406,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Lwah_Ndlunkulu",
     "description": "musical artist",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -447,7 +447,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Boohle",
     "description": "South African singer",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -488,7 +488,7 @@
     "wikipedia": null,
     "description": "Singer",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -529,7 +529,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Zaylevelten",
     "description": "Nigerian singer (born 2003)",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -570,7 +570,7 @@
     "wikipedia": null,
     "description": null,
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -611,7 +611,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Kabza_de_Small",
     "description": "South African producer and DJ (born 1992)",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -659,7 +659,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Nkosazana_Daughter",
     "description": "Musical artist",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Nkosazana%20Daughter%20at%20SXSW%202025%2002.jpg",
    "image": null,
@@ -701,7 +701,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Zee_Nxumalo",
     "description": "Swati-South African singer and songwriter",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -742,7 +742,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Tiakola",
     "description": "French singer",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/TiakolaConcert.jpg",
    "image": null,
@@ -783,7 +783,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Simmy",
     "description": "South African singer-songwriter",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Simmy.png",
    "image": null,
@@ -824,7 +824,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Babalwa_M",
     "description": "South African singer-songwriter",
     "match": "name",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -865,7 +865,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/TxC",
     "description": "South African DJ and record production duo",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -906,7 +906,7 @@
     "wikipedia": null,
     "description": "South African musician",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -947,7 +947,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/D%27banj",
     "description": "Nigerian singer",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/D%27banjawards.jpg",
    "image": "/artists/d-banj.jpg",
@@ -983,7 +983,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Yemi_Alade",
     "description": "Nigerian singer and songwriter",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Yemi%20Alade%20studio%20portrait.jpg",
    "image": "yemialade.jpg",
@@ -1019,7 +1019,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Sarkodie_(rapper)",
     "description": "Ghanaian rapper, songwriter, and entrepreneur (born 1985)",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Sarkodie-1%20%28cropped%29.jpg",
    "image": "/artists/sarkodie.jpg",
@@ -1055,7 +1055,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Patoranking",
     "description": "Nigerian singer-songwriter",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Patoranking%20%282019%29.png",
    "image": null,
@@ -1091,7 +1091,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Sauti_Sol",
     "description": "Kenyan afro-pop band formed in Nairobi",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Sauti-Sol.jpg",
    "image": null,
@@ -1127,7 +1127,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Eddy_Kenzo",
     "description": "Ugandan musician",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Eddy%20Kenzo%20at%2097.7%20Record%20FM%20%28cropped%29.jpg",
    "image": null,
@@ -1160,7 +1160,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Waje",
     "description": "Nigerian musician",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Wajeh.jpg",
    "image": null,
@@ -1193,7 +1193,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Falz",
     "description": "Nigerian rapper, songwriter, and actor",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Falz.png",
    "image": null,
@@ -1229,7 +1229,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Niniola",
     "description": "Nigerian singer-songwriter",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Niniola%20Nigerian%20Singer%20songwriter.png",
    "image": null,
@@ -1265,14 +1265,14 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Master_KG",
     "description": "music artist and producer",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
    "imageCredit": null,
    "allTime": {
     "rank": 42,
-    "blurb": "19 award wins from 34 nominations. Broke through with Jerusalema."
+    "blurb": "19 award wins from 34 nominations. Broke through with Skeleton Move."
    },
    "bio": null,
    "bioSource": null,
@@ -1301,7 +1301,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Samini",
     "description": "Ghanaian singer",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -1334,7 +1334,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Iyanya",
     "description": "Nigerian singer",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Iyanya%20studio%20image-without%20logo.jpg",
    "image": null,
@@ -1370,7 +1370,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Efya",
     "description": "Ghanaian musician and actress",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Efya%20at%20an%20event.jpg",
    "image": null,
@@ -1403,7 +1403,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/M.I_Abaga",
     "description": "Nigerian rapper, singer and record producer",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/M.I%20Abaga%20%28cropped%29.jpg",
    "image": null,
@@ -1436,7 +1436,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/KiDi",
     "description": "Ghanaian musician",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Kidi%20at%203%20Music%20Awards%2022%2045.jpg",
    "image": "/artists/kidi.jpg",
@@ -1472,7 +1472,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Sho_Madjozi",
     "description": "South African rapper, singer, songwriter, actress and poet",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Sho%20Madjozi%20March%202019.png",
    "image": null,
@@ -1505,7 +1505,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Harrysong",
     "description": "Nigerian singer-songwriter",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Faces%20at%20AMVCA%202020%2046.jpg",
    "image": null,
@@ -1538,14 +1538,14 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Ladipoe",
     "description": "Nigerian rapper and singer (born 1985)",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Nigerian%20Musician%20Ladipoe%2001.jpg",
    "image": null,
    "imageCredit": null,
    "allTime": {
     "rank": 91,
-    "blurb": "3 award wins from 14 nominations. Broke through with Feel Alright."
+    "blurb": "3 award wins from 14 nominations. Broke through with Know You."
    },
    "bio": null,
    "bioSource": null,
@@ -1574,14 +1574,14 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Seun_Kuti",
     "description": "Nigerian musician",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Seun%20Kuti%20%26%20Egypt%2080%20Rudolstadt%20%2815%29.jpg",
    "image": null,
    "imageCredit": null,
    "allTime": {
     "rank": 92,
-    "blurb": "0 award wins from 1 nominations. Broke through with Many Things."
+    "blurb": "1 award nominations on record. Broke through with Many Things."
    },
    "bio": null,
    "bioSource": null,
@@ -1614,7 +1614,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/P-Square",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1645,7 +1645,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Wande_Coal",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1676,7 +1676,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Flavour_(musician)",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1707,7 +1707,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Runtown",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1738,7 +1738,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Simi_(singer)",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1770,7 +1770,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Fuse_ODG",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1802,7 +1802,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Afro_B",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1833,7 +1833,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Skales",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1864,7 +1864,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Reekado_Banks",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1895,7 +1895,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Teni_(singer)",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1927,7 +1927,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Naira_Marley",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1958,7 +1958,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Lil_Kesh",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -1989,7 +1989,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/R2Bees",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -2020,7 +2020,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Gyakie",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -2052,7 +2052,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Angélique_Kidjo",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -2083,7 +2083,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Pheelz",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -2115,7 +2115,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Libianca",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -2147,7 +2147,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Maleek_Berry",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -2178,7 +2178,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/Spinall",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,
@@ -2209,7 +2209,7 @@
    "identity": {
     "source": "https://en.wikipedia.org/wiki/KCee",
     "match": "manual",
-    "checkedAt": "2027-01-02T11:46:43+00:00"
+    "checkedAt": "2027-01-02T13:24:00+00:00"
    },
    "photoSource": null,
    "allTime": null,

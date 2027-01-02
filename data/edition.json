@@ -1,26 +1,26 @@
 {
-  "updatedAt": "2027-01-02T13:08:40.223Z",
+  "updatedAt": "2027-01-02T13:26:32.451Z",
   "timezone": "Africa/Lagos",
   "scope": "Edition update. Source observation dates and official chart periods remain separate.",
   "datasets": {
     "streaming": {
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
       "status": "refreshed",
       "artists": 50,
       "ledgersRefreshed": 100,
       "ledgersRetained": 0,
       "sourceStart": "2026-09-28",
-      "sourceEnd": "2026-12-31"
+      "sourceEnd": "2027-01-01"
     },
     "turntableSongs": {
-      "checkedAt": "2027-01-02T12:33:19.278436+00:00",
+      "checkedAt": "2027-01-02T13:17:56.837096+00:00",
       "status": "checked",
       "weekStart": "2026-12-18",
       "weekEnd": "2026-12-24",
       "sourceUrl": "https://www.turntablecharts.com/charts/1"
     },
     "turntableAlbums": {
-      "checkedAt": "2027-01-02T12:33:21.101466+00:00",
+      "checkedAt": "2027-01-02T13:17:57.149930+00:00",
       "status": "checked",
       "weekStart": "2026-12-11",
       "weekEnd": "2026-12-17",
@@ -37,13 +37,13 @@
       "latestArticle": "2026-11-30"
     },
     "turntableCategories": {
-      "checkedAt": "2027-01-02T12:33:26.873639+00:00",
+      "checkedAt": "2027-01-02T13:23:55.640985+00:00",
       "status": "checked",
       "categories": 11,
       "note": "Each category preserves its own publisher period; year-end and TV charts remain archives."
     },
     "releaseIdentities": {
-      "checkedAt": "2027-01-02T04:37:28.107986+00:00",
+      "checkedAt": "2027-01-02T13:20:50.217580+00:00",
       "status": "refreshed",
       "artists": 50
     },

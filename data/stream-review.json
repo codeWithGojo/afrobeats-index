@@ -1,17 +1,28 @@
 {
-  "generatedAt": "2027-01-02T13:09:06.330Z",
-  "snapshot": "2027-01-02T04:33:12.771093+00:00",
+  "generatedAt": "2027-01-02T13:26:38.085Z",
+  "snapshot": "2027-01-02T13:17:57.226401+00:00",
   "policy": "Review flags only; no stream values or scores corrected. Comparing snapshots may expose changed coverage rather than errors.",
   "artists": [
     {
       "slug": "wizkid",
       "name": "Wizkid",
-      "daily": 5715585,
-      "total": 11709566469,
+      "daily": 6278811,
+      "total": 11715685765,
       "sourceUrl": "https://kworb.net/spotify/artist/3tVQdUvClmAT7URs9V3rsp_songs.html",
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
+      ]
+    },
+    {
+      "slug": "seyi-vibez",
+      "name": "Seyi Vibez",
+      "daily": 4085269,
+      "total": 2305856129,
+      "sourceUrl": "https://kworb.net/spotify/artist/4zmZ8lVLzGc84S4v2B1rLx_songs.html",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
+      "reasons": [
+        "Requested manual check: no automatic ratio inconsistency found"
       ]
     },
     {
@@ -20,7 +31,7 @@
       "daily": 965630,
       "total": 1689220930,
       "sourceUrl": "https://kworb.net/spotify/artist/1X6cBGnXpEpN7CmflLKmLV_songs.html",
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -31,20 +42,9 @@
       "daily": 981973,
       "total": 348802580,
       "sourceUrl": "https://kworb.net/spotify/artist/23R4AtMwVv0pbJYB1joioW_songs.html",
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
       "reasons": [
         "Lifetime total is less than 365 days at the current daily pace (review heuristic, not proof of error)"
-      ]
-    },
-    {
-      "slug": "seyi-vibez",
-      "name": "Seyi Vibez",
-      "daily": 3943419,
-      "total": 2297917184,
-      "sourceUrl": "https://kworb.net/spotify/artist/4zmZ8lVLzGc84S4v2B1rLx_songs.html",
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
-      "reasons": [
-        "Requested manual check: no automatic ratio inconsistency found"
       ]
     },
     {
@@ -53,7 +53,7 @@
       "daily": 602585,
       "total": 933937296,
       "sourceUrl": "https://kworb.net/spotify/artist/2IK173RXLiCSQ8fhDlAb3s_songs.html",
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
@@ -64,7 +64,7 @@
       "daily": 1092211,
       "total": 2086993834,
       "sourceUrl": "https://kworb.net/spotify/artist/2hVWBpjLW4Q7fboYz2pVYK_songs.html",
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
@@ -75,7 +75,7 @@
       "daily": 327162,
       "total": 644916949,
       "sourceUrl": "https://kworb.net/spotify/artist/1hNaHKp2Za5YdOAG0WnRbc_songs.html",
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -86,7 +86,7 @@
       "daily": 242206,
       "total": 344512409,
       "sourceUrl": "https://kworb.net/spotify/artist/3cAisWS37sGCCtRgWfvrod_songs.html",
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -97,7 +97,7 @@
       "daily": 193527,
       "total": 507740126,
       "sourceUrl": "https://kworb.net/spotify/artist/4tIKaxUmpXzshok2yCnwdf_songs.html",
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
@@ -108,7 +108,7 @@
       "daily": 236119,
       "total": 420898890,
       "sourceUrl": "https://kworb.net/spotify/artist/6zK1M4TcabpLQMNmmG2P0Q_songs.html",
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
       "reasons": [
         "Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes)"
       ]
@@ -119,7 +119,7 @@
       "daily": 228469,
       "total": 579287589,
       "sourceUrl": "https://kworb.net/spotify/artist/6IhG3Yxm3UW98jhyBvrIut_songs.html",
-      "checkedAt": "2027-01-02T04:33:12.771093+00:00",
+      "checkedAt": "2027-01-02T13:17:57.226401+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]

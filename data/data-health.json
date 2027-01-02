@@ -1,5 +1,5 @@
 {
- "generatedAt": "2027-01-02T13:09:07.657Z",
+ "generatedAt": "2027-01-02T13:26:38.507Z",
  "thresholds": {
   "note": "Datasets: see each row. Artist readings: warn after 14 days, critical after 35."
  },
@@ -628,14 +628,6 @@
    "status": "ok"
   },
   {
-   "slug": "fola",
-   "name": "FOLA",
-   "board": "Current 50",
-   "reading": "2026-12-28",
-   "ageDays": 5,
-   "status": "ok"
-  },
-  {
    "slug": "young-jonn",
    "name": "Young Jonn",
    "board": "Current 50",
@@ -660,16 +652,16 @@
    "status": "ok"
   },
   {
-   "slug": "focalistic",
-   "name": "Focalistic",
+   "slug": "fireboy-dml",
+   "name": "Fireboy DML",
    "board": "Current 50",
    "reading": "2026-12-28",
    "ageDays": 5,
    "status": "ok"
   },
   {
-   "slug": "fireboy-dml",
-   "name": "Fireboy DML",
+   "slug": "focalistic",
+   "name": "Focalistic",
    "board": "Current 50",
    "reading": "2026-12-28",
    "ageDays": 5,
@@ -748,24 +740,8 @@
    "status": "ok"
   },
   {
-   "slug": "tems",
-   "name": "Tems",
-   "board": "Current 50",
-   "reading": "2026-12-30",
-   "ageDays": 3,
-   "status": "ok"
-  },
-  {
    "slug": "mavo",
    "name": "Mavo",
-   "board": "Current 50",
-   "reading": "2026-12-30",
-   "ageDays": 3,
-   "status": "ok"
-  },
-  {
-   "slug": "seyi-vibez",
-   "name": "Seyi Vibez",
    "board": "Current 50",
    "reading": "2026-12-30",
    "ageDays": 3,
@@ -812,38 +788,6 @@
    "status": "ok"
   },
   {
-   "slug": "burna-boy",
-   "name": "Burna Boy",
-   "board": "Current 50",
-   "reading": "2026-12-31",
-   "ageDays": 2,
-   "status": "ok"
-  },
-  {
-   "slug": "wizkid",
-   "name": "Wizkid",
-   "board": "Current 50",
-   "reading": "2026-12-31",
-   "ageDays": 2,
-   "status": "ok"
-  },
-  {
-   "slug": "asake",
-   "name": "Asake",
-   "board": "Current 50",
-   "reading": "2026-12-31",
-   "ageDays": 2,
-   "status": "ok"
-  },
-  {
-   "slug": "rema",
-   "name": "Rema",
-   "board": "Current 50",
-   "reading": "2026-12-31",
-   "ageDays": 2,
-   "status": "ok"
-  },
-  {
    "slug": "omah-lay",
    "name": "OMAH LAY",
    "board": "Current 50",
@@ -878,14 +822,6 @@
   {
    "slug": "odumodublvck",
    "name": "ODUMODUBLVCK",
-   "board": "Current 50",
-   "reading": "2026-12-31",
-   "ageDays": 2,
-   "status": "ok"
-  },
-  {
-   "slug": "tyla",
-   "name": "Tyla",
    "board": "Current 50",
    "reading": "2026-12-31",
    "ageDays": 2,
@@ -945,6 +881,70 @@
    "board": "Current 100 candidate",
    "reading": "2026-12-31",
    "ageDays": 2,
+   "status": "ok"
+  },
+  {
+   "slug": "burna-boy",
+   "name": "Burna Boy",
+   "board": "Current 50",
+   "reading": "2027-01-01",
+   "ageDays": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "asake",
+   "name": "Asake",
+   "board": "Current 50",
+   "reading": "2027-01-01",
+   "ageDays": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "wizkid",
+   "name": "Wizkid",
+   "board": "Current 50",
+   "reading": "2027-01-01",
+   "ageDays": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "rema",
+   "name": "Rema",
+   "board": "Current 50",
+   "reading": "2027-01-01",
+   "ageDays": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "seyi-vibez",
+   "name": "Seyi Vibez",
+   "board": "Current 50",
+   "reading": "2027-01-01",
+   "ageDays": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "tems",
+   "name": "Tems",
+   "board": "Current 50",
+   "reading": "2027-01-01",
+   "ageDays": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "fola",
+   "name": "FOLA",
+   "board": "Current 50",
+   "reading": "2027-01-01",
+   "ageDays": 1,
+   "status": "ok"
+  },
+  {
+   "slug": "tyla",
+   "name": "Tyla",
+   "board": "Current 50",
+   "reading": "2027-01-01",
+   "ageDays": 1,
    "status": "ok"
   },
   {

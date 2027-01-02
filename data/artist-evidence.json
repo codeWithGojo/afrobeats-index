@@ -26,19 +26,6 @@
     }
   },
   {
-    "artist_slug": "asake",
-    "career_started": 2018,
-    "gender": null,
-    "evidence": {
-      "biography": {
-        "url": "https://en.wikipedia.org/wiki/Asake",
-        "checked_at": "2027-01-02",
-        "career_excerpt": "2018\u2013present",
-        "precision": "year"
-      }
-    }
-  },
-  {
     "artist_slug": "olamide",
     "career_started": 2010,
     "gender": null,
@@ -60,6 +47,19 @@
         "url": "https://en.wikipedia.org/wiki/Wizkid",
         "checked_at": "2027-01-02",
         "career_excerpt": "2001\u2013present [ A ]",
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "artist_slug": "asake",
+    "career_started": 2018,
+    "gender": null,
+    "evidence": {
+      "biography": {
+        "url": "https://en.wikipedia.org/wiki/Asake",
+        "checked_at": "2027-01-02",
+        "career_excerpt": "2018\u2013present",
         "precision": "year"
       }
     }
@@ -264,21 +264,6 @@
     }
   },
   {
-    "artist_slug": "ruger",
-    "career_started": null,
-    "gender": null,
-    "evidence": {
-      "biography": {
-        "url": "https://en.wikipedia.org/wiki/Ruger",
-        "checked_at": "2026-11-09",
-        "career_excerpt": "",
-        "precision": "year"
-      }
-    },
-    "lastAttemptAt": "2027-01-02",
-    "reviewStatus": "retained_last_good_no_year_found"
-  },
-  {
     "artist_slug": "adekunle-gold",
     "career_started": 2010,
     "gender": null,
@@ -287,19 +272,6 @@
         "url": "https://en.wikipedia.org/wiki/Adekunle_Gold",
         "checked_at": "2027-01-02",
         "career_excerpt": "2010\u2013present",
-        "precision": "year"
-      }
-    }
-  },
-  {
-    "artist_slug": "bella-shmurda",
-    "career_started": 2017,
-    "gender": null,
-    "evidence": {
-      "biography": {
-        "url": "https://en.wikipedia.org/wiki/Bella_Shmurda",
-        "checked_at": "2027-01-02",
-        "career_excerpt": "2017\u2013present",
         "precision": "year"
       }
     }
@@ -318,17 +290,19 @@
     }
   },
   {
-    "artist_slug": "joeboy",
-    "career_started": 2017,
+    "artist_slug": "ruger",
+    "career_started": null,
     "gender": null,
     "evidence": {
       "biography": {
-        "url": "https://en.wikipedia.org/wiki/Joeboy",
-        "checked_at": "2027-01-02",
-        "career_excerpt": "2017\u2013present",
+        "url": "https://en.wikipedia.org/wiki/Ruger",
+        "checked_at": "2026-11-09",
+        "career_excerpt": "",
         "precision": "year"
       }
-    }
+    },
+    "lastAttemptAt": "2027-01-02",
+    "reviewStatus": "retained_last_good_no_year_found"
   },
   {
     "artist_slug": "focalistic",
@@ -339,6 +313,19 @@
         "url": "https://en.wikipedia.org/wiki/Focalistic",
         "checked_at": "2027-01-02",
         "career_excerpt": "2016\u2013present",
+        "precision": "year"
+      }
+    }
+  },
+  {
+    "artist_slug": "bella-shmurda",
+    "career_started": 2017,
+    "gender": null,
+    "evidence": {
+      "biography": {
+        "url": "https://en.wikipedia.org/wiki/Bella_Shmurda",
+        "checked_at": "2027-01-02",
+        "career_excerpt": "2017\u2013present",
         "precision": "year"
       }
     }
@@ -357,6 +344,25 @@
     }
   },
   {
+    "artist_slug": "jazzwrld",
+    "lastAttemptAt": "2027-01-02",
+    "reviewStatus": "retained_last_good",
+    "lastAttemptError": "HTTP Error 404: Not Found"
+  },
+  {
+    "artist_slug": "joeboy",
+    "career_started": 2017,
+    "gender": null,
+    "evidence": {
+      "biography": {
+        "url": "https://en.wikipedia.org/wiki/Joeboy",
+        "checked_at": "2027-01-02",
+        "career_excerpt": "2017\u2013present",
+        "precision": "year"
+      }
+    }
+  },
+  {
     "artist_slug": "moliy",
     "career_started": 2020,
     "gender": "woman",
@@ -368,12 +374,6 @@
         "precision": "year"
       }
     }
-  },
-  {
-    "artist_slug": "jazzwrld",
-    "lastAttemptAt": "2027-01-02",
-    "reviewStatus": "retained_last_good",
-    "lastAttemptError": "HTTP Error 404: Not Found"
   },
   {
     "artist_slug": "sarz",
@@ -469,6 +469,19 @@
     }
   },
   {
+    "artist_slug": "tiwa-savage",
+    "career_started": 1996,
+    "gender": "woman",
+    "evidence": {
+      "biography": {
+        "url": "https://en.wikipedia.org/wiki/Tiwa_Savage",
+        "checked_at": "2027-01-02",
+        "career_excerpt": "1996\u2013present",
+        "precision": "year"
+      }
+    }
+  },
+  {
     "artist_slug": "black-sherif",
     "career_started": 2019,
     "gender": null,
@@ -503,19 +516,6 @@
         "url": "https://en.wikipedia.org/wiki/Diamond_Platnumz",
         "checked_at": "2027-01-02",
         "career_excerpt": "2010\u2013present",
-        "precision": "year"
-      }
-    }
-  },
-  {
-    "artist_slug": "tiwa-savage",
-    "career_started": 1996,
-    "gender": "woman",
-    "evidence": {
-      "biography": {
-        "url": "https://en.wikipedia.org/wiki/Tiwa_Savage",
-        "checked_at": "2027-01-02",
-        "career_excerpt": "1996\u2013present",
         "precision": "year"
       }
     }

@@ -1,5 +1,5 @@
 {
- "checkedAt": "2027-01-02T12:40:03.643Z",
+ "checkedAt": "2027-01-02T13:26:25.593Z",
  "artists": {
   "adekunle-gold": {
    "song": "Sade",
@@ -223,13 +223,13 @@
   },
   "fola": {
    "song": "Ginger Me",
-   "streams": 3971078,
-   "daily": 7537,
+   "streams": 3999311,
+   "daily": 7058,
    "trackId": "1kRuiXYcyxxeDrr4oLFWLo",
    "title": "ginger me",
    "altered": false,
    "featured": false,
-   "date": "2026-12-28",
+   "date": "2027-01-01",
    "source": "https://kworb.net/spotify/artist/0FK1hXdXst70HD11n5J26z_songs.html"
   },
   "fuse-odg": {
@@ -729,13 +729,13 @@
   },
   "tyla": {
    "song": "Water",
-   "streams": 1529090995,
-   "daily": 521592,
+   "streams": 1529833781,
+   "daily": 742786,
    "trackId": "0wYwXrgGrrU1idueX5A1wJ",
    "title": "Water",
    "altered": false,
    "featured": false,
-   "date": "2026-12-31",
+   "date": "2027-01-01",
    "source": "https://kworb.net/spotify/artist/3SozjO3Lat463tQICI9LcE_songs.html"
   },
   "uncle-waffles": {
