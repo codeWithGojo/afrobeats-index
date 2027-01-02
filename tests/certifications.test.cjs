@@ -11,3 +11,10 @@ test('RIAA records are dated, unique, link to a search and never credit a differ
   assert.equal(rows.find(r=>r.slug==='wizkid'&&/^Essence/.test(r.title)).multiplier,5);
   assert.ok(!rows.some(r=>['Bubalu','Dai Dai','Santa'].includes(r.title)),'Latin awards use a different scale');
 });
+test('Music Canada records are dated, unique and show the highest level',()=>{
+  const rows=Object.entries(data.certifications).flatMap(([slug,records])=>records.filter(r=>r.authority==='Music Canada').map(r=>({slug,...r})));
+  assert.ok(rows.length>=70);const seen=new Set();
+  for(const r of rows){const key=[r.slug,r.format,r.title.replace(/\(.*?\)/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'')].join('|');assert.ok(!seen.has(key),key);seen.add(key);assert.match(r.certificationDate||'',/^\d{4}-\d{2}-\d{2}$/,key);assert.match(r.sourceUrl,/^https:\/\/musiccanada\.com\//);assert.ok(!/yaweh/i.test(r.creditedArtist||''));}
+  const at=(slug,re)=>{const r=rows.find(r=>r.slug===slug&&re.test(r.title));return [r.tier,r.multiplier];};
+  assert.deepEqual(at('rema',/^Calm Down/),['Diamond',1]);assert.deepEqual(at('rema',/^Rave/),['Platinum',1]);assert.deepEqual(at('burna-boy',/^Last Last/),['Multi-Platinum',4]);
+});
