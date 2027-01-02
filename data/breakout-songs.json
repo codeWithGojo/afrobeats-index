@@ -95,11 +95,11 @@
   {
    "slug": "tems",
    "name": "Tems",
-   "song": "Essence",
-   "match": "^essence",
+   "song": "Try Me",
+   "match": "^try me( |$)",
    "basis": "sourced",
-   "why": "Named as the breakthrough or the song that brought fame",
-   "source": "https://en.wikipedia.org/wiki/Tems",
+   "why": "Called the breakout hit in Nigeria",
+   "source": "https://culturecustodian.com/from-try-me-to-the-grammys-a-highlight-of-tems-journey-so-far/",
    "spotifyId": "687cZJR45JO7jhk1LHIbgq"
   },
   {
@@ -346,11 +346,11 @@
   {
    "slug": "black-sherif",
    "name": "Black Sherif",
-   "song": "Kwaku the Traveller",
-   "match": "^kwaku the travell?er",
+   "song": "First Sermon",
+   "match": "^first sermon",
    "basis": "sourced",
-   "why": "Named as the breakthrough or the song that brought fame",
-   "source": "https://en.wikipedia.org/wiki/Black_Sherif",
+   "why": "The 2021 freestyle that first made the rapper go viral",
+   "source": "https://www.musicinafrica.net/node/174867",
    "spotifyId": "2LiqbH7OhqP0yuaG8VL1wJ"
   },
   {
@@ -536,11 +536,11 @@
   {
    "slug": "ayra-starr",
    "name": "Ayra Starr",
-   "song": "Rush",
-   "match": "^rush",
+   "song": "Bloody Samaritan",
+   "match": "^bloody samaritan",
    "basis": "sourced",
-   "why": "Named as the breakthrough or the song that brought fame",
-   "source": "https://en.wikipedia.org/wiki/Ayra_Starr",
+   "why": "First solo song by a woman to top Nigeria’s TurnTable Top 50",
+   "source": "https://en.wikipedia.org/wiki/Bloody_Samaritan",
    "spotifyId": "3ZpEKRjHaHANcpk10u6Ntq"
   },
   {
@@ -986,10 +986,10 @@
   {
    "slug": "master-kg",
    "name": "Master KG",
-   "song": "Jerusalema",
-   "match": "^jerusalema",
+   "song": "Skeleton Move",
+   "match": "^skeleton move",
    "basis": "sourced",
-   "why": "Named as the breakthrough or the song that brought fame",
+   "why": "The 2018 hit and award winner that came before Jerusalema",
    "source": "https://en.wikipedia.org/wiki/Master_KG",
    "spotifyId": "523y9KSneKh6APd1hKxLuF"
   },
@@ -1136,11 +1136,11 @@
   {
    "slug": "ladipoe",
    "name": "Ladipoe",
-   "song": "Feel Alright",
-   "match": "^feel alright",
+   "song": "Know You",
+   "match": "^know you( feat| with|$)",
    "basis": "sourced",
-   "why": "Named as the breakthrough or the song that brought fame",
-   "source": "https://en.wikipedia.org/wiki/Ladipoe",
+   "why": "First number 1 single",
+   "source": "https://notjustok.com/article/know-you-how-ladipoe-scored-his-first-number-1-single/",
    "spotifyId": "379IT6Szv0zgnw4xrdu4mu"
   },
   {
@@ -1217,7 +1217,7 @@
    "slug": "mavo",
    "name": "Mavo",
    "song": "Escaladizzy",
-   "match": "^escaladizzy",
+   "match": "^escaladizzy( feat| with|$)",
    "basis": "sourced",
    "why": "Named as the breakthrough or the song that brought fame",
    "source": "https://en.wikipedia.org/wiki/Mavo_(musician)",
@@ -1297,7 +1297,7 @@
    "slug": "ciza",
    "name": "CIZA",
    "song": "Isaka (6am)",
-   "match": "^isaka",
+   "match": "^isaka 6am",
    "basis": "sourced",
    "why": "Named as the breakthrough or the song that brought fame",
    "source": "https://en.wikipedia.org/wiki/Ciza",

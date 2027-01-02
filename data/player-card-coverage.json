@@ -17,12 +17,6 @@
       "missing": []
     },
     {
-      "slug": "asake",
-      "photo": "artists/asake.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
       "slug": "olamide",
       "photo": "artists/olamide.jpg",
       "photoAvailable": true,
@@ -31,6 +25,12 @@
     {
       "slug": "wizkid",
       "photo": "artists/wizkid.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
+      "slug": "asake",
+      "photo": "artists/asake.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -125,20 +125,8 @@
       "missing": []
     },
     {
-      "slug": "ruger",
-      "photo": "artists/ruger.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
       "slug": "adekunle-gold",
       "photo": "artists/adekunle-gold.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "bella-shmurda",
-      "photo": "artists/bella-shmurda.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -149,8 +137,8 @@
       "missing": []
     },
     {
-      "slug": "joeboy",
-      "photo": "artists/joeboy.jpg",
+      "slug": "ruger",
+      "photo": "artists/ruger.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -161,20 +149,32 @@
       "missing": []
     },
     {
+      "slug": "bella-shmurda",
+      "photo": "artists/bella-shmurda.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
       "slug": "fireboy-dml",
       "photo": "artists/fireboy-dml.jpg",
       "photoAvailable": true,
       "missing": []
     },
     {
-      "slug": "moliy",
-      "photo": "artists/moliy.jpg",
+      "slug": "jazzwrld",
+      "photo": "artists/jazzwrld.jpg",
       "photoAvailable": true,
       "missing": []
     },
     {
-      "slug": "jazzwrld",
-      "photo": "artists/jazzwrld.jpg",
+      "slug": "joeboy",
+      "photo": "artists/joeboy.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
+      "slug": "moliy",
+      "photo": "artists/moliy.jpg",
       "photoAvailable": true,
       "missing": []
     },
@@ -221,6 +221,12 @@
       "missing": []
     },
     {
+      "slug": "tiwa-savage",
+      "photo": "artists/tiwa-savage.jpg",
+      "photoAvailable": true,
+      "missing": []
+    },
+    {
       "slug": "black-sherif",
       "photo": "artists/black-sherif.jpg",
       "photoAvailable": true,
@@ -235,12 +241,6 @@
     {
       "slug": "diamond-platnumz",
       "photo": "artists/diamond-platnumz.jpg",
-      "photoAvailable": true,
-      "missing": []
-    },
-    {
-      "slug": "tiwa-savage",
-      "photo": "artists/tiwa-savage.jpg",
       "photoAvailable": true,
       "missing": []
     },

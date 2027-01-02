@@ -2,13 +2,13 @@
   "current": {
     "label": "current",
     "updatedAt": "2027-01-02T04:33:12.771093+00:00",
-    "hash": "fece25d85b20c406700e081503ca217cb861bc5886035537e7a12fdb414c3e87",
+    "hash": "f7b2eeeaa9b0b3f1144508bdaf9696685697ec50975ca919259702d9c2388814",
     "basis": "source snapshot"
   },
   "alltime": {
     "label": "All-Time",
-    "updatedAt": "2027-01-02T11:56:51.485Z",
-    "hash": "a6047f0256271147071fd14ba52b5e36437c8118b63ef693f341e30ba04e1078",
+    "updatedAt": "2027-01-02T12:38:42.258Z",
+    "hash": "27ca06590b901425145de061707443bb16c24764fba684459f8d2131a15b0bb4",
     "basis": "content revision"
   },
   "regions": {
@@ -32,7 +32,7 @@
   "artists": {
     "label": "Artist Archive",
     "updatedAt": "2027-01-02T04:33:12.771093+00:00",
-    "hash": "97b379d05673d52e1c2fb72c32c4e75e32274c8d58777e18294bc67986b2320a",
+    "hash": "70e76fd4cd6ebe8a38d999720abac507d16f9a006de9b1b06b35b5eab39adb64",
     "basis": "source snapshot"
   },
   "vs": {
@@ -85,7 +85,7 @@
   },
   "top100": {
     "label": "top100",
-    "updatedAt": "2027-01-02T04:33:10.048618+00:00",
+    "updatedAt": "2027-01-02T12:33:19.278436+00:00",
     "hash": "3422eb9e9f9e19587b5a1ef618b4da75d953e5b21d922b0a1f55f44902da8421",
     "basis": "source snapshot"
   },

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2027-01-02T11:56:51.564Z",
+  "generatedAt": "2027-01-02T12:46:38.784Z",
   "snapshot": "2027-01-02T04:33:12.771093+00:00",
   "policy": "Review flags only; no stream values or scores corrected. Comparing snapshots may expose changed coverage rather than errors.",
   "artists": [
@@ -70,22 +70,22 @@
       ]
     },
     {
-      "slug": "diamond-platnumz",
-      "name": "Diamond Platnumz",
-      "daily": 242206,
-      "total": 344512409,
-      "sourceUrl": "https://kworb.net/spotify/artist/3cAisWS37sGCCtRgWfvrod_songs.html",
+      "slug": "tiwa-savage",
+      "name": "Tiwa Savage",
+      "daily": 327162,
+      "total": 644916949,
+      "sourceUrl": "https://kworb.net/spotify/artist/1hNaHKp2Za5YdOAG0WnRbc_songs.html",
       "checkedAt": "2027-01-02T04:33:12.771093+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"
       ]
     },
     {
-      "slug": "tiwa-savage",
-      "name": "Tiwa Savage",
-      "daily": 327162,
-      "total": 644916949,
-      "sourceUrl": "https://kworb.net/spotify/artist/1hNaHKp2Za5YdOAG0WnRbc_songs.html",
+      "slug": "diamond-platnumz",
+      "name": "Diamond Platnumz",
+      "daily": 242206,
+      "total": 344512409,
+      "sourceUrl": "https://kworb.net/spotify/artist/3cAisWS37sGCCtRgWfvrod_songs.html",
       "checkedAt": "2027-01-02T04:33:12.771093+00:00",
       "reasons": [
         "Lifetime total decreased since the previous snapshot (possible source coverage correction)"

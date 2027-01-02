@@ -22,8 +22,8 @@ These are heuristics, not findings of false data. Source corrections, changing c
 | Seyi Vibez | 3,943,419 | 2,297,917,184 | Requested manual check: no automatic ratio inconsistency found |
 | Adekunle Gold | 602,585 | 933,937,296 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
 | MOLIY | 1,092,211 | 2,086,993,834 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
-| Diamond Platnumz | 242,206 | 344,512,409 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Tiwa Savage | 327,162 | 644,916,949 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
+| Diamond Platnumz | 242,206 | 344,512,409 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | King Promise | 193,527 | 507,740,126 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |
 | Chike | 236,119 | 420,898,890 | Latest daily pace differs by over 4× from average growth between snapshots (check coverage and release spikes) |
 | Tekno | 228,469 | 579,287,589 | Lifetime total decreased since the previous snapshot (possible source coverage correction) |

@@ -1,11 +1,11 @@
 {
- "generatedAt": "2027-01-02T11:56:53.678Z",
+ "generatedAt": "2027-01-02T12:46:40.597Z",
  "thresholds": {
   "note": "Datasets: see each row. Artist readings: warn after 14 days, critical after 35."
  },
  "summary": {
-  "ok": 63,
-  "warn": 81,
+  "ok": 64,
+  "warn": 80,
   "critical": 36
  },
  "datasets": [
@@ -19,15 +19,15 @@
   {
    "name": "Nightly stream readings",
    "date": "2026-12-24",
-   "ageDays": 8,
+   "ageDays": 9,
    "status": "critical",
    "note": "77 artists read, 1 failed."
   },
   {
    "name": "TurnTable Nigeria Top 100",
-   "date": "2026-12-17",
-   "ageDays": 16,
-   "status": "warn",
+   "date": "2026-12-24",
+   "ageDays": 9,
+   "status": "ok",
    "note": "Chart week end."
   },
   {
@@ -548,16 +548,16 @@
    "status": "ok"
   },
   {
-   "slug": "moliy",
-   "name": "MOLIY",
+   "slug": "jazzwrld",
+   "name": "JAZZWRLD",
    "board": "Current 50",
    "reading": "2026-12-25",
    "ageDays": 8,
    "status": "ok"
   },
   {
-   "slug": "jazzwrld",
-   "name": "JAZZWRLD",
+   "slug": "moliy",
+   "name": "MOLIY",
    "board": "Current 50",
    "reading": "2026-12-25",
    "ageDays": 8,
@@ -788,16 +788,16 @@
    "status": "ok"
   },
   {
-   "slug": "bella-shmurda",
-   "name": "Bella Shmurda",
+   "slug": "blaqbonez",
+   "name": "Blaqbonez",
    "board": "Current 50",
    "reading": "2026-12-30",
    "ageDays": 3,
    "status": "ok"
   },
   {
-   "slug": "blaqbonez",
-   "name": "Blaqbonez",
+   "slug": "bella-shmurda",
+   "name": "Bella Shmurda",
    "board": "Current 50",
    "reading": "2026-12-30",
    "ageDays": 3,
@@ -820,16 +820,16 @@
    "status": "ok"
   },
   {
-   "slug": "asake",
-   "name": "Asake",
+   "slug": "wizkid",
+   "name": "Wizkid",
    "board": "Current 50",
    "reading": "2026-12-31",
    "ageDays": 2,
    "status": "ok"
   },
   {
-   "slug": "wizkid",
-   "name": "Wizkid",
+   "slug": "asake",
+   "name": "Asake",
    "board": "Current 50",
    "reading": "2026-12-31",
    "ageDays": 2,
