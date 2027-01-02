@@ -1,0 +1,1327 @@
+{
+ "note": "Breakout song per artist. basis: sourced = a source names it as the breakthrough; first-hit = a source names it as the debut or first hit; editor-pick = our choice. match is tested against lower-case song titles on the artist’s own Spotify ledger.",
+ "checkedAt": "2027-01-02",
+ "artists": [
+  {
+   "slug": "burna-boy",
+   "name": "Burna Boy",
+   "song": "Like to Party",
+   "match": "^like to party",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Burna_Boy",
+   "spotifyId": "3wcj11K77LjEY1PkEazffa"
+  },
+  {
+   "slug": "davido",
+   "name": "Davido",
+   "song": "Dami Duro",
+   "match": "^dami duro",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Davido",
+   "spotifyId": "0Y3agQaa6g2r0YmHPOO9rh"
+  },
+  {
+   "slug": "wizkid",
+   "name": "Wizkid",
+   "song": "Holla at Your Boy",
+   "match": "^holla at your boy",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Wizkid",
+   "spotifyId": "3tVQdUvClmAT7URs9V3rsp"
+  },
+  {
+   "slug": "fela-kuti",
+   "name": "Fela Kuti",
+   "song": "Jeun Ko Ku",
+   "match": "jeun ko ku|jeunkoku",
+   "basis": "sourced",
+   "why": "First major hit in Nigeria",
+   "source": "https://en.wikipedia.org/wiki/Afrodisiac_(Fela_Kuti_album)",
+   "spotifyId": "5CG9X521RDFWCuAhlo6QoR"
+  },
+  {
+   "slug": "2baba",
+   "name": "2Baba",
+   "song": "African Queen",
+   "match": "^african queen",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/2Baba",
+   "spotifyId": null
+  },
+  {
+   "slug": "p-square",
+   "name": "P-Square",
+   "song": "Senorita",
+   "match": "^senorita",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/P-Square",
+   "spotifyId": "42IUN9kTPdUdI1kre6L7Wk"
+  },
+  {
+   "slug": "d-banj",
+   "name": "D’banj",
+   "song": "Tongolo",
+   "match": "^tongolo",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/D'banj",
+   "spotifyId": "5RCdjio4ASMQ8CFaSuAl6C"
+  },
+  {
+   "slug": "olamide",
+   "name": "Olamide",
+   "song": "Eni Duro",
+   "match": "^eni duro",
+   "basis": "sourced",
+   "why": "Listed among the breakout Nigerian songs of the 2010s",
+   "source": "https://notjustok.com/article/best-breakout-nigerian-songs-of-the-2010s/",
+   "spotifyId": "4ovtyvs7j1jSmwhkBGHqSr"
+  },
+  {
+   "slug": "tiwa-savage",
+   "name": "Tiwa Savage",
+   "song": "Kele Kele Love",
+   "match": "^kele kele",
+   "basis": "first-hit",
+   "why": "Debut single and first hit",
+   "source": "https://en.wikipedia.org/wiki/Kele_Kele_Love",
+   "spotifyId": "1hNaHKp2Za5YdOAG0WnRbc"
+  },
+  {
+   "slug": "tems",
+   "name": "Tems",
+   "song": "Essence",
+   "match": "^essence",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Tems",
+   "spotifyId": "687cZJR45JO7jhk1LHIbgq"
+  },
+  {
+   "slug": "rema",
+   "name": "Rema",
+   "song": "Dumebi",
+   "match": "^dumebi",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Rema_(musician)",
+   "spotifyId": "46pWGuE3dSwY3bMMXGBvVS"
+  },
+  {
+   "slug": "asake",
+   "name": "Asake",
+   "song": "Omo Ope",
+   "match": "^omo ope",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Asake",
+   "spotifyId": "3a1tBryiczPAZpgoZN9Rzg"
+  },
+  {
+   "slug": "wande-coal",
+   "name": "Wande Coal",
+   "song": "Ololufe",
+   "match": "^ololufe",
+   "basis": "sourced",
+   "why": "Called the breakthrough in a review of the debut album",
+   "source": "https://thenativemag.com/featured/review-mushin-2-mohits-by-wande-coal/",
+   "spotifyId": "1fYVmAFB7sC7eDoF3mJXla",
+   "ownOnly": true
+  },
+  {
+   "slug": "yemi-alade",
+   "name": "Yemi Alade",
+   "song": "Johnny",
+   "match": "^johnny",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Yemi_Alade",
+   "spotifyId": "7fKO99ryLDo8VocdtVvwZW"
+  },
+  {
+   "slug": "flavour",
+   "name": "Flavour",
+   "song": "Nwa Baby (Ashawo Remix)",
+   "match": "nwa baby|ashawo",
+   "basis": "first-hit",
+   "why": "The artist’s first single or first hit",
+   "source": "https://en.wikipedia.org/wiki/Flavour_(musician)",
+   "spotifyId": "0oKNR4ahj1CPnK2kQmbOfo"
+  },
+  {
+   "slug": "kizz-daniel",
+   "name": "Kizz Daniel",
+   "song": "Woju",
+   "match": "^woju",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Kizz_Daniel",
+   "spotifyId": "1X6cBGnXpEpN7CmflLKmLV"
+  },
+  {
+   "slug": "tekno",
+   "name": "Tekno",
+   "song": "Holiday",
+   "match": "^holiday",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Tekno_(musician)",
+   "spotifyId": "6IhG3Yxm3UW98jhyBvrIut"
+  },
+  {
+   "slug": "adekunle-gold",
+   "name": "Adekunle Gold",
+   "song": "Sade",
+   "match": "^sade",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Adekunle_Gold",
+   "spotifyId": "2IK173RXLiCSQ8fhDlAb3s"
+  },
+  {
+   "slug": "fireboy-dml",
+   "name": "Fireboy DML",
+   "song": "Jealous",
+   "match": "^jealous",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Fireboy_DML",
+   "spotifyId": "75VKfyoBlkmrJFDqo1o2VY"
+  },
+  {
+   "slug": "ckay",
+   "name": "CKay",
+   "song": "Love Nwantiti",
+   "match": "^love nwantiti",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/CKay",
+   "spotifyId": "048LktY5zMnakWq7PTtFrz"
+  },
+  {
+   "slug": "mr-eazi",
+   "name": "Mr Eazi",
+   "song": "Skin Tight",
+   "match": "^skin tight",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Mr_Eazi",
+   "spotifyId": "4TAoP0f9OuWZUesao43xUW"
+  },
+  {
+   "slug": "sarkodie",
+   "name": "Sarkodie",
+   "song": "Baby",
+   "match": "^baby( feat|$)",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Sarkodie_(rapper)",
+   "spotifyId": "01DTVE3KmoPogPZaOvMqO8"
+  },
+  {
+   "slug": "phyno",
+   "name": "Phyno",
+   "song": "Ghost Mode",
+   "match": "^ghost mode",
+   "basis": "first-hit",
+   "why": "The artist’s first single or first hit",
+   "source": "https://en.wikipedia.org/wiki/Phyno",
+   "spotifyId": "6acbdy69rtlv8m9EW31MYl"
+  },
+  {
+   "slug": "ice-prince",
+   "name": "Ice Prince",
+   "song": "Oleku",
+   "match": "^oleku",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Ice_Prince",
+   "spotifyId": null
+  },
+  {
+   "slug": "9ice",
+   "name": "9ice",
+   "song": "Gongo Aso",
+   "match": "^gongo aso",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/9ice",
+   "spotifyId": null
+  },
+  {
+   "slug": "styl-plus",
+   "name": "Styl-Plus",
+   "song": "Olufunmi",
+   "match": "^olufunmi",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Styl-Plus",
+   "spotifyId": null
+  },
+  {
+   "slug": "runtown",
+   "name": "Runtown",
+   "song": "Gallardo",
+   "match": "^gallardo",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Runtown",
+   "spotifyId": "6mMtnxEQkYoY5FfJIQ9Rhb"
+  },
+  {
+   "slug": "timaya",
+   "name": "Timaya",
+   "song": "Dem Mama",
+   "match": "^dem mama",
+   "basis": "first-hit",
+   "why": "The artist’s first single or first hit",
+   "source": "https://en.wikipedia.org/wiki/Timaya",
+   "spotifyId": null
+  },
+  {
+   "slug": "don-jazzy",
+   "name": "Don Jazzy",
+   "song": "Dorobucci",
+   "match": "^dorobucci",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "mayorkun",
+   "name": "Mayorkun",
+   "song": "Eleko",
+   "match": "^eleko",
+   "basis": "first-hit",
+   "why": "The artist’s first single or first hit",
+   "source": "https://en.wikipedia.org/wiki/Mayorkun",
+   "spotifyId": "3DNCUaKdMZcMVJIS7yTskd"
+  },
+  {
+   "slug": "simi",
+   "name": "Simi",
+   "song": "Tiff",
+   "match": "^tiff",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Simi_(singer)",
+   "spotifyId": "4Ns55iOSe1Im2WU2e1Eym0"
+  },
+  {
+   "slug": "joeboy",
+   "name": "Joeboy",
+   "song": "Baby",
+   "match": "^baby( |$)",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Joeboy",
+   "spotifyId": "1XavfPKBpNjkOfxHINlMHF"
+  },
+  {
+   "slug": "oxlade",
+   "name": "Oxlade",
+   "song": "Away",
+   "match": "^away",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Oxlade_(singer)",
+   "spotifyId": "3WTrdbZU99dgTtt3ZkyamT"
+  },
+  {
+   "slug": "ruger",
+   "name": "Ruger",
+   "song": "Bounce",
+   "match": "^bounce",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Ruger_(musician)",
+   "spotifyId": "0a1SidMjD8D6EHvJph4n2H"
+  },
+  {
+   "slug": "black-sherif",
+   "name": "Black Sherif",
+   "song": "Kwaku the Traveller",
+   "match": "^kwaku the travell?er",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Black_Sherif",
+   "spotifyId": "2LiqbH7OhqP0yuaG8VL1wJ"
+  },
+  {
+   "slug": "stonebwoy",
+   "name": "Stonebwoy",
+   "song": "Climax",
+   "match": "^climax",
+   "basis": "sourced",
+   "why": "Named as the first hit single",
+   "source": "https://www.musicinafrica.net/node/386535",
+   "spotifyId": "2ayt5jDUuTCpoTG7sHSvuq"
+  },
+  {
+   "slug": "shatta-wale",
+   "name": "Shatta Wale",
+   "song": "Dancehall King",
+   "match": "dancehall king",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Shatta_Wale",
+   "spotifyId": "42q0rYXtR561ypg1Fcw1PI"
+  },
+  {
+   "slug": "diamond-platnumz",
+   "name": "Diamond Platnumz",
+   "song": "Kamwambie",
+   "match": "^kamwambie",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Diamond_Platnumz",
+   "spotifyId": "3cAisWS37sGCCtRgWfvrod"
+  },
+  {
+   "slug": "king-promise",
+   "name": "King Promise",
+   "song": "Oh Yeah",
+   "match": "^oh yeah",
+   "basis": "sourced",
+   "why": "One of the first songs that established the singer",
+   "source": "https://www.qobuz.com/no-en/interpreter/king-promise/3290060",
+   "spotifyId": "4tIKaxUmpXzshok2yCnwdf"
+  },
+  {
+   "slug": "kidi",
+   "name": "KiDi",
+   "song": "Say You Love Me",
+   "match": "^say you love me",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/KiDi",
+   "spotifyId": "14PimM6ohO2gYftuwTam9V"
+  },
+  {
+   "slug": "fuse-odg",
+   "name": "Fuse ODG",
+   "song": "Antenna",
+   "match": "^antenna",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Fuse_ODG",
+   "spotifyId": "374sWpAJsbZckf98df2jJJ"
+  },
+  {
+   "slug": "afro-b",
+   "name": "Afro B",
+   "song": "Drogba (Joanna)",
+   "match": "^drogba|^joanna",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Afro_B",
+   "spotifyId": "7oMRcCu0OYSCtCyS3P37iC"
+  },
+  {
+   "slug": "nonso-amadi",
+   "name": "Nonso Amadi",
+   "song": "Tonight",
+   "match": "^tonight",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Nonso_Amadi",
+   "spotifyId": null
+  },
+  {
+   "slug": "chike",
+   "name": "Chike",
+   "song": "Running (To You)",
+   "match": "^running",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": "6zK1M4TcabpLQMNmmG2P0Q"
+  },
+  {
+   "slug": "brymo",
+   "name": "Brymo",
+   "song": "Ara",
+   "match": "^ara( |$)",
+   "basis": "first-hit",
+   "why": "The artist’s first single or first hit",
+   "source": "https://en.wikipedia.org/wiki/Brymo",
+   "spotifyId": null
+  },
+  {
+   "slug": "lagbaja",
+   "name": "Lagbaja",
+   "song": "Konko Below",
+   "match": "konko below",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "king-sunny-ade",
+   "name": "King Sunny Ade",
+   "song": "Ja Funmi",
+   "match": "ja funmi",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "tony-allen",
+   "name": "Tony Allen",
+   "song": "Secret Agent",
+   "match": "^secret agent",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": "6JpZEemWmunccsrHXFUOgi"
+  },
+  {
+   "slug": "weird-mc",
+   "name": "Weird MC",
+   "song": "Ijoya",
+   "match": "ijoya",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "bracket",
+   "name": "Bracket",
+   "song": "Yori Yori",
+   "match": "^yori yori",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Bracket_(band)",
+   "spotifyId": null
+  },
+  {
+   "slug": "olu-maintain",
+   "name": "Olu Maintain",
+   "song": "Yahooze",
+   "match": "^yahooze",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Olu_Maintain",
+   "spotifyId": null
+  },
+  {
+   "slug": "skales",
+   "name": "Skales",
+   "song": "Shake Body",
+   "match": "^shake body",
+   "basis": "first-hit",
+   "why": "The artist’s first single or first hit",
+   "source": "https://en.wikipedia.org/wiki/Skales",
+   "spotifyId": "1ixqGowpDM21RwyJmJ7hpv"
+  },
+  {
+   "slug": "omah-lay",
+   "name": "Omah Lay",
+   "song": "Bad Influence",
+   "match": "^bad influence",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Omah_Lay",
+   "spotifyId": "5yOvAmpIR7hVxiS6Ls5DPO"
+  },
+  {
+   "slug": "ayra-starr",
+   "name": "Ayra Starr",
+   "song": "Rush",
+   "match": "^rush",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Ayra_Starr",
+   "spotifyId": "3ZpEKRjHaHANcpk10u6Ntq"
+  },
+  {
+   "slug": "bnxn",
+   "name": "BNXN",
+   "song": "Energy",
+   "match": "^energy",
+   "basis": "sourced",
+   "why": "The 2019 single that first won wide attention",
+   "source": "https://en.wikipedia.org/wiki/BNXN",
+   "spotifyId": "3zaDigUwjHvjOkSn0NDf9x"
+  },
+  {
+   "slug": "patoranking",
+   "name": "Patoranking",
+   "song": "Girlie O",
+   "match": "^girlie o",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Patoranking",
+   "spotifyId": "2hKQc001G7ggs3ZyxMdkGq"
+  },
+  {
+   "slug": "seyi-vibez",
+   "name": "Seyi Vibez",
+   "song": "Chance (Na Ham)",
+   "match": "^chance",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Seyi_Vibez",
+   "spotifyId": "4zmZ8lVLzGc84S4v2B1rLx"
+  },
+  {
+   "slug": "victony",
+   "name": "Victony",
+   "song": "Holy Father",
+   "match": "^holy father",
+   "basis": "sourced",
+   "why": "The song that introduced Victony to the wider public",
+   "source": "https://en.wikipedia.org/wiki/Victony",
+   "spotifyId": "1E5hfn5BduN2nnoZCJmUVG"
+  },
+  {
+   "slug": "odumodublvck",
+   "name": "ODUMODUBLVCK",
+   "song": "Declan Rice",
+   "match": "^declan rice",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Odumodublvck",
+   "spotifyId": "3LOm0AZjpwVQebvkyanjDy"
+  },
+  {
+   "slug": "tyla",
+   "name": "Tyla",
+   "song": "Water",
+   "match": "^water",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Tyla",
+   "spotifyId": "3SozjO3Lat463tQICI9LcE"
+  },
+  {
+   "slug": "falz",
+   "name": "Falz",
+   "song": "Marry Me",
+   "match": "^marry me",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Falz",
+   "spotifyId": "2s187JqHC9kipPLBLWXubl"
+  },
+  {
+   "slug": "reekado-banks",
+   "name": "Reekado Banks",
+   "song": "Katapot",
+   "match": "^katapot",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": "3bxZkzk0PLHcetO9o4oxXn"
+  },
+  {
+   "slug": "korede-bello",
+   "name": "Korede Bello",
+   "song": "Godwin",
+   "match": "^godwin",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Korede_Bello",
+   "spotifyId": null
+  },
+  {
+   "slug": "teni",
+   "name": "Teni",
+   "song": "Askamaya",
+   "match": "^askamaya",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Teni_(singer)",
+   "spotifyId": "3ukrG1BmfEiuo0KDj8YTTS"
+  },
+  {
+   "slug": "naira-marley",
+   "name": "Naira Marley",
+   "song": "Issa Goal",
+   "match": "^issa goal",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Naira_Marley",
+   "spotifyId": "5DfaMudUwkoz6TAPYifqkJ"
+  },
+  {
+   "slug": "zlatan",
+   "name": "Zlatan",
+   "song": "My Body",
+   "match": "^my body",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Zlatan_(musician)",
+   "spotifyId": "4mSWNal2Ixxf1zrXSTLoep"
+  },
+  {
+   "slug": "niniola",
+   "name": "Niniola",
+   "song": "Ibadi",
+   "match": "^ibaa?di",
+   "basis": "first-hit",
+   "why": "The artist’s first single or first hit",
+   "source": "https://en.wikipedia.org/wiki/Niniola",
+   "spotifyId": "5MEHQvTW53C0ccsuxdZobQ"
+  },
+  {
+   "slug": "mi-abaga",
+   "name": "M.I Abaga",
+   "song": "Crowd Mentality",
+   "match": "crowd mentality",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/M.I_Abaga",
+   "spotifyId": null
+  },
+  {
+   "slug": "naeto-c",
+   "name": "Naeto C",
+   "song": "Kini Big Deal",
+   "match": "kini big deal",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Naeto_C",
+   "spotifyId": null
+  },
+  {
+   "slug": "asa",
+   "name": "Aṣa",
+   "song": "Jailer",
+   "match": "^jailer",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Aṣa",
+   "spotifyId": null
+  },
+  {
+   "slug": "banky-w",
+   "name": "Banky W.",
+   "song": "Ebute Metta",
+   "match": "ebute metta",
+   "basis": "first-hit",
+   "why": "The artist’s first single or first hit",
+   "source": "https://en.wikipedia.org/wiki/Banky_W.",
+   "spotifyId": null
+  },
+  {
+   "slug": "faze",
+   "name": "Faze",
+   "song": "Kolomental",
+   "match": "^kolomental",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Faze_(musician)",
+   "spotifyId": null
+  },
+  {
+   "slug": "sound-sultan",
+   "name": "Sound Sultan",
+   "song": "Jagbajantis",
+   "match": "jagbajantis|mathematics",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Sound_Sultan",
+   "spotifyId": null
+  },
+  {
+   "slug": "femi-kuti",
+   "name": "Femi Kuti",
+   "song": "Beng Beng Beng",
+   "match": "beng beng",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "seun-kuti",
+   "name": "Seun Kuti",
+   "song": "Many Things",
+   "match": "^many things",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": "1GQur7dDvAWhKT9u9YwBJZ"
+  },
+  {
+   "slug": "ebenezer-obey",
+   "name": "Ebenezer Obey",
+   "song": "Board Members",
+   "match": "board members",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "dr-sid",
+   "name": "Dr SID",
+   "song": "Something About You",
+   "match": "something about you",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "iyanya",
+   "name": "Iyanya",
+   "song": "Kukere",
+   "match": "^kukere",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Iyanya",
+   "spotifyId": "3ZUn6LYxdmmPYQqBhFWI3h"
+  },
+  {
+   "slug": "lil-kesh",
+   "name": "Lil Kesh",
+   "song": "Shoki",
+   "match": "^shoki",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Lil_Kesh",
+   "spotifyId": "38XiDu0kK3Z5jdHUDqBzNT"
+  },
+  {
+   "slug": "reminisce",
+   "name": "Reminisce",
+   "song": "Kako Bi Chicken",
+   "match": "kako bi chicken",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "waje",
+   "name": "Waje",
+   "song": "Omoge Mi",
+   "match": "omoge mi",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Waje",
+   "spotifyId": null
+  },
+  {
+   "slug": "omawumi",
+   "name": "Omawumi",
+   "song": "In the Music",
+   "match": "in the music",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "harrysong",
+   "name": "Harrysong",
+   "song": "Mandela",
+   "match": "mandela",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Harrysong",
+   "spotifyId": null
+  },
+  {
+   "slug": "oritse-femi",
+   "name": "Oritse Femi",
+   "song": "Double Wahala",
+   "match": "double wahala",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "r2bees",
+   "name": "R2Bees",
+   "song": "Kiss Your Hand",
+   "match": "^kiss your hand",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": "0LFsP7WPfu5inz9a1amcE4"
+  },
+  {
+   "slug": "efya",
+   "name": "Efya",
+   "song": "Best in Me",
+   "match": "best in me",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "gyakie",
+   "name": "Gyakie",
+   "song": "Forever",
+   "match": "^forever",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Gyakie",
+   "spotifyId": "1zO1FWFxxNUCqUuGATxZQZ"
+  },
+  {
+   "slug": "amaarae",
+   "name": "Amaarae",
+   "song": "Sad Girlz Luv Money",
+   "match": "^sad girlz",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Amaarae",
+   "spotifyId": "21UPYSRWFKwtqvSAnFnSvS"
+  },
+  {
+   "slug": "kuami-eugene",
+   "name": "Kuami Eugene",
+   "song": "Angela",
+   "match": "^angela",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Kuami_Eugene",
+   "spotifyId": null
+  },
+  {
+   "slug": "samini",
+   "name": "Samini",
+   "song": "Linda",
+   "match": "^linda",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Samini",
+   "spotifyId": null
+  },
+  {
+   "slug": "angelique-kidjo",
+   "name": "Angélique Kidjo",
+   "song": "Agolo",
+   "match": "^agolo",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": "51qUDJb5AtQX6jIL4VJx6M"
+  },
+  {
+   "slug": "sarz",
+   "name": "Sarz",
+   "song": "Happiness",
+   "match": "^happiness",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": "408vMm7y1227ASq7GmWygZ"
+  },
+  {
+   "slug": "pheelz",
+   "name": "Pheelz",
+   "song": "Finesse",
+   "match": "^finesse",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Pheelz",
+   "spotifyId": "5Jv1MsZBh0sqokFq7pU8Xg"
+  },
+  {
+   "slug": "daddy-showkey",
+   "name": "Daddy Showkey",
+   "song": "Diana",
+   "match": "diana",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "eedris-abdulkareem",
+   "name": "Eedris Abdulkareem",
+   "song": "Jaga Jaga",
+   "match": "jaga jaga",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "darey",
+   "name": "Darey",
+   "song": "Not the Girl",
+   "match": "not the girl",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "vector",
+   "name": "Vector",
+   "song": "Kilode",
+   "match": "kilode",
+   "basis": "first-hit",
+   "why": "The artist’s first single or first hit",
+   "source": "https://en.wikipedia.org/wiki/Vector_(rapper)",
+   "spotifyId": null
+  },
+  {
+   "slug": "libianca",
+   "name": "Libianca",
+   "song": "People",
+   "match": "^people",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Libianca",
+   "spotifyId": "7kjSuFGKhLm8b5qXoMhRkJ"
+  },
+  {
+   "slug": "master-kg",
+   "name": "Master KG",
+   "song": "Jerusalema",
+   "match": "^jerusalema",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Master_KG",
+   "spotifyId": "523y9KSneKh6APd1hKxLuF"
+  },
+  {
+   "slug": "bella-shmurda",
+   "name": "Bella Shmurda",
+   "song": "Vision 2020",
+   "match": "^vision 2020",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Bella_Shmurda",
+   "spotifyId": "7kK5badbqOjd8WlT2XWMeM"
+  },
+  {
+   "slug": "shallipopi",
+   "name": "Shallipopi",
+   "song": "Elon Musk",
+   "match": "^elon musk",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Shallipopi",
+   "spotifyId": "4TKhxSkqClXrdtUWgKqHVU"
+  },
+  {
+   "slug": "lojay",
+   "name": "Lojay",
+   "song": "Tonongo",
+   "match": "^tonongo",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Lojay",
+   "spotifyId": "3ONGmday8YN8AkbsRk01iL"
+  },
+  {
+   "slug": "maleek-berry",
+   "name": "Maleek Berry",
+   "song": "Kontrol",
+   "match": "^kontrol",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": "520qA5VGL9iI0SbmEnTVNg"
+  },
+  {
+   "slug": "fave",
+   "name": "Fave",
+   "song": "Baby Riddim",
+   "match": "^baby riddim",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Fave_(singer)",
+   "spotifyId": "4wAqlYtTaaHELEgyCh9KjG"
+  },
+  {
+   "slug": "camidoh",
+   "name": "Camidoh",
+   "song": "Sugarcane",
+   "match": "^sugarcane",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Camidoh",
+   "spotifyId": null
+  },
+  {
+   "slug": "dj-spinall",
+   "name": "SPINALL",
+   "song": "Gba Gbe E",
+   "match": "^gba ?gbe",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Spinall",
+   "spotifyId": "2NtQA3PY9chI8l65ejZLTP"
+  },
+  {
+   "slug": "kcee",
+   "name": "KCee",
+   "song": "Limpopo",
+   "match": "^limpopo",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/KCee",
+   "spotifyId": "7KiINhQdLAupkwvJ0EelGG"
+  },
+  {
+   "slug": "seyi-shay",
+   "name": "Seyi Shay",
+   "song": "Loving Your Way",
+   "match": "loving your way",
+   "basis": "first-hit",
+   "why": "The artist’s first single or first hit",
+   "source": "https://en.wikipedia.org/wiki/Șèyí",
+   "spotifyId": null
+  },
+  {
+   "slug": "chidinma",
+   "name": "Chidinma",
+   "song": "Kedike",
+   "match": "kedike",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "terry-g",
+   "name": "Terry G",
+   "song": "Free Madness",
+   "match": "free madness",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "dagrin",
+   "name": "DaGrin",
+   "song": "Pon Pon Pon",
+   "match": "pon pon",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": null
+  },
+  {
+   "slug": "ycee",
+   "name": "Ycee",
+   "song": "Jagaban",
+   "match": "^jagaban",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Ycee",
+   "spotifyId": null
+  },
+  {
+   "slug": "sean-tizzle",
+   "name": "Sean Tizzle",
+   "song": "Sho Lee",
+   "match": "^sho lee",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Sean_Tizzle",
+   "spotifyId": null
+  },
+  {
+   "slug": "ladipoe",
+   "name": "Ladipoe",
+   "song": "Feel Alright",
+   "match": "^feel alright",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Ladipoe",
+   "spotifyId": "379IT6Szv0zgnw4xrdu4mu"
+  },
+  {
+   "slug": "blaqbonez",
+   "name": "Blaqbonez",
+   "song": "Haba",
+   "match": "^haba",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": "12kjvw4e3gLp6qVHO65n7W"
+  },
+  {
+   "slug": "cruel-santino",
+   "name": "Cruel Santino",
+   "song": "Gangsta Fear",
+   "match": "gangsta fear",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Cruel_Santino",
+   "spotifyId": null
+  },
+  {
+   "slug": "eddy-kenzo",
+   "name": "Eddy Kenzo",
+   "song": "Sitya Loss",
+   "match": "sitya loss",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Eddy_Kenzo",
+   "spotifyId": null
+  },
+  {
+   "slug": "harmonize",
+   "name": "Harmonize",
+   "song": "Aiyola",
+   "match": "^aiyola",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Harmonize_(musician)",
+   "spotifyId": null
+  },
+  {
+   "slug": "sauti-sol",
+   "name": "Sauti Sol",
+   "song": "Lazizi",
+   "match": "^lazizi",
+   "basis": "editor-pick",
+   "why": "Our pick. No source we found names one song",
+   "source": null,
+   "spotifyId": "4Rj9lQm9oSiMlirgpsM6eo"
+  },
+  {
+   "slug": "sho-madjozi",
+   "name": "Sho Madjozi",
+   "song": "Dumi HiPhone",
+   "match": "^dumi hi",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Sho_Madjozi",
+   "spotifyId": null
+  },
+  {
+   "slug": "young-jonn",
+   "name": "Young Jonn",
+   "song": "Dada",
+   "match": "^dada",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Young_Jonn",
+   "spotifyId": "4JM1zsVj1pt38Q8mhv5teI"
+  },
+  {
+   "slug": "mavo",
+   "name": "Mavo",
+   "song": "Escaladizzy",
+   "match": "^escaladizzy",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Mavo_(musician)",
+   "spotifyId": "1VBjib1ykqXxss9Tw5YuR9"
+  },
+  {
+   "slug": "moliy",
+   "name": "MOLIY",
+   "song": "Sad Girlz Luv Money",
+   "match": "^sad girlz",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Moliy",
+   "spotifyId": "2hVWBpjLW4Q7fboYz2pVYK"
+  },
+  {
+   "slug": "darkoo",
+   "name": "Darkoo",
+   "song": "Gangsta",
+   "match": "^gangsta( |$)",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Darkoo",
+   "spotifyId": "4QSTyDpxsKmv3UfavVUImR"
+  },
+  {
+   "slug": "shoday",
+   "name": "Shoday",
+   "song": "Caution",
+   "match": "^caution",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Shoday",
+   "spotifyId": "23R4AtMwVv0pbJYB1joioW"
+  },
+  {
+   "slug": "jazzwrld",
+   "name": "JAZZWRLD",
+   "song": "uValo",
+   "match": "^uvalo",
+   "basis": "sourced",
+   "why": "Early release that introduced the pair to a wider audience",
+   "source": "https://www.musicinafrica.net/node/378288",
+   "spotifyId": "3idyOn3lhSxgV2qdDQNfhz"
+  },
+  {
+   "slug": "odeal",
+   "name": "Odeal",
+   "song": "Soh-Soh",
+   "match": "^soh ?soh",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Odeal",
+   "spotifyId": "2BPwxhCvvcb8xDl8GWIjbh"
+  },
+  {
+   "slug": "khaid",
+   "name": "Khaid",
+   "song": "With You",
+   "match": "^with you",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Khaid",
+   "spotifyId": "2mM6BxFQCd6BHzW4W7VhQP"
+  },
+  {
+   "slug": "focalistic",
+   "name": "Focalistic",
+   "song": "Ke Star",
+   "match": "^ke star",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Focalistic",
+   "spotifyId": "2GJMSZ7M3D0KyyKRhYgWju"
+  },
+  {
+   "slug": "ciza",
+   "name": "CIZA",
+   "song": "Isaka (6am)",
+   "match": "^isaka",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Ciza",
+   "spotifyId": "71hPkbyih5bdlHVPBgav33"
+  },
+  {
+   "slug": "uncle-waffles",
+   "name": "Uncle Waffles",
+   "song": "Tanzania",
+   "match": "^tanzania",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Uncle_Waffles",
+   "spotifyId": "68McnNC9twEtiynOAJRRgZ"
+  },
+  {
+   "slug": "fola",
+   "name": "FOLA",
+   "song": "Ginger Me",
+   "match": "^ginger me",
+   "basis": "sourced",
+   "why": "Named as the breakthrough or the song that brought fame",
+   "source": "https://en.wikipedia.org/wiki/Fola_(singer)",
+   "spotifyId": "0FK1hXdXst70HD11n5J26z"
+  }
+ ]
+}

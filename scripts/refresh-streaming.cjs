@@ -14,6 +14,8 @@ try{execFileSync(python,['-I','scripts/research/refresh-turntable-categories.py'
 try{execFileSync(python,['-I','scripts/research/artist-bios.py'],{cwd:root,stdio:'inherit'});}catch(error){console.warn('Artist biography evidence retained last-good data:',error.message);}
 // Current 100 extension candidates. A failed collection keeps last week's candidates.
 try{execFileSync(python,['-I','scripts/research/collect-extension.py'],{cwd:root,stdio:'inherit'});}catch(error){console.warn('Extension candidates retained last-good data:',error.message);}
+// Breakout song plays. A failed read keeps the last good count and its date.
+try{execFileSync(process.execPath,['scripts/refresh-breakout.cjs'],{cwd:root,stdio:'inherit'});}catch(error){console.warn('Breakout songs retained last-good data:',error.message);}
 const checked=JSON.parse(fs.readFileSync(root+'/data/releases-2026-sources.json','utf8')).checked_at;
 const dateKey=value=>new Intl.DateTimeFormat('en-CA',{timeZone:'Africa/Lagos',year:'numeric',month:'2-digit',day:'2-digit'}).format(new Date(value));
 if(dateKey(published.asOf)!==dateKey(checked))fs.writeFileSync(root+'/data/previous-ranking.json',JSON.stringify({asOf:published.asOf,artists:published.artists.map(({slug,name,rank,score,scoreBreakdown})=>({slug,name,rank,score,scoreBreakdown}))},null,2)+'\n');

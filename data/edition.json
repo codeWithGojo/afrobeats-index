@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T04:47:09.128Z",
+  "updatedAt": "2027-01-02T11:56:11.762Z",
   "timezone": "Africa/Lagos",
   "scope": "Edition update. Source observation dates and official chart periods remain separate.",
   "datasets": {
@@ -53,9 +53,9 @@
       "seasons": 3
     },
     "biographies": {
-      "checkedAt": "2026-12-25",
-      "status": "retained_last_good",
-      "rechecked": 0,
+      "checkedAt": "2027-01-02",
+      "status": "partial",
+      "rechecked": 42,
       "note": "Unavailable or ambiguous biographies retain their previous evidence dates."
     },
     "certifications": {

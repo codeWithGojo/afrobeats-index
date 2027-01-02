@@ -1,0 +1,6625 @@
+{
+ "note": "Counted from the award tables on Wikipedia artist, award-list and ceremony pages. Group and featured credits count. Some records will be missing.",
+ "checkedAt": "2027-01-02",
+ "nominationWeight": 0.25,
+ "bodyWeights": {
+  "Grammy Awards": 10,
+  "Billboard Music Awards": 6,
+  "American Music Awards": 6,
+  "Brit Awards": 6,
+  "BET Awards": 6,
+  "BET Hip Hop Awards": 4,
+  "MTV Video and Europe Music Awards": 6,
+  "MOBO Awards": 6,
+  "NAACP Image Awards": 6,
+  "Soul Train Music Awards": 5,
+  "World Music Awards": 4,
+  "iHeartRadio Music Awards": 5,
+  "The Headies": 4,
+  "MTV Africa Music Awards": 4,
+  "Ghana Music Awards": 4,
+  "All Africa Music Awards": 4,
+  "African Muzik Magazine Awards": 3,
+  "South African Music Awards": 4,
+  "Channel O Music Video Awards": 3,
+  "Kora Awards": 4,
+  "Soundcity MVP Awards": 2.5,
+  "Nigeria Entertainment Awards": 2,
+  "Trace Awards": 3,
+  "TurnTable Music Awards": 2,
+  "Billboard honours": 5,
+  "City People Awards": 1,
+  "Other awards": 0.7
+ },
+ "artists": [
+  {
+   "slug": "burna-boy",
+   "name": "Burna Boy",
+   "countryCodes": [
+    "US",
+    "NG"
+   ],
+   "activeFrom": 2010,
+   "died": null,
+   "wikiLanguages": 46,
+   "awards": {
+    "The Headies": [
+     11,
+     48
+    ],
+    "Grammy Awards": [
+     1,
+     14
+    ],
+    "All Africa Music Awards": [
+     7,
+     16
+    ],
+    "BET Awards": [
+     4,
+     7
+    ],
+    "Soundcity MVP Awards": [
+     8,
+     12
+    ],
+    "MTV Video and Europe Music Awards": [
+     2,
+     9
+    ],
+    "MOBO Awards": [
+     3,
+     4
+    ],
+    "African Muzik Magazine Awards": [
+     5,
+     11
+    ],
+    "Other awards": [
+     17,
+     39
+    ],
+    "Ghana Music Awards": [
+     2,
+     4
+    ],
+    "Nigeria Entertainment Awards": [
+     4,
+     4
+    ],
+    "NAACP Image Awards": [
+     0,
+     6
+    ],
+    "iHeartRadio Music Awards": [
+     1,
+     3
+    ],
+    "Brit Awards": [
+     0,
+     5
+    ],
+    "Billboard Music Awards": [
+     1,
+     1
+    ],
+    "BET Hip Hop Awards": [
+     0,
+     7
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     2
+    ],
+    "Soul Train Music Awards": [
+     0,
+     4
+    ],
+    "American Music Awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Burna_Boy",
+   "topWins": [
+    [
+     "Grammy Awards",
+     2021,
+     "Best Global Music Album"
+    ],
+    [
+     "BET Awards",
+     2019,
+     "Best International Act"
+    ],
+    [
+     "MTV Video and Europe Music Awards",
+     2019,
+     "Best African Act"
+    ],
+    [
+     "BET Awards",
+     2020,
+     "Best International Act"
+    ]
+   ]
+  },
+  {
+   "slug": "davido",
+   "name": "Davido",
+   "countryCodes": [
+    "US",
+    "NG"
+   ],
+   "activeFrom": 2011,
+   "died": null,
+   "wikiLanguages": 28,
+   "awards": {
+    "The Headies": [
+     12,
+     61
+    ],
+    "Ghana Music Awards": [
+     3,
+     7
+    ],
+    "Nigeria Entertainment Awards": [
+     7,
+     10
+    ],
+    "All Africa Music Awards": [
+     1,
+     13
+    ],
+    "Grammy Awards": [
+     0,
+     6
+    ],
+    "BET Awards": [
+     2,
+     2
+    ],
+    "MTV Video and Europe Music Awards": [
+     1,
+     6
+    ],
+    "Other awards": [
+     10,
+     32
+    ],
+    "MTV Africa Music Awards": [
+     2,
+     4
+    ],
+    "African Muzik Magazine Awards": [
+     2,
+     6
+    ],
+    "Channel O Music Video Awards": [
+     1,
+     8
+    ],
+    "Kora Awards": [
+     1,
+     1
+    ],
+    "World Music Awards": [
+     0,
+     3
+    ],
+    "City People Awards": [
+     1,
+     7
+    ],
+    "MOBO Awards": [
+     0,
+     1
+    ],
+    "Soul Train Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Davido",
+   "topWins": [
+    [
+     "BET Awards",
+     2014,
+     "Best International Act: Africa"
+    ],
+    [
+     "BET Awards",
+     2018,
+     "Best International Act"
+    ],
+    [
+     "MTV Video and Europe Music Awards",
+     2017,
+     "Best African Act"
+    ],
+    [
+     "Kora Awards",
+     2012,
+     "Best Newcomer Award"
+    ]
+   ]
+  },
+  {
+   "slug": "wizkid",
+   "name": "Wizkid",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2001,
+   "died": null,
+   "wikiLanguages": 37,
+   "awards": {
+    "The Headies": [
+     22,
+     82
+    ],
+    "All Africa Music Awards": [
+     8,
+     21
+    ],
+    "NAACP Image Awards": [
+     6,
+     8
+    ],
+    "MOBO Awards": [
+     5,
+     10
+    ],
+    "BET Awards": [
+     4,
+     8
+    ],
+    "iHeartRadio Music Awards": [
+     5,
+     7
+    ],
+    "Soundcity MVP Awards": [
+     4,
+     34
+    ],
+    "MTV Video and Europe Music Awards": [
+     2,
+     12
+    ],
+    "Soul Train Music Awards": [
+     3,
+     11
+    ],
+    "Billboard Music Awards": [
+     3,
+     7
+    ],
+    "Grammy Awards": [
+     1,
+     7
+    ],
+    "Other awards": [
+     23,
+     58
+    ],
+    "Nigeria Entertainment Awards": [
+     6,
+     26
+    ],
+    "Ghana Music Awards": [
+     2,
+     12
+    ],
+    "African Muzik Magazine Awards": [
+     2,
+     9
+    ],
+    "Channel O Music Video Awards": [
+     2,
+     9
+    ],
+    "American Music Awards": [
+     0,
+     5
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     7
+    ],
+    "World Music Awards": [
+     0,
+     4
+    ],
+    "City People Awards": [
+     2,
+     7
+    ],
+    "BET Hip Hop Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Wizkid",
+   "topWins": [
+    [
+     "Grammy Awards",
+     2021,
+     "Best Music Video"
+    ],
+    [
+     "BET Awards",
+     2012,
+     "Best International Act Africa"
+    ],
+    [
+     "BET Awards",
+     2017,
+     "Best International Act Africa"
+    ],
+    [
+     "BET Awards",
+     2020,
+     "HER Award"
+    ]
+   ]
+  },
+  {
+   "slug": "fela-kuti",
+   "name": "Fela Kuti",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1958,
+   "died": 1997,
+   "wikiLanguages": 56,
+   "awards": {},
+   "source": "https://en.wikipedia.org/wiki/Fela_Kuti",
+   "topWins": []
+  },
+  {
+   "slug": "2baba",
+   "name": "2Baba",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1994,
+   "died": null,
+   "wikiLanguages": 22,
+   "awards": {
+    "The Headies": [
+     10,
+     38
+    ],
+    "Channel O Music Video Awards": [
+     8,
+     12
+    ],
+    "MTV Africa Music Awards": [
+     4,
+     8
+    ],
+    "Other awards": [
+     22,
+     36
+    ],
+    "Nigeria Entertainment Awards": [
+     7,
+     12
+    ],
+    "Soundcity MVP Awards": [
+     2,
+     15
+    ],
+    "World Music Awards": [
+     2,
+     5
+    ],
+    "All Africa Music Awards": [
+     2,
+     2
+    ],
+    "Kora Awards": [
+     2,
+     2
+    ],
+    "MOBO Awards": [
+     1,
+     2
+    ],
+    "City People Awards": [
+     4,
+     5
+    ],
+    "Ghana Music Awards": [
+     1,
+     1
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "African Muzik Magazine Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/2Baba",
+   "topWins": [
+    [
+     "MOBO Awards",
+     2007,
+     "Best African Act"
+    ],
+    [
+     "All Africa Music Awards",
+     2019,
+     "Legend of the Year"
+    ],
+    [
+     "All Africa Music Awards",
+     2019,
+     "Best Artist, Duo or Group in African Contemporary"
+    ],
+    [
+     "Ghana Music Awards",
+     2005,
+     "African Song of The Year (Non Ghanaian)"
+    ]
+   ]
+  },
+  {
+   "slug": "p-square",
+   "name": "P-Square",
+   "countryCodes": [],
+   "activeFrom": 2003,
+   "died": null,
+   "wikiLanguages": 14,
+   "awards": {
+    "The Headies": [
+     8,
+     23
+    ],
+    "MTV Africa Music Awards": [
+     3,
+     10
+    ],
+    "Channel O Music Video Awards": [
+     5,
+     6
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     4
+    ],
+    "MOBO Awards": [
+     0,
+     4
+    ],
+    "Kora Awards": [
+     1,
+     2
+    ],
+    "Other awards": [
+     4,
+     4
+    ],
+    "Ghana Music Awards": [
+     0,
+     2
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "Soul Train Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/P-Square",
+   "topWins": [
+    [
+     "The Headies",
+     2006,
+     "\"Best R&B/Pop Album\""
+    ],
+    [
+     "The Headies",
+     2006,
+     "\"Album of the Year\""
+    ],
+    [
+     "The Headies",
+     2006,
+     "\"Best Music Video\""
+    ],
+    [
+     "The Headies",
+     2006,
+     "\"Song of the Year\""
+    ]
+   ]
+  },
+  {
+   "slug": "d-banj",
+   "name": "D’banj",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2004,
+   "died": null,
+   "wikiLanguages": 18,
+   "awards": {
+    "The Headies": [
+     5,
+     22
+    ],
+    "Channel O Music Video Awards": [
+     6,
+     11
+    ],
+    "MTV Africa Music Awards": [
+     4,
+     8
+    ],
+    "MTV Video and Europe Music Awards": [
+     2,
+     2
+    ],
+    "Ghana Music Awards": [
+     2,
+     4
+    ],
+    "MOBO Awards": [
+     1,
+     4
+    ],
+    "Nigeria Entertainment Awards": [
+     3,
+     10
+    ],
+    "World Music Awards": [
+     1,
+     5
+    ],
+    "BET Awards": [
+     1,
+     1
+    ],
+    "Other awards": [
+     4,
+     24
+    ],
+    "Kora Awards": [
+     1,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/D'banj",
+   "topWins": [
+    [
+     "BET Awards",
+     2011,
+     "\"Best International Act (Africa)\""
+    ],
+    [
+     "MOBO Awards",
+     2012,
+     "\"Best African Act\""
+    ],
+    [
+     "MTV Video and Europe Music Awards",
+     2007,
+     "\" Best African Act \""
+    ],
+    [
+     "MTV Video and Europe Music Awards",
+     2012,
+     "\" Best African Act \""
+    ]
+   ]
+  },
+  {
+   "slug": "olamide",
+   "name": "Olamide",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2010,
+   "died": null,
+   "wikiLanguages": 14,
+   "awards": {
+    "The Headies": [
+     17,
+     58
+    ],
+    "Nigeria Entertainment Awards": [
+     5,
+     8
+    ],
+    "Other awards": [
+     9,
+     15
+    ],
+    "Billboard Music Awards": [
+     1,
+     1
+    ],
+    "African Muzik Magazine Awards": [
+     1,
+     1
+    ],
+    "Channel O Music Video Awards": [
+     1,
+     1
+    ],
+    "City People Awards": [
+     2,
+     6
+    ],
+    "All Africa Music Awards": [
+     0,
+     3
+    ],
+    "World Music Awards": [
+     0,
+     3
+    ],
+    "Grammy Awards": [
+     0,
+     1
+    ],
+    "Ghana Music Awards": [
+     0,
+     2
+    ],
+    "NAACP Image Awards": [
+     0,
+     1
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "MOBO Awards": [
+     0,
+     1
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ],
+    "Soundcity MVP Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Olamide",
+   "topWins": [
+    [
+     "Billboard Music Awards",
+     2025,
+     "Global Power Player"
+    ],
+    [
+     "The Headies",
+     2022,
+     "Carpe Diem"
+    ],
+    [
+     "The Headies",
+     2015,
+     "Best Street-Hop Artiste"
+    ],
+    [
+     "The Headies",
+     2015,
+     "Artiste of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "tiwa-savage",
+   "name": "Tiwa Savage",
+   "countryCodes": [
+    "GB",
+    "NG"
+   ],
+   "activeFrom": 1996,
+   "died": null,
+   "wikiLanguages": 33,
+   "awards": {
+    "The Headies": [
+     4,
+     37
+    ],
+    "All Africa Music Awards": [
+     3,
+     7
+    ],
+    "Channel O Music Video Awards": [
+     2,
+     5
+    ],
+    "MTV Video and Europe Music Awards": [
+     1,
+     2
+    ],
+    "Nigeria Entertainment Awards": [
+     2,
+     10
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     4
+    ],
+    "Other awards": [
+     5,
+     23
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     4
+    ],
+    "World Music Awards": [
+     0,
+     5
+    ],
+    "African Muzik Magazine Awards": [
+     1,
+     1
+    ],
+    "City People Awards": [
+     2,
+     5
+    ],
+    "NAACP Image Awards": [
+     0,
+     2
+    ],
+    "MOBO Awards": [
+     0,
+     2
+    ],
+    "BET Awards": [
+     0,
+     2
+    ],
+    "Ghana Music Awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Tiwa_Savage",
+   "topWins": [
+    [
+     "MTV Video and Europe Music Awards",
+     2018,
+     "Best African Act"
+    ],
+    [
+     "All Africa Music Awards",
+     2019,
+     "Best Female West Africa"
+    ],
+    [
+     "All Africa Music Awards",
+     2018,
+     "Best Female West Africa"
+    ],
+    [
+     "All Africa Music Awards",
+     2017,
+     "Best Female West Africa"
+    ]
+   ]
+  },
+  {
+   "slug": "tems",
+   "name": "Tems",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2018,
+   "died": null,
+   "wikiLanguages": 34,
+   "awards": {
+    "Grammy Awards": [
+     2,
+     12
+    ],
+    "The Headies": [
+     6,
+     25
+    ],
+    "BET Awards": [
+     4,
+     14
+    ],
+    "NAACP Image Awards": [
+     4,
+     10
+    ],
+    "iHeartRadio Music Awards": [
+     3,
+     8
+    ],
+    "Soul Train Music Awards": [
+     2,
+     10
+    ],
+    "All Africa Music Awards": [
+     3,
+     8
+    ],
+    "American Music Awards": [
+     2,
+     5
+    ],
+    "Other awards": [
+     15,
+     38
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     9
+    ],
+    "MOBO Awards": [
+     0,
+     5
+    ],
+    "BET Hip Hop Awards": [
+     1,
+     3
+    ],
+    "South African Music Awards": [
+     1,
+     2
+    ],
+    "Billboard Music Awards": [
+     0,
+     3
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ],
+    "Ghana Music Awards": [
+     0,
+     1
+    ],
+    "City People Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Tems",
+   "topWins": [
+    [
+     "Grammy Awards",
+     2023,
+     "Best Melodic Rap Performance"
+    ],
+    [
+     "Grammy Awards",
+     2025,
+     "Best African Music Performance"
+    ],
+    [
+     "American Music Awards",
+     2022,
+     "Favorite Hip-Hop Song"
+    ],
+    [
+     "American Music Awards",
+     2022,
+     "Favorite R&B Song"
+    ]
+   ]
+  },
+  {
+   "slug": "rema",
+   "name": "Rema",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2019,
+   "died": null,
+   "wikiLanguages": 34,
+   "awards": {
+    "The Headies": [
+     7,
+     25
+    ],
+    "MTV Video and Europe Music Awards": [
+     2,
+     8
+    ],
+    "African Muzik Magazine Awards": [
+     6,
+     6
+    ],
+    "Billboard Music Awards": [
+     1,
+     6
+    ],
+    "iHeartRadio Music Awards": [
+     1,
+     6
+    ],
+    "Trace Awards": [
+     2,
+     3
+    ],
+    "BET Awards": [
+     0,
+     3
+    ],
+    "Ghana Music Awards": [
+     0,
+     4
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     1
+    ],
+    "American Music Awards": [
+     0,
+     2
+    ],
+    "Grammy Awards": [
+     0,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     2
+    ],
+    "Other awards": [
+     1,
+     7
+    ],
+    "City People Awards": [
+     1,
+     3
+    ],
+    "Brit Awards": [
+     0,
+     1
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Rema_(musician)",
+   "topWins": [
+    [
+     "Billboard Music Awards",
+     2023,
+     "Top Afrobeats Song"
+    ],
+    [
+     "MTV Video and Europe Music Awards",
+     2023,
+     "Best Afrobeats"
+    ],
+    [
+     "MTV Video and Europe Music Awards",
+     2023,
+     "Best Afrobeats"
+    ],
+    [
+     "iHeartRadio Music Awards",
+     2024,
+     "Best Collaboration"
+    ]
+   ]
+  },
+  {
+   "slug": "asake",
+   "name": "Asake",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2018,
+   "died": null,
+   "wikiLanguages": 15,
+   "awards": {
+    "The Headies": [
+     6,
+     30
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     7
+    ],
+    "Grammy Awards": [
+     0,
+     4
+    ],
+    "MOBO Awards": [
+     1,
+     1
+    ],
+    "Ghana Music Awards": [
+     1,
+     2
+    ],
+    "TurnTable Music Awards": [
+     2,
+     2
+    ],
+    "BET Awards": [
+     0,
+     3
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     1
+    ],
+    "American Music Awards": [
+     0,
+     1
+    ],
+    "Billboard Music Awards": [
+     0,
+     1
+    ],
+    "Brit Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     1,
+     3
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Asake",
+   "topWins": [
+    [
+     "MOBO Awards",
+     2023,
+     "Himself"
+    ],
+    [
+     "Ghana Music Awards",
+     2023,
+     "Himself"
+    ],
+    [
+     "The Headies",
+     2022,
+     "Mr. Money With The Vibe"
+    ],
+    [
+     "The Headies",
+     2022,
+     "Himself"
+    ]
+   ]
+  },
+  {
+   "slug": "wande-coal",
+   "name": "Wande Coal",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2006,
+   "died": null,
+   "wikiLanguages": 10,
+   "awards": {
+    "The Headies": [
+     8,
+     21
+    ],
+    "Ghana Music Awards": [
+     1,
+     1
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Wande_Coal",
+   "topWins": [
+    [
+     "Ghana Music Awards",
+     2010,
+     "African Artiste of the Year – Ghana Music Awards 2010"
+    ],
+    [
+     "The Headies",
+     2010,
+     "Artiste of the Year – 2010 Hip Hop World Awards"
+    ],
+    [
+     "The Headies",
+     2010,
+     "Best R&b/Pop Single – 2010 Hip Hop World Awards"
+    ],
+    [
+     "The Headies",
+     2010,
+     "Album of the Year at the Hip Hop World Awards – 2010"
+    ]
+   ]
+  },
+  {
+   "slug": "yemi-alade",
+   "name": "Yemi Alade",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2005,
+   "died": null,
+   "wikiLanguages": 34,
+   "awards": {
+    "The Headies": [
+     5,
+     18
+    ],
+    "All Africa Music Awards": [
+     3,
+     6
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     16
+    ],
+    "MTV Africa Music Awards": [
+     2,
+     3
+    ],
+    "African Muzik Magazine Awards": [
+     1,
+     5
+    ],
+    "Other awards": [
+     3,
+     21
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     4
+    ],
+    "Ghana Music Awards": [
+     0,
+     4
+    ],
+    "BET Awards": [
+     0,
+     2
+    ],
+    "Grammy Awards": [
+     0,
+     1
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "MOBO Awards": [
+     0,
+     1
+    ],
+    "City People Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Yemi_Alade",
+   "topWins": [
+    [
+     "All Africa Music Awards",
+     2015,
+     "Best Female Artiste in Western Africa"
+    ],
+    [
+     "All Africa Music Awards",
+     2018,
+     "Best Female Artiste"
+    ],
+    [
+     "All Africa Music Awards",
+     2026,
+     "Best Soundtrack in a movie, series or documentary"
+    ],
+    [
+     "MTV Africa Music Awards",
+     2015,
+     "Best Female"
+    ]
+   ]
+  },
+  {
+   "slug": "flavour",
+   "name": "Flavour",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2005,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "The Headies": [
+     6,
+     23
+    ],
+    "African Muzik Magazine Awards": [
+     5,
+     15
+    ],
+    "All Africa Music Awards": [
+     2,
+     8
+    ],
+    "Nigeria Entertainment Awards": [
+     3,
+     14
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     3
+    ],
+    "Channel O Music Video Awards": [
+     1,
+     4
+    ],
+    "Other awards": [
+     4,
+     9
+    ],
+    "City People Awards": [
+     2,
+     5
+    ],
+    "Ghana Music Awards": [
+     0,
+     3
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Flavour_(musician)",
+   "topWins": [
+    [
+     "All Africa Music Awards",
+     2021,
+     "Best Artiste, Duo or Group in African Dance or Choreography"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Special Recognition"
+    ],
+    [
+     "All Africa Music Awards",
+     2015,
+     "Best Artist in African Electro"
+    ],
+    [
+     "The Headies",
+     2014,
+     "Best Music Video"
+    ]
+   ]
+  },
+  {
+   "slug": "kizz-daniel",
+   "name": "Kizz Daniel",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2014,
+   "died": null,
+   "wikiLanguages": 13,
+   "awards": {
+    "The Headies": [
+     3,
+     31
+    ],
+    "Nigeria Entertainment Awards": [
+     3,
+     5
+    ],
+    "Other awards": [
+     7,
+     13
+    ],
+    "All Africa Music Awards": [
+     1,
+     3
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     1
+    ],
+    "TurnTable Music Awards": [
+     1,
+     1
+    ],
+    "City People Awards": [
+     1,
+     4
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ],
+    "Ghana Music Awards": [
+     0,
+     1
+    ],
+    "African Muzik Magazine Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Kizz_Daniel",
+   "topWins": [
+    [
+     "All Africa Music Awards",
+     2015,
+     "Most Promising Artist in Africa"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Best R&B/Pop Album"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Album of the Year"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Hip Hop World Revelation of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "tekno",
+   "name": "Tekno",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2012,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "The Headies": [
+     0,
+     7
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     1
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     5
+    ],
+    "Other awards": [
+     1,
+     5
+    ],
+    "BET Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Tekno_(musician)",
+   "topWins": [
+    [
+     "MTV Africa Music Awards",
+     2016,
+     "Best New Act"
+    ],
+    [
+     "Soundcity MVP Awards",
+     2016,
+     "Song of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "adekunle-gold",
+   "name": "Adekunle Gold",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2010,
+   "died": null,
+   "wikiLanguages": 18,
+   "awards": {
+    "The Headies": [
+     3,
+     32
+    ],
+    "Nigeria Entertainment Awards": [
+     3,
+     3
+    ],
+    "City People Awards": [
+     2,
+     2
+    ],
+    "TurnTable Music Awards": [
+     1,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     2
+    ],
+    "Other awards": [
+     1,
+     3
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Adekunle_Gold",
+   "topWins": [
+    [
+     "The Headies",
+     2023,
+     "Songwriter of the Year"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Best Alternative Song"
+    ],
+    [
+     "The Headies",
+     2022,
+     "Songwriter of the Year"
+    ],
+    [
+     "Nigeria Entertainment Awards",
+     2015,
+     "Best New Act"
+    ]
+   ]
+  },
+  {
+   "slug": "fireboy-dml",
+   "name": "Fireboy DML",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2014,
+   "died": null,
+   "wikiLanguages": 17,
+   "awards": {
+    "The Headies": [
+     11,
+     27
+    ],
+    "All Africa Music Awards": [
+     2,
+     2
+    ],
+    "MOBO Awards": [
+     1,
+     2
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     3
+    ],
+    "Ghana Music Awards": [
+     0,
+     2
+    ],
+    "City People Awards": [
+     1,
+     3
+    ],
+    "NAACP Image Awards": [
+     0,
+     1
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Fireboy_DML",
+   "topWins": [
+    [
+     "MOBO Awards",
+     2020,
+     "Best African Act"
+    ],
+    [
+     "The Headies",
+     2020,
+     "Album of the Year"
+    ],
+    [
+     "The Headies",
+     2020,
+     "Best Pop Album"
+    ],
+    [
+     "The Headies",
+     2020,
+     "Best R&B Album"
+    ]
+   ]
+  },
+  {
+   "slug": "ckay",
+   "name": "CKay",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2016,
+   "died": null,
+   "wikiLanguages": 19,
+   "awards": {
+    "Brit Awards": [
+     1,
+     2
+    ],
+    "The Headies": [
+     0,
+     4
+    ],
+    "Other awards": [
+     1,
+     9
+    ],
+    "MOBO Awards": [
+     0,
+     1
+    ],
+    "American Music Awards": [
+     0,
+     1
+    ],
+    "Soul Train Music Awards": [
+     0,
+     1
+    ],
+    "iHeartRadio Music Awards": [
+     0,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ],
+    "South African Music Awards": [
+     0,
+     1
+    ],
+    "City People Awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/CKay",
+   "topWins": [
+    [
+     "Brit Awards",
+     2022,
+     "Songwriters & Publishers of the Most-Performed Songs of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "mr-eazi",
+   "name": "Mr Eazi",
+   "countryCodes": [
+    "GH",
+    "NG"
+   ],
+   "activeFrom": 2012,
+   "died": null,
+   "wikiLanguages": 14,
+   "awards": {
+    "The Headies": [
+     3,
+     7
+    ],
+    "Ghana Music Awards": [
+     1,
+     5
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     4
+    ],
+    "MOBO Awards": [
+     0,
+     2
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     2
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Mr_Eazi",
+   "topWins": [
+    [
+     "The Headies",
+     2016,
+     "Next Rated"
+    ],
+    [
+     "The Headies",
+     2021,
+     "Best Pop Single"
+    ],
+    [
+     "The Headies",
+     2021,
+     "Song of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2019,
+     "Best African Collabo"
+    ]
+   ]
+  },
+  {
+   "slug": "sarkodie",
+   "name": "Sarkodie",
+   "countryCodes": [
+    "GH"
+   ],
+   "activeFrom": 2005,
+   "died": null,
+   "wikiLanguages": 19,
+   "awards": {
+    "Ghana Music Awards": [
+     29,
+     114
+    ],
+    "Other awards": [
+     68,
+     135
+    ],
+    "The Headies": [
+     5,
+     11
+    ],
+    "BET Awards": [
+     1,
+     3
+    ],
+    "World Music Awards": [
+     1,
+     5
+    ],
+    "African Muzik Magazine Awards": [
+     2,
+     3
+    ],
+    "Soundcity MVP Awards": [
+     2,
+     5
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     4
+    ],
+    "All Africa Music Awards": [
+     1,
+     2
+    ],
+    "BET Hip Hop Awards": [
+     1,
+     1
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     2
+    ],
+    "MOBO Awards": [
+     0,
+     2
+    ],
+    "Channel O Music Video Awards": [
+     0,
+     3
+    ],
+    "City People Awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Sarkodie_(rapper)",
+   "topWins": [
+    [
+     "BET Awards",
+     2012,
+     "Best International Act: Africa"
+    ],
+    [
+     "BET Hip Hop Awards",
+     2019,
+     "Best International Flow"
+    ],
+    [
+     "World Music Awards",
+     2021,
+     "Best Virtual Showcase/Concert"
+    ],
+    [
+     "MTV Africa Music Awards",
+     2014,
+     "Best Hip Hop"
+    ]
+   ]
+  },
+  {
+   "slug": "phyno",
+   "name": "Phyno",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2003,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "The Headies": [
+     5,
+     28
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     3
+    ],
+    "TurnTable Music Awards": [
+     1,
+     1
+    ],
+    "City People Awards": [
+     1,
+     4
+    ],
+    "African Muzik Magazine Awards": [
+     0,
+     2
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ],
+    "Channel O Music Video Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     3
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Phyno",
+   "topWins": [
+    [
+     "The Headies",
+     2014,
+     "Best Rap Single"
+    ],
+    [
+     "The Headies",
+     2013,
+     "Best Collabo"
+    ],
+    [
+     "The Headies",
+     2013,
+     "Best Rap Single"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Best Collabo"
+    ]
+   ]
+  },
+  {
+   "slug": "ice-prince",
+   "name": "Ice Prince",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2004,
+   "died": null,
+   "wikiLanguages": 13,
+   "awards": {
+    "The Headies": [
+     4,
+     18
+    ],
+    "Channel O Music Video Awards": [
+     2,
+     7
+    ],
+    "Nigeria Entertainment Awards": [
+     3,
+     7
+    ],
+    "BET Awards": [
+     1,
+     2
+    ],
+    "Other awards": [
+     5,
+     11
+    ],
+    "Ghana Music Awards": [
+     1,
+     1
+    ],
+    "City People Awards": [
+     2,
+     6
+    ],
+    "World Music Awards": [
+     0,
+     3
+    ],
+    "MOBO Awards": [
+     0,
+     1
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Ice_Prince",
+   "topWins": [
+    [
+     "BET Awards",
+     2013,
+     "Best International Act: Africa"
+    ],
+    [
+     "The Headies",
+     2012,
+     "Best Rap Album"
+    ],
+    [
+     "Ghana Music Awards",
+     2012,
+     "African Artist of the Year"
+    ],
+    [
+     "The Headies",
+     2011,
+     "Best Rap Single"
+    ]
+   ]
+  },
+  {
+   "slug": "9ice",
+   "name": "9ice",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2000,
+   "died": null,
+   "wikiLanguages": 14,
+   "awards": {
+    "The Headies": [
+     6,
+     12
+    ],
+    "MOBO Awards": [
+     1,
+     1
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     1
+    ],
+    "Other awards": [
+     2,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/9ice",
+   "topWins": [
+    [
+     "MOBO Awards",
+     2008,
+     "MOBO Best African Act 2008"
+    ],
+    [
+     "MTV Africa Music Awards",
+     2008,
+     "MTV Africa Music Awards Best Hip Hop Artist 2008"
+    ],
+    [
+     "The Headies",
+     2008,
+     "Best Vocal Performance (Male)"
+    ],
+    [
+     "The Headies",
+     2008,
+     "Hip Hop World Revelation of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "styl-plus",
+   "name": "Styl-Plus",
+   "countryCodes": [],
+   "activeFrom": 1997,
+   "died": null,
+   "wikiLanguages": 3,
+   "awards": {
+    "The Headies": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Styl-Plus",
+   "topWins": []
+  },
+  {
+   "slug": "runtown",
+   "name": "Runtown",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2010,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "The Headies": [
+     2,
+     7
+    ],
+    "Soundcity MVP Awards": [
+     2,
+     3
+    ],
+    "Ghana Music Awards": [
+     1,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     2
+    ],
+    "City People Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Runtown",
+   "topWins": [
+    [
+     "Ghana Music Awards",
+     2017,
+     "African Artiste of the Year"
+    ],
+    [
+     "The Headies",
+     2014,
+     "Best Collabo"
+    ],
+    [
+     "The Headies",
+     2019,
+     "Best R&B Single"
+    ],
+    [
+     "Soundcity MVP Awards",
+     2017,
+     "Best Collaboration of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "timaya",
+   "name": "Timaya",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2005,
+   "died": null,
+   "wikiLanguages": 13,
+   "awards": {
+    "The Headies": [
+     3,
+     13
+    ],
+    "African Muzik Magazine Awards": [
+     1,
+     4
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Timaya",
+   "topWins": [
+    [
+     "The Headies",
+     2008,
+     "Best Reggae/Dancehall Album"
+    ],
+    [
+     "The Headies",
+     2009,
+     "Best Reggae and Dancehall Album"
+    ],
+    [
+     "The Headies",
+     2009,
+     "Best Collaboration"
+    ],
+    [
+     "African Muzik Magazine Awards",
+     2017,
+     "Afrimma 2017 Dancehall Act of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "don-jazzy",
+   "name": "Don Jazzy",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2002,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "The Headies": [
+     3,
+     12
+    ],
+    "Other awards": [
+     3,
+     3
+    ],
+    "City People Awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Don_Jazzy",
+   "topWins": [
+    [
+     "The Headies",
+     2011,
+     "The Headies 2011 – Producer of the Year for Over The Moon , Mr Endowed"
+    ],
+    [
+     "The Headies",
+     2014,
+     "Producer of the Year"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Special Recognition Award"
+    ],
+    [
+     "City People Awards",
+     2015,
+     "City People Entertainment Award (2015) – special recognition award."
+    ]
+   ]
+  },
+  {
+   "slug": "mayorkun",
+   "name": "Mayorkun",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2016,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "The Headies": [
+     5,
+     7
+    ],
+    "Ghana Music Awards": [
+     2,
+     3
+    ],
+    "City People Awards": [
+     3,
+     4
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     1
+    ],
+    "Other awards": [
+     1,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Mayorkun",
+   "topWins": [
+    [
+     "The Headies",
+     2016,
+     "Rookie of the Year"
+    ],
+    [
+     "The Headies",
+     2018,
+     "Next Rated"
+    ],
+    [
+     "The Headies",
+     2019,
+     "Best R&B/Pop Album for The Mayor of Lagos"
+    ],
+    [
+     "The Headies",
+     2019,
+     "Hip Hop World Revelation"
+    ]
+   ]
+  },
+  {
+   "slug": "simi",
+   "name": "Simi",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2006,
+   "died": null,
+   "wikiLanguages": 21,
+   "awards": {
+    "The Headies": [
+     7,
+     30
+    ],
+    "All Africa Music Awards": [
+     1,
+     1
+    ],
+    "Other awards": [
+     4,
+     10
+    ],
+    "City People Awards": [
+     3,
+     3
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     3
+    ],
+    "Soundcity MVP Awards": [
+     0,
+     3
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Simi_(singer)",
+   "topWins": [
+    [
+     "The Headies",
+     2016,
+     "Best Collaboration"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Best Vocal Performance (Female)"
+    ],
+    [
+     "All Africa Music Awards",
+     2017,
+     "Songwriter of the Year"
+    ],
+    [
+     "The Headies",
+     2018,
+     "Best R&B Single"
+    ]
+   ]
+  },
+  {
+   "slug": "joeboy",
+   "name": "Joeboy",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2017,
+   "died": null,
+   "wikiLanguages": 15,
+   "awards": {
+    "The Headies": [
+     2,
+     9
+    ],
+    "All Africa Music Awards": [
+     1,
+     3
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     4
+    ],
+    "Ghana Music Awards": [
+     1,
+     1
+    ],
+    "City People Awards": [
+     0,
+     4
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Joeboy",
+   "topWins": [
+    [
+     "All Africa Music Awards",
+     2019,
+     "Best Artiste in African Pop"
+    ],
+    [
+     "The Headies",
+     2021,
+     "Best Pop Single"
+    ],
+    [
+     "The Headies",
+     2021,
+     "Song of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2021,
+     "Best International Collaboration of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "oxlade",
+   "name": "Oxlade",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": null,
+   "died": null,
+   "wikiLanguages": 6,
+   "awards": {
+    "The Headies": [
+     1,
+     10
+    ],
+    "All Africa Music Awards": [
+     1,
+     2
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     2
+    ],
+    "Billboard Music Awards": [
+     0,
+     1
+    ],
+    "City People Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Oxlade_(singer)",
+   "topWins": [
+    [
+     "All Africa Music Awards",
+     2022,
+     "African Fan's Favorite"
+    ],
+    [
+     "The Headies",
+     2022,
+     "Best Vocal Performance (Male)"
+    ],
+    [
+     "Soundcity MVP Awards",
+     2023,
+     "Listener's Choice"
+    ]
+   ]
+  },
+  {
+   "slug": "ruger",
+   "name": "Ruger",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2020,
+   "died": null,
+   "wikiLanguages": 5,
+   "awards": {
+    "The Headies": [
+     0,
+     7
+    ],
+    "All Africa Music Awards": [
+     0,
+     2
+    ],
+    "Ghana Music Awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Ruger_(musician)",
+   "topWins": []
+  },
+  {
+   "slug": "black-sherif",
+   "name": "Black Sherif",
+   "countryCodes": [
+    "GH"
+   ],
+   "activeFrom": 2019,
+   "died": null,
+   "wikiLanguages": 17,
+   "awards": {
+    "Ghana Music Awards": [
+     14,
+     52
+    ],
+    "The Headies": [
+     1,
+     4
+    ],
+    "Other awards": [
+     8,
+     10
+    ],
+    "BET Hip Hop Awards": [
+     1,
+     1
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     1
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Black_Sherif",
+   "topWins": [
+    [
+     "BET Hip Hop Awards",
+     2023,
+     "Best International Flow"
+    ],
+    [
+     "Ghana Music Awards",
+     2022,
+     "Best New Artiste"
+    ],
+    [
+     "Ghana Music Awards",
+     2022,
+     "Best Hip Pop Song"
+    ],
+    [
+     "The Headies",
+     2023,
+     "Best West African Artist of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "stonebwoy",
+   "name": "Stonebwoy",
+   "countryCodes": [
+    "GH"
+   ],
+   "activeFrom": 2009,
+   "died": null,
+   "wikiLanguages": 13,
+   "awards": {
+    "Ghana Music Awards": [
+     27,
+     74
+    ],
+    "All Africa Music Awards": [
+     4,
+     5
+    ],
+    "Other awards": [
+     12,
+     42
+    ],
+    "World Music Awards": [
+     2,
+     2
+    ],
+    "BET Awards": [
+     1,
+     2
+    ],
+    "The Headies": [
+     0,
+     4
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Stonebwoy",
+   "topWins": [
+    [
+     "BET Awards",
+     2015,
+     "Best International Act"
+    ],
+    [
+     "Ghana Music Awards",
+     2015,
+     "Artist of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2015,
+     "Reggae/Dancehall Artiste of the Year"
+    ],
+    [
+     "All Africa Music Awards",
+     2015,
+     "Best African Reggae, Ragga and Dancehall"
+    ]
+   ]
+  },
+  {
+   "slug": "shatta-wale",
+   "name": "Shatta Wale",
+   "countryCodes": [
+    "GH"
+   ],
+   "activeFrom": 2004,
+   "died": null,
+   "wikiLanguages": 12,
+   "awards": {
+    "Other awards": [
+     61,
+     86
+    ],
+    "Ghana Music Awards": [
+     7,
+     23
+    ],
+    "World Music Awards": [
+     2,
+     4
+    ],
+    "African Muzik Magazine Awards": [
+     1,
+     4
+    ],
+    "Nigeria Entertainment Awards": [
+     2,
+     2
+    ],
+    "Soundcity MVP Awards": [
+     0,
+     3
+    ],
+    "MOBO Awards": [
+     0,
+     1
+    ],
+    "City People Awards": [
+     1,
+     1
+    ],
+    "The Headies": [
+     0,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ],
+    "Channel O Music Video Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Shatta_Wale",
+   "topWins": [
+    [
+     "Ghana Music Awards",
+     2014,
+     "Artiste of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2014,
+     "Reggae/Dancehall Song of the Year"
+    ],
+    [
+     "World Music Awards",
+     2014,
+     "Best New Entertainer"
+    ],
+    [
+     "World Music Awards",
+     2016,
+     "Best African Song/Entertainer – Chop Kiss"
+    ]
+   ]
+  },
+  {
+   "slug": "diamond-platnumz",
+   "name": "Diamond Platnumz",
+   "countryCodes": [
+    "TZ"
+   ],
+   "activeFrom": 2010,
+   "died": null,
+   "wikiLanguages": 18,
+   "awards": {
+    "Other awards": [
+     36,
+     56
+    ],
+    "African Muzik Magazine Awards": [
+     6,
+     13
+    ],
+    "MTV Video and Europe Music Awards": [
+     3,
+     6
+    ],
+    "All Africa Music Awards": [
+     2,
+     14
+    ],
+    "The Headies": [
+     2,
+     8
+    ],
+    "Channel O Music Video Awards": [
+     3,
+     4
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     8
+    ],
+    "BET Awards": [
+     0,
+     3
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Diamond_Platnumz",
+   "topWins": [
+    [
+     "MTV Video and Europe Music Awards",
+     2015,
+     "Best African Act"
+    ],
+    [
+     "MTV Video and Europe Music Awards",
+     2015,
+     "Best African and Indian Act"
+    ],
+    [
+     "MTV Video and Europe Music Awards",
+     2023,
+     "Best African Act"
+    ],
+    [
+     "MTV Africa Music Awards",
+     2015,
+     "Best Live Act"
+    ]
+   ]
+  },
+  {
+   "slug": "king-promise",
+   "name": "King Promise",
+   "countryCodes": [],
+   "activeFrom": null,
+   "died": null,
+   "wikiLanguages": null,
+   "awards": {
+    "Ghana Music Awards": [
+     14,
+     51
+    ],
+    "The Headies": [
+     1,
+     4
+    ]
+   },
+   "source": null,
+   "topWins": [
+    [
+     "The Headies",
+     2019,
+     "African Artiste Recognition"
+    ],
+    [
+     "Ghana Music Awards",
+     2019,
+     "Afropop Song of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2019,
+     "Songwriter of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2023,
+     "International Collaboration of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "kidi",
+   "name": "KiDi",
+   "countryCodes": [
+    "GH"
+   ],
+   "activeFrom": 2016,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "Ghana Music Awards": [
+     15,
+     52
+    ],
+    "Other awards": [
+     10,
+     33
+    ],
+    "All Africa Music Awards": [
+     1,
+     3
+    ],
+    "The Headies": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/KiDi",
+   "topWins": [
+    [
+     "Ghana Music Awards",
+     2018,
+     "Highlife Song of the Year"
+    ],
+    [
+     "All Africa Music Awards",
+     2018,
+     "Best Artiste Duo or Group in Africa Contemporary"
+    ],
+    [
+     "Ghana Music Awards",
+     2019,
+     "Best Male Vocalist"
+    ],
+    [
+     "Ghana Music Awards",
+     2020,
+     "Album of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "fuse-odg",
+   "name": "Fuse ODG",
+   "countryCodes": [
+    "GB"
+   ],
+   "activeFrom": 2011,
+   "died": null,
+   "wikiLanguages": 10,
+   "awards": {
+    "MOBO Awards": [
+     2,
+     4
+    ],
+    "Ghana Music Awards": [
+     2,
+     9
+    ],
+    "African Muzik Magazine Awards": [
+     1,
+     2
+    ],
+    "World Music Awards": [
+     0,
+     3
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     1,
+     1
+    ],
+    "Channel O Music Video Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Fuse_ODG",
+   "topWins": [
+    [
+     "MOBO Awards",
+     2014,
+     "Best African Act"
+    ],
+    [
+     "MOBO Awards",
+     2013,
+     "Best African Act"
+    ],
+    [
+     "Ghana Music Awards",
+     2014,
+     "Afro Pop Song of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2013,
+     "Afro Pop Song of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "afro-b",
+   "name": "Afro B",
+   "countryCodes": [
+    "GB"
+   ],
+   "activeFrom": 2013,
+   "died": null,
+   "wikiLanguages": 3,
+   "awards": {
+    "The Headies": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Afro_B",
+   "topWins": []
+  },
+  {
+   "slug": "nonso-amadi",
+   "name": "Nonso Amadi",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2012,
+   "died": null,
+   "wikiLanguages": 7,
+   "awards": {
+    "The Headies": [
+     0,
+     5
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Nonso_Amadi",
+   "topWins": []
+  },
+  {
+   "slug": "chike",
+   "name": "Chike",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2016,
+   "died": null,
+   "wikiLanguages": 8,
+   "awards": {
+    "The Headies": [
+     4,
+     20
+    ],
+    "TurnTable Music Awards": [
+     1,
+     1
+    ],
+    "City People Awards": [
+     1,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ],
+    "Trace Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Chike_(singer)",
+   "topWins": [
+    [
+     "The Headies",
+     2023,
+     "Best Music Video"
+    ],
+    [
+     "The Headies",
+     2023,
+     "Best R&B Album"
+    ],
+    [
+     "The Headies",
+     2025,
+     "Headies’ Viewers’ Choice"
+    ],
+    [
+     "The Headies",
+     2025,
+     "Best Music Video"
+    ]
+   ]
+  },
+  {
+   "slug": "brymo",
+   "name": "Brymo",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1999,
+   "died": null,
+   "wikiLanguages": 13,
+   "awards": {
+    "The Headies": [
+     4,
+     23
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Brymo",
+   "topWins": [
+    [
+     "The Headies",
+     2011,
+     "Best Rap Single"
+    ],
+    [
+     "The Headies",
+     2011,
+     "Song of the Year"
+    ],
+    [
+     "The Headies",
+     2012,
+     "Best Recording of the Year"
+    ],
+    [
+     "The Headies",
+     2021,
+     "Best Recording of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "lagbaja",
+   "name": "Lagbaja",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1975,
+   "died": null,
+   "wikiLanguages": 8,
+   "awards": {
+    "Channel O Music Video Awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Lagbaja",
+   "topWins": [
+    [
+     "Channel O Music Video Awards",
+     2006,
+     "2006 Channel O Music Video Awards – Best Male Video (\"Never Far Away\")"
+    ]
+   ]
+  },
+  {
+   "slug": "king-sunny-ade",
+   "name": "King Sunny Ade",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1960,
+   "died": null,
+   "wikiLanguages": 23,
+   "awards": {
+    "The Headies": [
+     1,
+     1
+    ],
+    "Grammy Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/King_Sunny_Adé",
+   "topWins": [
+    [
+     "The Headies",
+     2021,
+     "Headies Hall of Fame"
+    ]
+   ]
+  },
+  {
+   "slug": "tony-allen",
+   "name": "Tony Allen",
+   "countryCodes": [
+    "FR",
+    "NG"
+   ],
+   "activeFrom": 1968,
+   "died": 2020,
+   "wikiLanguages": 24,
+   "awards": {},
+   "source": "https://en.wikipedia.org/wiki/Tony_Allen_(musician)",
+   "topWins": []
+  },
+  {
+   "slug": "weird-mc",
+   "name": "Weird MC",
+   "countryCodes": [
+    "GB",
+    "NG"
+   ],
+   "activeFrom": null,
+   "died": null,
+   "wikiLanguages": 9,
+   "awards": {
+    "The Headies": [
+     1,
+     3
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Weird_MC",
+   "topWins": [
+    [
+     "The Headies",
+     2007,
+     "Best Pop Album"
+    ]
+   ]
+  },
+  {
+   "slug": "bracket",
+   "name": "Bracket",
+   "countryCodes": [
+    "US"
+   ],
+   "activeFrom": 1992,
+   "died": null,
+   "wikiLanguages": 6,
+   "awards": {},
+   "source": "https://en.wikipedia.org/wiki/Bracket_(band)",
+   "topWins": []
+  },
+  {
+   "slug": "olu-maintain",
+   "name": "Olu Maintain",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1997,
+   "died": null,
+   "wikiLanguages": 2,
+   "awards": {
+    "The Headies": [
+     1,
+     5
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Olu_Maintain",
+   "topWins": [
+    [
+     "The Headies",
+     2008,
+     "Song of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "skales",
+   "name": "Skales",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2000,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "The Headies": [
+     1,
+     5
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Skales",
+   "topWins": [
+    [
+     "The Headies",
+     2014,
+     "Best Collabo"
+    ]
+   ]
+  },
+  {
+   "slug": "omah-lay",
+   "name": "Omah Lay",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2019,
+   "died": null,
+   "wikiLanguages": 13,
+   "awards": {
+    "The Headies": [
+     1,
+     20
+    ],
+    "Ghana Music Awards": [
+     1,
+     4
+    ],
+    "All Africa Music Awards": [
+     0,
+     7
+    ],
+    "Grammy Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     2,
+     3
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Omah_Lay",
+   "topWins": [
+    [
+     "The Headies",
+     2020,
+     "Next Rated"
+    ],
+    [
+     "Ghana Music Awards",
+     2026,
+     "Best African Song"
+    ]
+   ]
+  },
+  {
+   "slug": "ayra-starr",
+   "name": "Ayra Starr",
+   "countryCodes": [
+    "BJ",
+    "NG"
+   ],
+   "activeFrom": 2018,
+   "died": null,
+   "wikiLanguages": 35,
+   "awards": {
+    "The Headies": [
+     3,
+     26
+    ],
+    "Other awards": [
+     30,
+     59
+    ],
+    "MOBO Awards": [
+     3,
+     5
+    ],
+    "BET Awards": [
+     1,
+     8
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     9
+    ],
+    "Grammy Awards": [
+     0,
+     4
+    ],
+    "Trace Awards": [
+     1,
+     8
+    ],
+    "African Muzik Magazine Awards": [
+     1,
+     4
+    ],
+    "South African Music Awards": [
+     1,
+     1
+    ],
+    "TurnTable Music Awards": [
+     1,
+     1
+    ],
+    "Billboard Music Awards": [
+     0,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ],
+    "Ghana Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Ayra_Starr",
+   "topWins": [
+    [
+     "MOBO Awards",
+     2025,
+     "Best African Music Act"
+    ],
+    [
+     "MOBO Awards",
+     2025,
+     "Best International Act"
+    ],
+    [
+     "MOBO Awards",
+     2026,
+     "Best International Act"
+    ],
+    [
+     "BET Awards",
+     2025,
+     "Best International Act"
+    ]
+   ]
+  },
+  {
+   "slug": "bnxn",
+   "name": "BNXN",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2018,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "The Headies": [
+     2,
+     17
+    ],
+    "African Muzik Magazine Awards": [
+     0,
+     5
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     3
+    ],
+    "Grammy Awards": [
+     0,
+     1
+    ],
+    "City People Awards": [
+     1,
+     1
+    ],
+    "Ghana Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Bnxn",
+   "topWins": [
+    [
+     "The Headies",
+     2022,
+     "Best Rap Single"
+    ],
+    [
+     "The Headies",
+     2022,
+     "Next Rated"
+    ],
+    [
+     "Soundcity MVP Awards",
+     2023,
+     "Best Collaboration"
+    ],
+    [
+     "City People Awards",
+     2020,
+     "Revelation of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "patoranking",
+   "name": "Patoranking",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2009,
+   "died": null,
+   "wikiLanguages": 14,
+   "awards": {
+    "The Headies": [
+     6,
+     17
+    ],
+    "All Africa Music Awards": [
+     1,
+     10
+    ],
+    "Ghana Music Awards": [
+     1,
+     5
+    ],
+    "Soundcity MVP Awards": [
+     2,
+     2
+    ],
+    "Other awards": [
+     5,
+     9
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     4
+    ],
+    "City People Awards": [
+     1,
+     3
+    ],
+    "Channel O Music Video Awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Patoranking",
+   "topWins": [
+    [
+     "All Africa Music Awards",
+     2016,
+     "Best Dancehall Artist"
+    ],
+    [
+     "Ghana Music Awards",
+     2015,
+     "African Artiste of the Year"
+    ],
+    [
+     "MTV Africa Music Awards",
+     2015,
+     "Best New Act"
+    ],
+    [
+     "The Headies",
+     2014,
+     "Next Rated"
+    ]
+   ]
+  },
+  {
+   "slug": "seyi-vibez",
+   "name": "Seyi Vibez",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2014,
+   "died": null,
+   "wikiLanguages": 6,
+   "awards": {
+    "The Headies": [
+     2,
+     12
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Seyi_Vibez",
+   "topWins": [
+    [
+     "The Headies",
+     2023,
+     "Best Collaboration"
+    ],
+    [
+     "The Headies",
+     2023,
+     "Best Street-Hop Artiste"
+    ]
+   ]
+  },
+  {
+   "slug": "victony",
+   "name": "Victony",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": null,
+   "died": null,
+   "wikiLanguages": 6,
+   "awards": {
+    "The Headies": [
+     2,
+     8
+    ],
+    "Soundcity MVP Awards": [
+     0,
+     3
+    ],
+    "Billboard Music Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     3
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Victony",
+   "topWins": [
+    [
+     "The Headies",
+     2023,
+     "Best Recording of the Year"
+    ],
+    [
+     "The Headies",
+     2023,
+     "Headies' Viewer's Choice"
+    ]
+   ]
+  },
+  {
+   "slug": "odumodublvck",
+   "name": "ODUMODUBLVCK",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2017,
+   "died": null,
+   "wikiLanguages": 8,
+   "awards": {
+    "The Headies": [
+     4,
+     19
+    ],
+    "African Muzik Magazine Awards": [
+     1,
+     2
+    ],
+    "Trace Awards": [
+     0,
+     3
+    ],
+    "Ghana Music Awards": [
+     0,
+     2
+    ],
+    "Other awards": [
+     2,
+     2
+    ],
+    "BET Hip Hop Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Odumodublvck",
+   "topWins": [
+    [
+     "The Headies",
+     2023,
+     "Best Rap Single"
+    ],
+    [
+     "The Headies",
+     2023,
+     "Rookie of the Year"
+    ],
+    [
+     "The Headies",
+     2025,
+     "Best Rap Single"
+    ],
+    [
+     "The Headies",
+     2025,
+     "Next Rated"
+    ]
+   ]
+  },
+  {
+   "slug": "tyla",
+   "name": "Tyla",
+   "countryCodes": [
+    "ZA"
+   ],
+   "activeFrom": 2019,
+   "died": null,
+   "wikiLanguages": 51,
+   "awards": {
+    "MTV Video and Europe Music Awards": [
+     5,
+     9
+    ],
+    "South African Music Awards": [
+     5,
+     11
+    ],
+    "American Music Awards": [
+     3,
+     6
+    ],
+    "Billboard Music Awards": [
+     2,
+     10
+    ],
+    "Grammy Awards": [
+     2,
+     2
+    ],
+    "BET Awards": [
+     2,
+     7
+    ],
+    "Other awards": [
+     17,
+     55
+    ],
+    "iHeartRadio Music Awards": [
+     1,
+     7
+    ],
+    "NAACP Image Awards": [
+     1,
+     3
+    ],
+    "Trace Awards": [
+     1,
+     7
+    ],
+    "MOBO Awards": [
+     0,
+     5
+    ],
+    "Soul Train Music Awards": [
+     1,
+     2
+    ],
+    "Billboard honours": [
+     1,
+     1
+    ],
+    "Ghana Music Awards": [
+     0,
+     3
+    ],
+    "All Africa Music Awards": [
+     0,
+     2
+    ],
+    "The Headies": [
+     0,
+     2
+    ],
+    "Brit Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Tyla",
+   "topWins": [
+    [
+     "Grammy Awards",
+     2024,
+     "Best African Music Performance"
+    ],
+    [
+     "Grammy Awards",
+     2026,
+     "Best African Music Performance"
+    ],
+    [
+     "American Music Awards",
+     2025,
+     "Favorite Afrobeats Artist"
+    ],
+    [
+     "American Music Awards",
+     2026,
+     "Best Afrobeats Artist"
+    ]
+   ]
+  },
+  {
+   "slug": "falz",
+   "name": "Falz",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2009,
+   "died": null,
+   "wikiLanguages": 14,
+   "awards": {
+    "The Headies": [
+     6,
+     21
+    ],
+    "BET Awards": [
+     1,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     7
+    ],
+    "Other awards": [
+     3,
+     7
+    ],
+    "City People Awards": [
+     1,
+     2
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ],
+    "Ghana Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Falz",
+   "topWins": [
+    [
+     "BET Awards",
+     2016,
+     "Viewer's Choice Best New International Act"
+    ],
+    [
+     "The Headies",
+     2020,
+     "Best Rap Single"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Best Collabo"
+    ],
+    [
+     "The Headies",
+     2019,
+     "Best Rap Album"
+    ]
+   ]
+  },
+  {
+   "slug": "reekado-banks",
+   "name": "Reekado Banks",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2008,
+   "died": null,
+   "wikiLanguages": 10,
+   "awards": {
+    "The Headies": [
+     2,
+     5
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Reekado_Banks",
+   "topWins": [
+    [
+     "The Headies",
+     2016,
+     "Next Rated"
+    ],
+    [
+     "The Headies",
+     2018,
+     "Hip Hop World Revelation of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "korede-bello",
+   "name": "Korede Bello",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2009,
+   "died": null,
+   "wikiLanguages": 13,
+   "awards": {
+    "The Headies": [
+     1,
+     3
+    ],
+    "Other awards": [
+     3,
+     3
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     3
+    ],
+    "City People Awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Korede_Bello",
+   "topWins": [
+    [
+     "The Headies",
+     2016,
+     "Best Pop Single"
+    ],
+    [
+     "City People Awards",
+     2016,
+     "Pop Artiste of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "teni",
+   "name": "Teni",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2016,
+   "died": null,
+   "wikiLanguages": 14,
+   "awards": {
+    "The Headies": [
+     6,
+     15
+    ],
+    "Soundcity MVP Awards": [
+     2,
+     2
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     1
+    ],
+    "Other awards": [
+     2,
+     2
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Teni_(singer)",
+   "topWins": [
+    [
+     "The Headies",
+     2018,
+     "Rookie of the Year"
+    ],
+    [
+     "The Headies",
+     2019,
+     "Best Pop Single"
+    ],
+    [
+     "The Headies",
+     2019,
+     "Best Vocal Performance (Female)"
+    ],
+    [
+     "The Headies",
+     2019,
+     "Best Recording of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "naira-marley",
+   "name": "Naira Marley",
+   "countryCodes": [
+    "GB",
+    "NG"
+   ],
+   "activeFrom": 2013,
+   "died": null,
+   "wikiLanguages": 15,
+   "awards": {
+    "The Headies": [
+     0,
+     7
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     3
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ],
+    "City People Awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Naira_Marley",
+   "topWins": [
+    [
+     "Soundcity MVP Awards",
+     2020,
+     "Viewers' Choice"
+    ]
+   ]
+  },
+  {
+   "slug": "zlatan",
+   "name": "Zlatan",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2014,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "The Headies": [
+     1,
+     11
+    ],
+    "African Muzik Magazine Awards": [
+     3,
+     3
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ],
+    "Ghana Music Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     3
+    ],
+    "City People Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Zlatan_(musician)",
+   "topWins": [
+    [
+     "The Headies",
+     2019,
+     "Best Collabo"
+    ],
+    [
+     "African Muzik Magazine Awards",
+     2019,
+     "Best New Act"
+    ],
+    [
+     "African Muzik Magazine Awards",
+     2019,
+     "Best Collaboration"
+    ],
+    [
+     "African Muzik Magazine Awards",
+     2019,
+     "Song of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "niniola",
+   "name": "Niniola",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2014,
+   "died": null,
+   "wikiLanguages": 17,
+   "awards": {
+    "All Africa Music Awards": [
+     1,
+     10
+    ],
+    "The Headies": [
+     1,
+     9
+    ],
+    "Other awards": [
+     4,
+     15
+    ],
+    "Soundcity MVP Awards": [
+     0,
+     7
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     4
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "South African Music Awards": [
+     0,
+     1
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ],
+    "African Muzik Magazine Awards": [
+     0,
+     1
+    ],
+    "City People Awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Niniola",
+   "topWins": [
+    [
+     "All Africa Music Awards",
+     2016,
+     "Best African Collaboration for \"Mbilo Mbilo\" (Remix)"
+    ],
+    [
+     "The Headies",
+     2021,
+     "Best Vocal Performance (Female)"
+    ]
+   ]
+  },
+  {
+   "slug": "mi-abaga",
+   "name": "M.I Abaga",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2003,
+   "died": null,
+   "wikiLanguages": 8,
+   "awards": {
+    "The Headies": [
+     7,
+     24
+    ],
+    "Other awards": [
+     8,
+     11
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     1
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "City People Awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/M.I_Abaga",
+   "topWins": [
+    [
+     "The Headies",
+     2008,
+     "Best Rap Single"
+    ],
+    [
+     "MTV Africa Music Awards",
+     2009,
+     "Best New Act"
+    ],
+    [
+     "The Headies",
+     2015,
+     "Best Rap Album"
+    ],
+    [
+     "The Headies",
+     2009,
+     "Best Rap Album"
+    ]
+   ]
+  },
+  {
+   "slug": "naeto-c",
+   "name": "Naeto C",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2006,
+   "died": null,
+   "wikiLanguages": 7,
+   "awards": {
+    "The Headies": [
+     1,
+     10
+    ],
+    "MTV Africa Music Awards": [
+     2,
+     2
+    ],
+    "Channel O Music Video Awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Naeto_C",
+   "topWins": [
+    [
+     "MTV Africa Music Awards",
+     2008,
+     "Best New Musician"
+    ],
+    [
+     "MTV Africa Music Awards",
+     2009,
+     "Best New Artist"
+    ],
+    [
+     "The Headies",
+     2009,
+     "Best Rap Single"
+    ],
+    [
+     "Channel O Music Video Awards",
+     2009,
+     "Video of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "asa",
+   "name": "Aṣa",
+   "countryCodes": [
+    "FR"
+   ],
+   "activeFrom": 2006,
+   "died": null,
+   "wikiLanguages": 23,
+   "awards": {
+    "The Headies": [
+     3,
+     15
+    ],
+    "Other awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Aṣa",
+   "topWins": [
+    [
+     "The Headies",
+     2008,
+     "Album of the Year"
+    ],
+    [
+     "The Headies",
+     2008,
+     "Recording Artiste of the Year"
+    ],
+    [
+     "The Headies",
+     2008,
+     "Best Vocal Performance (Female)"
+    ]
+   ]
+  },
+  {
+   "slug": "banky-w",
+   "name": "Banky W.",
+   "countryCodes": [
+    "US"
+   ],
+   "activeFrom": 2002,
+   "died": null,
+   "wikiLanguages": 17,
+   "awards": {
+    "The Headies": [
+     4,
+     20
+    ],
+    "Other awards": [
+     5,
+     5
+    ],
+    "City People Awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Banky_W.",
+   "topWins": [
+    [
+     "The Headies",
+     2010,
+     "R&B Single of the Year, 2010 Hip Hop World Awards for 'Strong Ting'"
+    ],
+    [
+     "The Headies",
+     2009,
+     "Best Vocal Performance (Male)"
+    ],
+    [
+     "The Headies",
+     2013,
+     "Best R&B Single"
+    ],
+    [
+     "The Headies",
+     2014,
+     "Best Vocal Performance (Female)"
+    ]
+   ]
+  },
+  {
+   "slug": "faze",
+   "name": "Faze",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1995,
+   "died": null,
+   "wikiLanguages": 6,
+   "awards": {
+    "The Headies": [
+     0,
+     6
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Faze_(musician)",
+   "topWins": []
+  },
+  {
+   "slug": "sound-sultan",
+   "name": "Sound Sultan",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1996,
+   "died": 2021,
+   "wikiLanguages": 8,
+   "awards": {
+    "The Headies": [
+     1,
+     7
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Sound_Sultan",
+   "topWins": [
+    [
+     "The Headies",
+     2018,
+     "Best Alternative Song"
+    ]
+   ]
+  },
+  {
+   "slug": "femi-kuti",
+   "name": "Femi Kuti",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1978,
+   "died": null,
+   "wikiLanguages": 29,
+   "awards": {
+    "Grammy Awards": [
+     0,
+     5
+    ],
+    "The Headies": [
+     1,
+     4
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Femi_Kuti",
+   "topWins": [
+    [
+     "The Headies",
+     2012,
+     "Hall of Fame"
+    ]
+   ]
+  },
+  {
+   "slug": "seun-kuti",
+   "name": "Seun Kuti",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": null,
+   "died": null,
+   "wikiLanguages": 21,
+   "awards": {
+    "Grammy Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Seun_Kuti",
+   "topWins": []
+  },
+  {
+   "slug": "ebenezer-obey",
+   "name": "Ebenezer Obey",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1950,
+   "died": null,
+   "wikiLanguages": 12,
+   "awards": {},
+   "source": "https://en.wikipedia.org/wiki/Ebenezer_Obey",
+   "topWins": []
+  },
+  {
+   "slug": "dr-sid",
+   "name": "Dr SID",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2002,
+   "died": null,
+   "wikiLanguages": 6,
+   "awards": {
+    "The Headies": [
+     2,
+     8
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     1
+    ],
+    "Other awards": [
+     2,
+     7
+    ],
+    "City People Awards": [
+     1,
+     1
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Dr_Sid",
+   "topWins": [
+    [
+     "The Headies",
+     2011,
+     "Best Pop Single"
+    ],
+    [
+     "The Headies",
+     2011,
+     "Hip Hop World Revelation of the Year"
+    ],
+    [
+     "Soundcity MVP Awards",
+     2008,
+     "Fresh Video"
+    ],
+    [
+     "City People Awards",
+     null,
+     "Best Collaboration"
+    ]
+   ]
+  },
+  {
+   "slug": "iyanya",
+   "name": "Iyanya",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2008,
+   "died": null,
+   "wikiLanguages": 10,
+   "awards": {
+    "The Headies": [
+     3,
+     11
+    ],
+    "World Music Awards": [
+     0,
+     6
+    ],
+    "African Muzik Magazine Awards": [
+     1,
+     2
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     2
+    ],
+    "Soul Train Music Awards": [
+     0,
+     1
+    ],
+    "Ghana Music Awards": [
+     0,
+     1
+    ],
+    "City People Awards": [
+     0,
+     3
+    ],
+    "Channel O Music Video Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     3
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Iyanya",
+   "topWins": [
+    [
+     "The Headies",
+     2013,
+     "Artist of the Year"
+    ],
+    [
+     "The Headies",
+     2012,
+     "Best Pop Single"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Best Pop Single"
+    ],
+    [
+     "African Muzik Magazine Awards",
+     2014,
+     "Best Dance in a Video"
+    ]
+   ]
+  },
+  {
+   "slug": "lil-kesh",
+   "name": "Lil Kesh",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2012,
+   "died": null,
+   "wikiLanguages": 12,
+   "awards": {
+    "The Headies": [
+     0,
+     6
+    ],
+    "Other awards": [
+     4,
+     6
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     3
+    ],
+    "City People Awards": [
+     1,
+     2
+    ],
+    "African Muzik Magazine Awards": [
+     0,
+     2
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Lil_Kesh",
+   "topWins": [
+    [
+     "City People Awards",
+     2015,
+     "Most Popular Song of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "reminisce",
+   "name": "Reminisce",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2008,
+   "died": null,
+   "wikiLanguages": 3,
+   "awards": {
+    "The Headies": [
+     3,
+     21
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Reminisce_(rapper)",
+   "topWins": [
+    [
+     "The Headies",
+     2011,
+     "Best Street-Hop Artiste"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Best Collabo"
+    ],
+    [
+     "The Headies",
+     2018,
+     "Best Rap Album"
+    ]
+   ]
+  },
+  {
+   "slug": "waje",
+   "name": "Waje",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2007,
+   "died": null,
+   "wikiLanguages": 16,
+   "awards": {
+    "The Headies": [
+     5,
+     14
+    ],
+    "World Music Awards": [
+     4,
+     4
+    ],
+    "Other awards": [
+     7,
+     7
+    ],
+    "Channel O Music Video Awards": [
+     1,
+     1
+    ],
+    "City People Awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Waje",
+   "topWins": [
+    [
+     "The Headies",
+     2010,
+     "Hip Hop World Awards (The Headies) 2010 (Best Vocals)"
+    ],
+    [
+     "World Music Awards",
+     2014,
+     "World Music Awards 2014 (World Best Album) W.A.J.E"
+    ],
+    [
+     "World Music Awards",
+     2014,
+     "World Music Awards 2014 (World Best Live Act)"
+    ],
+    [
+     "World Music Awards",
+     2014,
+     "World Music Awards 2014 (World Best Female Entertainer)"
+    ]
+   ]
+  },
+  {
+   "slug": "omawumi",
+   "name": "Omawumi",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2007,
+   "died": null,
+   "wikiLanguages": 19,
+   "awards": {
+    "The Headies": [
+     3,
+     7
+    ],
+    "Other awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Omawumi",
+   "topWins": [
+    [
+     "The Headies",
+     2009,
+     "Best Vocal Performance (Female)"
+    ],
+    [
+     "The Headies",
+     2009,
+     "Next Rated"
+    ],
+    [
+     "The Headies",
+     2018,
+     "Best Vocal Performance (Female)"
+    ]
+   ]
+  },
+  {
+   "slug": "harrysong",
+   "name": "Harrysong",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2008,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "The Headies": [
+     2,
+     4
+    ],
+    "Other awards": [
+     4,
+     5
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     2
+    ],
+    "Ghana Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Harrysong",
+   "topWins": [
+    [
+     "The Headies",
+     2013,
+     "Most Downloaded Callertune"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Best Pop Single"
+    ]
+   ]
+  },
+  {
+   "slug": "oritse-femi",
+   "name": "Oritse Femi",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2006,
+   "died": null,
+   "wikiLanguages": 5,
+   "awards": {
+    "The Headies": [
+     1,
+     7
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     4
+    ],
+    "City People Awards": [
+     1,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Oritse_Femi",
+   "topWins": [
+    [
+     "The Headies",
+     2014,
+     "Best Street-Hop Artiste"
+    ],
+    [
+     "Nigeria Entertainment Awards",
+     2014,
+     "Indigenous Artist of the Year"
+    ],
+    [
+     "City People Awards",
+     2014,
+     "Most Popular Song of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "r2bees",
+   "name": "R2Bees",
+   "countryCodes": [
+    "GH"
+   ],
+   "activeFrom": 2007,
+   "died": null,
+   "wikiLanguages": 5,
+   "awards": {
+    "Ghana Music Awards": [
+     9,
+     24
+    ],
+    "The Headies": [
+     0,
+     2
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/R2Bees",
+   "topWins": [
+    [
+     "Ghana Music Awards",
+     2014,
+     "Group of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2013,
+     "Artiste of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2013,
+     "Hiplife/Hip Hop Artiste of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2013,
+     "Group of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "efya",
+   "name": "Efya",
+   "countryCodes": [
+    "GH"
+   ],
+   "activeFrom": 2008,
+   "died": null,
+   "wikiLanguages": 10,
+   "awards": {
+    "Ghana Music Awards": [
+     6,
+     20
+    ],
+    "World Music Awards": [
+     0,
+     5
+    ],
+    "African Muzik Magazine Awards": [
+     1,
+     2
+    ],
+    "Other awards": [
+     3,
+     8
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     1
+    ],
+    "City People Awards": [
+     1,
+     2
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Efya",
+   "topWins": [
+    [
+     "Ghana Music Awards",
+     2014,
+     "Best Female Vocal Performance"
+    ],
+    [
+     "Ghana Music Awards",
+     2013,
+     "Best Female Vocal Performance"
+    ],
+    [
+     "Ghana Music Awards",
+     2013,
+     "Record of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2012,
+     "Best Female Vocal Artiste"
+    ]
+   ]
+  },
+  {
+   "slug": "gyakie",
+   "name": "Gyakie",
+   "countryCodes": [
+    "GH"
+   ],
+   "activeFrom": 2019,
+   "died": null,
+   "wikiLanguages": 13,
+   "awards": {
+    "Ghana Music Awards": [
+     2,
+     19
+    ],
+    "The Headies": [
+     1,
+     2
+    ],
+    "Other awards": [
+     3,
+     7
+    ],
+    "All Africa Music Awards": [
+     0,
+     3
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Gyakie",
+   "topWins": [
+    [
+     "Ghana Music Awards",
+     2022,
+     "International Collaboration of the Year"
+    ],
+    [
+     "The Headies",
+     2022,
+     "Best West African Artist of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2023,
+     "Record of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "amaarae",
+   "name": "Amaarae",
+   "countryCodes": [
+    "US"
+   ],
+   "activeFrom": 2010,
+   "died": null,
+   "wikiLanguages": 17,
+   "awards": {
+    "Ghana Music Awards": [
+     0,
+     6
+    ],
+    "The Headies": [
+     0,
+     3
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Amaarae",
+   "topWins": []
+  },
+  {
+   "slug": "kuami-eugene",
+   "name": "Kuami Eugene",
+   "countryCodes": [
+    "GH"
+   ],
+   "activeFrom": 2016,
+   "died": null,
+   "wikiLanguages": 8,
+   "awards": {
+    "Ghana Music Awards": [
+     12,
+     56
+    ],
+    "Other awards": [
+     13,
+     74
+    ],
+    "All Africa Music Awards": [
+     1,
+     2
+    ],
+    "The Headies": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Kuami_Eugene",
+   "topWins": [
+    [
+     "Ghana Music Awards",
+     2020,
+     "Artiste of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2020,
+     "Highlife Artist of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2019,
+     "Highlife Artist of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2019,
+     "Producer of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "samini",
+   "name": "Samini",
+   "countryCodes": [
+    "GH"
+   ],
+   "activeFrom": 1999,
+   "died": null,
+   "wikiLanguages": 5,
+   "awards": {
+    "Ghana Music Awards": [
+     6,
+     23
+    ],
+    "The Headies": [
+     2,
+     2
+    ],
+    "MOBO Awards": [
+     1,
+     1
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     1
+    ],
+    "Channel O Music Video Awards": [
+     1,
+     1
+    ],
+    "Other awards": [
+     3,
+     3
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Samini",
+   "topWins": [
+    [
+     "MOBO Awards",
+     2006,
+     "Best African Act"
+    ],
+    [
+     "The Headies",
+     2010,
+     "Best African Act"
+    ],
+    [
+     "MTV Africa Music Awards",
+     2009,
+     "Best Performer"
+    ],
+    [
+     "Ghana Music Awards",
+     2005,
+     "Artiste of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "angelique-kidjo",
+   "name": "Angélique Kidjo",
+   "countryCodes": [
+    "FR",
+    "BJ"
+   ],
+   "activeFrom": 1982,
+   "died": null,
+   "wikiLanguages": 65,
+   "awards": {
+    "Grammy Awards": [
+     5,
+     20
+    ],
+    "Ghana Music Awards": [
+     4,
+     7
+    ],
+    "MOBO Awards": [
+     1,
+     3
+    ],
+    "NAACP Image Awards": [
+     1,
+     1
+    ],
+    "The Headies": [
+     0,
+     3
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Angélique_Kidjo",
+   "topWins": [
+    [
+     "Grammy Awards",
+     2008,
+     "Best Contemporary World Music Album"
+    ],
+    [
+     "Grammy Awards",
+     2015,
+     "Best Contemporary World Music Album"
+    ],
+    [
+     "Grammy Awards",
+     2016,
+     "Best Contemporary World Music Album"
+    ],
+    [
+     "Grammy Awards",
+     2020,
+     "Best World Music Album"
+    ]
+   ]
+  },
+  {
+   "slug": "sarz",
+   "name": "Sarz",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2007,
+   "died": null,
+   "wikiLanguages": 9,
+   "awards": {
+    "The Headies": [
+     1,
+     11
+    ],
+    "All Africa Music Awards": [
+     0,
+     5
+    ],
+    "Other awards": [
+     2,
+     3
+    ],
+    "City People Awards": [
+     1,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     2
+    ],
+    "Soundcity MVP Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Sarz",
+   "topWins": [
+    [
+     "The Headies",
+     2022,
+     "Producer of the Year"
+    ],
+    [
+     "City People Awards",
+     2013,
+     "Music Producer of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "pheelz",
+   "name": "Pheelz",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2011,
+   "died": null,
+   "wikiLanguages": 8,
+   "awards": {
+    "The Headies": [
+     1,
+     13
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     1
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     2
+    ],
+    "City People Awards": [
+     0,
+     3
+    ],
+    "Other awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Pheelz",
+   "topWins": [
+    [
+     "The Headies",
+     2020,
+     "Producer of the Year"
+    ],
+    [
+     "Soundcity MVP Awards",
+     2023,
+     "Best Collaboration"
+    ]
+   ]
+  },
+  {
+   "slug": "daddy-showkey",
+   "name": "Daddy Showkey",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": null,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {},
+   "source": "https://en.wikipedia.org/wiki/Daddy_Showkey",
+   "topWins": []
+  },
+  {
+   "slug": "eedris-abdulkareem",
+   "name": "Eedris Abdulkareem",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1996,
+   "died": null,
+   "wikiLanguages": 13,
+   "awards": {
+    "The Headies": [
+     1,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Eedris_Abdulkareem",
+   "topWins": [
+    [
+     "The Headies",
+     2021,
+     "Special Recognition Award"
+    ]
+   ]
+  },
+  {
+   "slug": "darey",
+   "name": "Darey",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2004,
+   "died": null,
+   "wikiLanguages": 9,
+   "awards": {
+    "The Headies": [
+     9,
+     15
+    ],
+    "All Africa Music Awards": [
+     3,
+     3
+    ],
+    "Other awards": [
+     15,
+     15
+    ],
+    "Channel O Music Video Awards": [
+     3,
+     3
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Darey",
+   "topWins": [
+    [
+     "The Headies",
+     2011,
+     "Recording of the Year \"The Way You Are\" (The Headies 2011)"
+    ],
+    [
+     "The Headies",
+     2011,
+     "Best R&B Single of the Year \"The Way You Are\" (The Headies 2011)"
+    ],
+    [
+     "The Headies",
+     2011,
+     "Artist of the Year ( The Headies 2011 )"
+    ],
+    [
+     "The Headies",
+     2011,
+     "Best R&B Pop Album – Double Dare (2011 The Headies)"
+    ]
+   ]
+  },
+  {
+   "slug": "vector",
+   "name": "Vector",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2008,
+   "died": null,
+   "wikiLanguages": 5,
+   "awards": {
+    "The Headies": [
+     4,
+     15
+    ],
+    "Other awards": [
+     4,
+     5
+    ],
+    "All Africa Music Awards": [
+     0,
+     3
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Vector_(rapper)",
+   "topWins": [
+    [
+     "The Headies",
+     2015,
+     "Lyricist on the Roll , Best Rap Single"
+    ],
+    [
+     "The Headies",
+     2015,
+     "Best Rap Single"
+    ],
+    [
+     "The Headies",
+     2012,
+     "Best Rap Single"
+    ],
+    [
+     "The Headies",
+     2012,
+     "Lyricist on the Roll"
+    ]
+   ]
+  },
+  {
+   "slug": "libianca",
+   "name": "Libianca",
+   "countryCodes": [
+    "US",
+    "CM"
+   ],
+   "activeFrom": 2019,
+   "died": null,
+   "wikiLanguages": 8,
+   "awards": {
+    "BET Awards": [
+     1,
+     1
+    ],
+    "The Headies": [
+     1,
+     1
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     2
+    ],
+    "Billboard Music Awards": [
+     0,
+     1
+    ],
+    "Ghana Music Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     4
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Libianca",
+   "topWins": [
+    [
+     "BET Awards",
+     2023,
+     "Best New International Act"
+    ],
+    [
+     "The Headies",
+     2023,
+     "Best Central African Artist of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "master-kg",
+   "name": "Master KG",
+   "countryCodes": [
+    "ZA"
+   ],
+   "activeFrom": 2016,
+   "died": null,
+   "wikiLanguages": 18,
+   "awards": {
+    "African Muzik Magazine Awards": [
+     5,
+     6
+    ],
+    "South African Music Awards": [
+     2,
+     6
+    ],
+    "Other awards": [
+     9,
+     17
+    ],
+    "MTV Video and Europe Music Awards": [
+     1,
+     1
+    ],
+    "The Headies": [
+     1,
+     2
+    ],
+    "Ghana Music Awards": [
+     1,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Master_KG",
+   "topWins": [
+    [
+     "MTV Video and Europe Music Awards",
+     2020,
+     "Best African Act"
+    ],
+    [
+     "Ghana Music Awards",
+     2021,
+     "African Artist of the Year"
+    ],
+    [
+     "South African Music Awards",
+     2021,
+     "International Achievement Award"
+    ],
+    [
+     "South African Music Awards",
+     2021,
+     "SAMRO Composer highest Airplay"
+    ]
+   ]
+  },
+  {
+   "slug": "bella-shmurda",
+   "name": "Bella Shmurda",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2017,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "The Headies": [
+     0,
+     3
+    ],
+    "All Africa Music Awards": [
+     0,
+     3
+    ],
+    "City People Awards": [
+     2,
+     3
+    ],
+    "Other awards": [
+     1,
+     2
+    ],
+    "African Muzik Magazine Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Bella_Shmurda",
+   "topWins": [
+    [
+     "City People Awards",
+     2020,
+     "Next Rated (Male)"
+    ],
+    [
+     "City People Awards",
+     2020,
+     "Street Music of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "shallipopi",
+   "name": "Shallipopi",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2010,
+   "died": null,
+   "wikiLanguages": 9,
+   "awards": {
+    "The Headies": [
+     1,
+     9
+    ],
+    "Ghana Music Awards": [
+     0,
+     3
+    ],
+    "BET Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Shallipopi",
+   "topWins": [
+    [
+     "The Headies",
+     2025,
+     "Best Rap Single"
+    ]
+   ]
+  },
+  {
+   "slug": "lojay",
+   "name": "Lojay",
+   "countryCodes": [],
+   "activeFrom": 2016,
+   "died": null,
+   "wikiLanguages": 3,
+   "awards": {
+    "The Headies": [
+     2,
+     7
+    ],
+    "Grammy Awards": [
+     0,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     2
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Lojay",
+   "topWins": [
+    [
+     "The Headies",
+     2022,
+     "Producer of the Year"
+    ],
+    [
+     "The Headies",
+     2025,
+     "Best Vocal Performance (Male)"
+    ]
+   ]
+  },
+  {
+   "slug": "maleek-berry",
+   "name": "Maleek Berry",
+   "countryCodes": [
+    "GB"
+   ],
+   "activeFrom": 2007,
+   "died": null,
+   "wikiLanguages": 5,
+   "awards": {
+    "The Headies": [
+     0,
+     4
+    ],
+    "MOBO Awards": [
+     0,
+     2
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Maleek_Berry",
+   "topWins": []
+  },
+  {
+   "slug": "fave",
+   "name": "Fave",
+   "countryCodes": [],
+   "activeFrom": 2019,
+   "died": null,
+   "wikiLanguages": 3,
+   "awards": {
+    "The Headies": [
+     2,
+     4
+    ],
+    "Soundcity MVP Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Fave_(singer)",
+   "topWins": [
+    [
+     "The Headies",
+     2022,
+     "Rookie of the Year"
+    ],
+    [
+     "The Headies",
+     2023,
+     "Songwriter of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "camidoh",
+   "name": "Camidoh",
+   "countryCodes": [
+    "GH"
+   ],
+   "activeFrom": 2018,
+   "died": null,
+   "wikiLanguages": 3,
+   "awards": {
+    "Ghana Music Awards": [
+     3,
+     14
+    ],
+    "Other awards": [
+     1,
+     7
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "The Headies": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Camidoh",
+   "topWins": [
+    [
+     "Ghana Music Awards",
+     2022,
+     "International Collaboration"
+    ],
+    [
+     "Ghana Music Awards",
+     2023,
+     "International Collaboration of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2023,
+     "Best Afrobeats Song"
+    ]
+   ]
+  },
+  {
+   "slug": "dj-spinall",
+   "name": "SPINALL",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2003,
+   "died": null,
+   "wikiLanguages": 5,
+   "awards": {
+    "African Muzik Magazine Awards": [
+     3,
+     6
+    ],
+    "Other awards": [
+     7,
+     9
+    ],
+    "Nigeria Entertainment Awards": [
+     1,
+     5
+    ],
+    "All Africa Music Awards": [
+     0,
+     4
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     2
+    ],
+    "City People Awards": [
+     2,
+     3
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Spinall",
+   "topWins": [
+    [
+     "African Muzik Magazine Awards",
+     2017,
+     "Best DJ Africa"
+    ],
+    [
+     "African Muzik Magazine Awards",
+     2018,
+     "Best DJ Africa"
+    ],
+    [
+     "African Muzik Magazine Awards",
+     2019,
+     "Best DJ Africa"
+    ],
+    [
+     "Soundcity MVP Awards",
+     2019,
+     "African DJ of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "kcee",
+   "name": "KCee",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1999,
+   "died": null,
+   "wikiLanguages": 12,
+   "awards": {
+    "The Headies": [
+     4,
+     10
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ],
+    "Channel O Music Video Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/KCee",
+   "topWins": [
+    [
+     "The Headies",
+     2013,
+     "Song of the Year"
+    ],
+    [
+     "The Headies",
+     2025,
+     "Special Recognition"
+    ],
+    [
+     "The Headies",
+     2014,
+     "Hip Hop World Revelation of the Year"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Best Pop Single"
+    ]
+   ]
+  },
+  {
+   "slug": "seyi-shay",
+   "name": "Seyi Shay",
+   "countryCodes": [
+    "GB",
+    "NG"
+   ],
+   "activeFrom": 2001,
+   "died": null,
+   "wikiLanguages": 16,
+   "awards": {
+    "The Headies": [
+     1,
+     11
+    ],
+    "World Music Awards": [
+     0,
+     5
+    ],
+    "City People Awards": [
+     1,
+     2
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     2
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ],
+    "Channel O Music Video Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Șèyí",
+   "topWins": [
+    [
+     "The Headies",
+     2019,
+     "Best R&B Single"
+    ],
+    [
+     "City People Awards",
+     2013,
+     "Best New Musician of the Year (Female)"
+    ]
+   ]
+  },
+  {
+   "slug": "chidinma",
+   "name": "Chidinma",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2011,
+   "died": null,
+   "wikiLanguages": 15,
+   "awards": {
+    "Kora Awards": [
+     1,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     7
+    ],
+    "The Headies": [
+     0,
+     2
+    ],
+    "Other awards": [
+     1,
+     5
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ],
+    "City People Awards": [
+     0,
+     3
+    ],
+    "African Muzik Magazine Awards": [
+     0,
+     1
+    ],
+    "Channel O Music Video Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Chidinma",
+   "topWins": [
+    [
+     "Kora Awards",
+     2012,
+     "Best Female West African Act"
+    ]
+   ]
+  },
+  {
+   "slug": "terry-g",
+   "name": "Terry G",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2006,
+   "died": null,
+   "wikiLanguages": 7,
+   "awards": {
+    "The Headies": [
+     0,
+     3
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Terry_G",
+   "topWins": []
+  },
+  {
+   "slug": "dagrin",
+   "name": "DaGrin",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 1994,
+   "died": 2010,
+   "wikiLanguages": 9,
+   "awards": {
+    "The Headies": [
+     2,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Dagrin",
+   "topWins": [
+    [
+     "The Headies",
+     2010,
+     "2010 Hip Hop World Awards – Best Rap Album"
+    ],
+    [
+     "The Headies",
+     2010,
+     "2010 Hip Hop World Awards – Artiste of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "ycee",
+   "name": "Ycee",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2012,
+   "died": null,
+   "wikiLanguages": 8,
+   "awards": {
+    "The Headies": [
+     1,
+     9
+    ],
+    "All Africa Music Awards": [
+     1,
+     2
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     2
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ],
+    "Soundcity MVP Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Ycee",
+   "topWins": [
+    [
+     "All Africa Music Awards",
+     2017,
+     "Best African hip-hop"
+    ],
+    [
+     "The Headies",
+     2016,
+     "Rookie of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "sean-tizzle",
+   "name": "Sean Tizzle",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2013,
+   "died": null,
+   "wikiLanguages": 7,
+   "awards": {
+    "The Headies": [
+     3,
+     5
+    ],
+    "Other awards": [
+     4,
+     4
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Sean_Tizzle",
+   "topWins": [
+    [
+     "The Headies",
+     2013,
+     "Next Rated"
+    ],
+    [
+     "The Headies",
+     2013,
+     "Producer of the Year (D'Tunes)"
+    ],
+    [
+     "The Headies",
+     2014,
+     "Best R&B/Pop Album"
+    ]
+   ]
+  },
+  {
+   "slug": "ladipoe",
+   "name": "Ladipoe",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2014,
+   "died": null,
+   "wikiLanguages": 9,
+   "awards": {
+    "The Headies": [
+     3,
+     10
+    ],
+    "All Africa Music Awards": [
+     0,
+     2
+    ],
+    "BET Hip Hop Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Ladipoe",
+   "topWins": [
+    [
+     "The Headies",
+     2020,
+     "Best Collaboration"
+    ],
+    [
+     "The Headies",
+     2022,
+     "Best Rap Single"
+    ],
+    [
+     "The Headies",
+     2025,
+     "Lyricist on the Roll"
+    ]
+   ]
+  },
+  {
+   "slug": "blaqbonez",
+   "name": "Blaqbonez",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2012,
+   "died": null,
+   "wikiLanguages": 8,
+   "awards": {
+    "The Headies": [
+     2,
+     14
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Blaqbonez",
+   "topWins": [
+    [
+     "The Headies",
+     2023,
+     "Album of the Year"
+    ],
+    [
+     "The Headies",
+     2023,
+     "Best Rap Album"
+    ]
+   ]
+  },
+  {
+   "slug": "cruel-santino",
+   "name": "Cruel Santino",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2016,
+   "died": null,
+   "wikiLanguages": 3,
+   "awards": {
+    "The Headies": [
+     0,
+     2
+    ],
+    "Other awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Cruel_Santino",
+   "topWins": []
+  },
+  {
+   "slug": "eddy-kenzo",
+   "name": "Eddy Kenzo",
+   "countryCodes": [
+    "UG"
+   ],
+   "activeFrom": 2008,
+   "died": null,
+   "wikiLanguages": 11,
+   "awards": {
+    "All Africa Music Awards": [
+     4,
+     4
+    ],
+    "BET Awards": [
+     1,
+     1
+    ],
+    "Other awards": [
+     7,
+     10
+    ],
+    "World Music Awards": [
+     1,
+     1
+    ],
+    "Grammy Awards": [
+     0,
+     2
+    ],
+    "African Muzik Magazine Awards": [
+     1,
+     1
+    ],
+    "The Headies": [
+     0,
+     2
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ],
+    "Channel O Music Video Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Eddy_Kenzo",
+   "topWins": [
+    [
+     "BET Awards",
+     2015,
+     "Viewer's Choice Best New International Artist"
+    ],
+    [
+     "All Africa Music Awards",
+     2016,
+     "Best African Collaboration"
+    ],
+    [
+     "All Africa Music Awards",
+     2017,
+     "Best East African Male Artist"
+    ],
+    [
+     "All Africa Music Awards",
+     2017,
+     "Song of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "harmonize",
+   "name": "Harmonize",
+   "countryCodes": [
+    "TZ"
+   ],
+   "activeFrom": 2015,
+   "died": null,
+   "wikiLanguages": 5,
+   "awards": {
+    "Other awards": [
+     3,
+     3
+    ],
+    "The Headies": [
+     0,
+     2
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "All Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Harmonize_(musician)",
+   "topWins": []
+  },
+  {
+   "slug": "sauti-sol",
+   "name": "Sauti Sol",
+   "countryCodes": [
+    "KE"
+   ],
+   "activeFrom": 2005,
+   "died": null,
+   "wikiLanguages": 6,
+   "awards": {
+    "All Africa Music Awards": [
+     5,
+     14
+    ],
+    "Other awards": [
+     24,
+     52
+    ],
+    "African Muzik Magazine Awards": [
+     2,
+     15
+    ],
+    "Soundcity MVP Awards": [
+     4,
+     6
+    ],
+    "MTV Africa Music Awards": [
+     1,
+     7
+    ],
+    "MTV Video and Europe Music Awards": [
+     1,
+     2
+    ],
+    "Channel O Music Video Awards": [
+     1,
+     4
+    ],
+    "The Headies": [
+     0,
+     5
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     3
+    ],
+    "Kora Awards": [
+     0,
+     1
+    ],
+    "Ghana Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Sauti_Sol",
+   "topWins": [
+    [
+     "MTV Video and Europe Music Awards",
+     2014,
+     "Best African Act"
+    ],
+    [
+     "All Africa Music Awards",
+     2015,
+     "Best African Group"
+    ],
+    [
+     "All Africa Music Awards",
+     2015,
+     "Producer of the Year"
+    ],
+    [
+     "All Africa Music Awards",
+     2019,
+     "Album of the Year in Africa"
+    ]
+   ]
+  },
+  {
+   "slug": "sho-madjozi",
+   "name": "Sho Madjozi",
+   "countryCodes": [
+    "ZA"
+   ],
+   "activeFrom": 2016,
+   "died": null,
+   "wikiLanguages": 16,
+   "awards": {
+    "South African Music Awards": [
+     2,
+     4
+    ],
+    "BET Awards": [
+     1,
+     2
+    ],
+    "Other awards": [
+     4,
+     8
+    ],
+    "All Africa Music Awards": [
+     0,
+     3
+    ],
+    "MTV Africa Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Sho_Madjozi",
+   "topWins": [
+    [
+     "BET Awards",
+     2019,
+     "Best New International Act"
+    ],
+    [
+     "South African Music Awards",
+     2019,
+     "Female Artist of the Year"
+    ],
+    [
+     "South African Music Awards",
+     2019,
+     "Best Newcomer"
+    ]
+   ]
+  },
+  {
+   "slug": "young-jonn",
+   "name": "Young Jonn",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2010,
+   "died": null,
+   "wikiLanguages": 10,
+   "awards": {
+    "The Headies": [
+     1,
+     9
+    ],
+    "Soundcity MVP Awards": [
+     1,
+     1
+    ],
+    "Nigeria Entertainment Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Young_Jonn",
+   "topWins": [
+    [
+     "The Headies",
+     2016,
+     "Producer of the Year"
+    ],
+    [
+     "Soundcity MVP Awards",
+     2017,
+     "African Producer of the Year"
+    ]
+   ]
+  },
+  {
+   "slug": "mavo",
+   "name": "Mavo",
+   "countryCodes": [],
+   "activeFrom": 2023,
+   "died": null,
+   "wikiLanguages": 1,
+   "awards": {
+    "The Headies": [
+     0,
+     7
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Mavo_(musician)",
+   "topWins": []
+  },
+  {
+   "slug": "moliy",
+   "name": "MOLIY",
+   "countryCodes": [
+    "US",
+    "GH"
+   ],
+   "activeFrom": 2020,
+   "died": null,
+   "wikiLanguages": 9,
+   "awards": {
+    "Ghana Music Awards": [
+     2,
+     6
+    ],
+    "iHeartRadio Music Awards": [
+     1,
+     3
+    ],
+    "American Music Awards": [
+     0,
+     1
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "The Headies": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Moliy",
+   "topWins": [
+    [
+     "iHeartRadio Music Awards",
+     2026,
+     "World Artist of the Year"
+    ],
+    [
+     "Ghana Music Awards",
+     2026,
+     "Best Reggae/Dancehall Song"
+    ],
+    [
+     "Ghana Music Awards",
+     2026,
+     "Best International Collaboration of The Year"
+    ]
+   ]
+  },
+  {
+   "slug": "darkoo",
+   "name": "Darkoo",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2017,
+   "died": null,
+   "wikiLanguages": 5,
+   "awards": {
+    "Ghana Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Darkoo",
+   "topWins": []
+  },
+  {
+   "slug": "shoday",
+   "name": "Shoday",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2012,
+   "died": null,
+   "wikiLanguages": 1,
+   "awards": {
+    "The Headies": [
+     0,
+     5
+    ],
+    "Ghana Music Awards": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Shoday",
+   "topWins": []
+  },
+  {
+   "slug": "jazzwrld",
+   "name": "JAZZWRLD",
+   "countryCodes": [],
+   "activeFrom": null,
+   "died": null,
+   "wikiLanguages": null,
+   "awards": {
+    "The Headies": [
+     0,
+     1
+    ]
+   },
+   "source": null,
+   "topWins": []
+  },
+  {
+   "slug": "odeal",
+   "name": "Odeal",
+   "countryCodes": [],
+   "activeFrom": 2014,
+   "died": null,
+   "wikiLanguages": 1,
+   "awards": {
+    "MOBO Awards": [
+     2,
+     3
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "The Headies": [
+     0,
+     1
+    ],
+    "Other awards": [
+     1,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Odeal",
+   "topWins": [
+    [
+     "MOBO Awards",
+     2025,
+     "Best R&B/Soul Act"
+    ],
+    [
+     "MOBO Awards",
+     2025,
+     "Best Newcomer"
+    ]
+   ]
+  },
+  {
+   "slug": "khaid",
+   "name": "Khaid",
+   "countryCodes": [
+    "NG"
+   ],
+   "activeFrom": 2022,
+   "died": null,
+   "wikiLanguages": 6,
+   "awards": {
+    "The Headies": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Khaid",
+   "topWins": []
+  },
+  {
+   "slug": "focalistic",
+   "name": "Focalistic",
+   "countryCodes": [
+    "ZA"
+   ],
+   "activeFrom": 2016,
+   "died": null,
+   "wikiLanguages": 9,
+   "awards": {
+    "The Headies": [
+     2,
+     2
+    ],
+    "African Muzik Magazine Awards": [
+     2,
+     3
+    ],
+    "All Africa Music Awards": [
+     0,
+     8
+    ],
+    "Ghana Music Awards": [
+     0,
+     2
+    ],
+    "BET Awards": [
+     0,
+     1
+    ],
+    "MTV Video and Europe Music Awards": [
+     0,
+     1
+    ],
+    "South African Music Awards": [
+     0,
+     1
+    ],
+    "Other awards": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Focalistic",
+   "topWins": [
+    [
+     "The Headies",
+     2022,
+     "Best Southern African Artiste Of The Year"
+    ],
+    [
+     "The Headies",
+     2023,
+     "Best Southern African Artiste Of The Year"
+    ],
+    [
+     "African Muzik Magazine Awards",
+     2021,
+     "Best Collaboration"
+    ],
+    [
+     "African Muzik Magazine Awards",
+     2021,
+     "Best Male Southern Africa"
+    ]
+   ]
+  },
+  {
+   "slug": "ciza",
+   "name": "CIZA",
+   "countryCodes": [],
+   "activeFrom": 2019,
+   "died": null,
+   "wikiLanguages": 1,
+   "awards": {
+    "The Headies": [
+     0,
+     1
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Ciza",
+   "topWins": []
+  },
+  {
+   "slug": "uncle-waffles",
+   "name": "Uncle Waffles",
+   "countryCodes": [
+    "SZ"
+   ],
+   "activeFrom": 2020,
+   "died": null,
+   "wikiLanguages": 9,
+   "awards": {
+    "Other awards": [
+     2,
+     12
+    ],
+    "BET Awards": [
+     0,
+     2
+    ],
+    "The Headies": [
+     0,
+     2
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Uncle_Waffles",
+   "topWins": []
+  },
+  {
+   "slug": "fola",
+   "name": "FOLA",
+   "countryCodes": [],
+   "activeFrom": null,
+   "died": null,
+   "wikiLanguages": 1,
+   "awards": {
+    "The Headies": [
+     0,
+     10
+    ]
+   },
+   "source": "https://en.wikipedia.org/wiki/Fola_(singer)",
+   "topWins": []
+  }
+ ]
+}

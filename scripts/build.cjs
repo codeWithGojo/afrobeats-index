@@ -23,6 +23,7 @@ require('./render-routes.cjs');
 require('./render-upcoming.cjs');
 require('./render-rankings.cjs');
 require('./render-boards.cjs');
+require('./render-breakout.cjs');
 require('./render-stats.cjs');
 require('./render-my-index.cjs');
 require('./render-sponsors.cjs');

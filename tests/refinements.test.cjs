@@ -29,6 +29,6 @@ test('legacy email callbacks arriving at the homepage reach account without losi
 test('all-time rows use local portraits including the shared final rank',()=>{
  const page=fs.readFileSync('all-time.html','utf8').split('<!-- ALL-TIME -->')[1].split('<!--')[0];
  const rows=page.split('\n    <div class="flex items-center').slice(1);
- assert.equal(rows.length,47);
- for(const row of rows){const name=row.match(/<h3[^>]*>(.*?)<\/h3>/)?.[1];assert.ok(row.includes('<img'),name+' has no portrait');for(const [,path] of row.matchAll(/<img[^>]*src="([^"]+)"/g))assert.ok(fs.existsSync(path.replace(/^\//,'')),path);}
+ assert.equal(rows.length,97);
+ for(const row of rows){const name=row.match(/<h3[^>]*>(.*?)<\/h3>/)?.[1];assert.ok(row.includes('<img')||(row.includes('EVIDENCE SCORE')&&/<span aria-hidden="true">[^<]{1,2}<\/span>/.test(row)),name+' has no portrait or initials');for(const [,path] of row.matchAll(/<img[^>]*src="([^"]+)"/g))assert.ok(fs.existsSync(path.replace(/^\//,'')),path);}
 });

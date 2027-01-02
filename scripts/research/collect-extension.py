@@ -157,7 +157,7 @@ def main():
   old=kept.get(m['spotifyId'],{})
   try:l=ledger(m['spotifyId'])
   except Exception as e:l={'url':f"https://kworb.net/spotify/artist/{m['spotifyId']}_songs.html",'error':str(e)}
-  candidates.append({**{k:old.get(k) for k in ['image','imageCredit','bio','bioSource','editorialScore','reviewedAt']},'slug':old.get('slug') or slugify(m['name']),'name':m['name'],'spotifyId':m['spotifyId'],'country':m['country'],'countryCodes':m.get('countryCodes',[]),
+  candidates.append({**{k:old.get(k) for k in ['image','imageCredit','bio','bioSource','editorialScore','reviewedAt']},'slug':old.get('slug') or m.get('slug') or slugify(m['name']),'name':m['name'],'spotifyId':m['spotifyId'],'country':m['country'],'countryCodes':m.get('countryCodes',[]),
    'identity':{'source':m['identitySource'],'match':'manual','checkedAt':NOW},'photoSource':None,'allTime':None,'charts':[],'streams':l,'addedAt':old.get('addedAt') or NOW[:10]})
  out={'note':'Current 100 extension candidates. Collected by scripts/research/collect-extension.py. Editors complete bio, bioSource, editorialScore (0-100), reviewedAt, image (webp) and imageCredit; until then the artist ranks as provisional.',
   'checkedAt':NOW,'pool':[{'chart':c['code'],'url':c['url'],'date':c['date'],'artists':len(c['artists'])} for c in charts],

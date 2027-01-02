@@ -1,12 +1,11 @@
 # Phase 1: Data trust
 
-Net worth is sorted by numeric USD range midpoint. Scores and stream counts remain unchanged. All-Time has 52 named artists in 50 placements; the final collective entry is retained because separate scores do not exist. Big 3 scores are missing and displayed as unpublished. Archive uses all 50 structured Current profiles with no hobby/fun-fact fields.
+Net worth is sorted by numeric USD range midpoint. Scores and stream counts remain unchanged. All-Time has 102 named artists in 100 placements; the final collective entry is retained because separate scores do not exist. Big 3 scores are missing and displayed as unpublished. Archive uses all 50 structured Current profiles with no hobby/fun-fact fields.
 
 Dates come from source snapshots, or a content hash change for editorial sections. Rebuilds alone do not refresh editorial dates. A content revision is not a data verification.
 
 ## Older than 14 days
 - Net Worth: 24 Aug 2026 (source snapshot)
-- Discussion: 28 Nov 2026 (content revision)
 - Artists to Watch: 9 Nov 2026 (directory revision)
 - Newsletter: 25 Oct 2026 (source snapshot)
 - Receipt newsletter: 25 Oct 2026 (source snapshot)

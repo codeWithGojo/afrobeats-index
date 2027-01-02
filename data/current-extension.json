@@ -1,6 +1,6 @@
 {
  "note": "Current 100 extension candidates. Collected by scripts/research/collect-extension.py. Editors complete bio, bioSource, editorialScore (0-100), reviewedAt, image (webp) and imageCredit; until then the artist ranks as provisional.",
- "checkedAt": "2027-01-02T04:42:39+00:00",
+ "checkedAt": "2027-01-02T11:46:43+00:00",
  "pool": [
   {
    "chart": "NG",
@@ -29,7 +29,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/DJ_Zinhle",
     "description": "South African DJ and producer",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Zinhle%20dj.jpg",
    "image": null,
@@ -70,7 +70,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Young_Stunna",
     "description": "South African singer",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -111,7 +111,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/DJ_Maphorisa",
     "description": "South African record producer, DJ, musician",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -159,7 +159,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Tyler_ICU",
     "description": "South African record producer",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -200,7 +200,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Sjava",
     "description": "South African singer, rapper and actor",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -241,7 +241,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Naledi_Aphiwe",
     "description": "South African internet celebrity and singer",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -282,7 +282,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Mayorkun",
     "description": "Nigerian Singer, Songwriter and pianist",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Mayorkun%20Photo.jpeg",
    "image": null,
@@ -323,7 +323,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Dlala_Thukzin",
     "description": "South African Dance Music Producer",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -365,7 +365,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Mr_Eazi",
     "description": "Nigerian singer-songwriter (born 1991)",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Mr%20Eazi.png",
    "image": null,
@@ -406,7 +406,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Lwah_Ndlunkulu",
     "description": "musical artist",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -447,7 +447,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Boohle",
     "description": "South African singer",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -488,7 +488,7 @@
     "wikipedia": null,
     "description": "Singer",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -529,7 +529,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Zaylevelten",
     "description": "Nigerian singer (born 2003)",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -570,7 +570,7 @@
     "wikipedia": null,
     "description": null,
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -611,7 +611,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Kabza_de_Small",
     "description": "South African producer and DJ (born 1992)",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -659,7 +659,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Nkosazana_Daughter",
     "description": "Musical artist",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Nkosazana%20Daughter%20at%20SXSW%202025%2002.jpg",
    "image": null,
@@ -701,7 +701,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Zee_Nxumalo",
     "description": "Swati-South African singer and songwriter",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -742,7 +742,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Tiakola",
     "description": "French singer",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/TiakolaConcert.jpg",
    "image": null,
@@ -763,9 +763,9 @@
    ],
    "streams": {
     "url": "https://kworb.net/spotify/artist/3vUMXQ9kPnZAQkMkZZ7Hfh_songs.html",
-    "source_date": "2026-12-30",
-    "total": 4584004404,
-    "daily": 4475002,
+    "source_date": "2027-01-01",
+    "total": 4593672892,
+    "daily": 4797879,
     "count": 153
    },
    "addedAt": "2027-01-02"
@@ -783,7 +783,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Simmy",
     "description": "South African singer-songwriter",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Simmy.png",
    "image": null,
@@ -824,7 +824,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Babalwa_M",
     "description": "South African singer-songwriter",
     "match": "name",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -865,7 +865,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/TxC",
     "description": "South African DJ and record production duo",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -906,7 +906,7 @@
     "wikipedia": null,
     "description": "South African musician",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": null,
    "image": null,
@@ -947,7 +947,7 @@
     "wikipedia": "https://en.wikipedia.org/wiki/D%27banj",
     "description": "Nigerian singer",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/D%27banjawards.jpg",
    "image": "/artists/d-banj.jpg",
@@ -983,13 +983,13 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Yemi_Alade",
     "description": "Nigerian singer and songwriter",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Yemi%20Alade%20studio%20portrait.jpg",
    "image": "yemialade.jpg",
    "imageCredit": "Existing All-Time portrait; see data/alltime-portrait-sources.json",
    "allTime": {
-    "rank": 14,
+    "rank": 16,
     "blurb": "Johnny. Africa’s biggest female touring act for years."
    },
    "bio": null,
@@ -1019,13 +1019,13 @@
     "wikipedia": "https://en.wikipedia.org/wiki/Sarkodie_(rapper)",
     "description": "Ghanaian rapper, songwriter, and entrepreneur (born 1985)",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Sarkodie-1%20%28cropped%29.jpg",
    "image": "/artists/sarkodie.jpg",
    "imageCredit": "Existing All-Time portrait; see data/alltime-portrait-sources.json",
    "allTime": {
-    "rank": 22,
+    "rank": 18,
     "blurb": "Technical excellence and longevity."
    },
    "bio": null,
@@ -1043,6 +1043,387 @@
    "addedAt": "2026-11-27"
   },
   {
+   "slug": "patoranking",
+   "name": "Patoranking",
+   "spotifyId": "2hKQc001G7ggs3ZyxMdkGq",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q17198434",
+    "wikipedia": "https://en.wikipedia.org/wiki/Patoranking",
+    "description": "Nigerian singer-songwriter",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Patoranking%20%282019%29.png",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 34,
+    "blurb": "18 award wins from 53 nominations. Broke through with Girlie O."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/2hKQc001G7ggs3ZyxMdkGq_songs.html",
+    "source_date": "2026-11-26",
+    "total": 470491660,
+    "daily": 229632,
+    "count": 86
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "sauti-sol",
+   "name": "Sauti Sol",
+   "spotifyId": "4Rj9lQm9oSiMlirgpsM6eo",
+   "country": "Kenya",
+   "countryCodes": [
+    "KE"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q7427621",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sauti_Sol",
+    "description": "Kenyan afro-pop band formed in Nairobi",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Sauti-Sol.jpg",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 35,
+    "blurb": "38 award wins from 111 nominations. Broke through with Lazizi."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/4Rj9lQm9oSiMlirgpsM6eo_songs.html",
+    "source_date": "2026-11-29",
+    "total": 231791841,
+    "daily": 166036,
+    "count": 77
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "eddy-kenzo",
+   "name": "Eddy Kenzo",
+   "spotifyId": "3eTpitQsrNQdmkQJHS2v2j",
+   "country": "Uganda",
+   "countryCodes": [
+    "UG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q16728749",
+    "wikipedia": "https://en.wikipedia.org/wiki/Eddy_Kenzo",
+    "description": "Ugandan musician",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Eddy%20Kenzo%20at%2097.7%20Record%20FM%20%28cropped%29.jpg",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 37,
+    "blurb": "14 award wins from 23 nominations. Broke through with Sitya Loss."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/3eTpitQsrNQdmkQJHS2v2j_songs.html",
+    "error": "HTTP Error 404: Not Found"
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "waje",
+   "name": "Waje",
+   "spotifyId": "6RaKdMfhnMdLFXvsWSZaa0",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q13140891",
+    "wikipedia": "https://en.wikipedia.org/wiki/Waje",
+    "description": "Nigerian musician",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Wajeh.jpg",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 38,
+    "blurb": "18 award wins from 27 nominations. Broke through with Omoge Mi."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/6RaKdMfhnMdLFXvsWSZaa0_songs.html",
+    "error": "HTTP Error 404: Not Found"
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "falz",
+   "name": "Falz",
+   "spotifyId": "2s187JqHC9kipPLBLWXubl",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q21535528",
+    "wikipedia": "https://en.wikipedia.org/wiki/Falz",
+    "description": "Nigerian rapper, songwriter, and actor",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Falz.png",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 40,
+    "blurb": "11 award wins from 40 nominations. Broke through with Marry Me."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/2s187JqHC9kipPLBLWXubl_songs.html",
+    "source_date": "2026-09-26",
+    "total": 158481984,
+    "daily": 89747,
+    "count": 110
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "niniola",
+   "name": "Niniola",
+   "spotifyId": "5MEHQvTW53C0ccsuxdZobQ",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q24255698",
+    "wikipedia": "https://en.wikipedia.org/wiki/Niniola",
+    "description": "Nigerian singer-songwriter",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Niniola%20Nigerian%20Singer%20songwriter.png",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 41,
+    "blurb": "6 award wins from 51 nominations. Broke through with Ibadi."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/5MEHQvTW53C0ccsuxdZobQ_songs.html",
+    "source_date": "2026-02-24",
+    "total": 81769489,
+    "daily": 18875,
+    "count": 60
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "master-kg",
+   "name": "Master KG",
+   "spotifyId": "523y9KSneKh6APd1hKxLuF",
+   "country": "South Africa",
+   "countryCodes": [
+    "ZA"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q87368609",
+    "wikipedia": "https://en.wikipedia.org/wiki/Master_KG",
+    "description": "music artist and producer",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 42,
+    "blurb": "19 award wins from 34 nominations. Broke through with Jerusalema."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/523y9KSneKh6APd1hKxLuF_songs.html",
+    "source_date": "2026-12-25",
+    "total": 1058297270,
+    "daily": 323062,
+    "count": 61
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "samini",
+   "name": "Samini",
+   "spotifyId": "10Cql6DpInZY5O6TBw2m4l",
+   "country": "Ghana",
+   "countryCodes": [
+    "GH"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q7409469",
+    "wikipedia": "https://en.wikipedia.org/wiki/Samini",
+    "description": "Ghanaian singer",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 45,
+    "blurb": "14 award wins from 32 nominations. Broke through with Linda."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/10Cql6DpInZY5O6TBw2m4l_songs.html",
+    "error": "HTTP Error 404: Not Found"
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "iyanya",
+   "name": "Iyanya",
+   "spotifyId": "3ZUn6LYxdmmPYQqBhFWI3h",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q16203843",
+    "wikipedia": "https://en.wikipedia.org/wiki/Iyanya",
+    "description": "Nigerian singer",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Iyanya%20studio%20image-without%20logo.jpg",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 48,
+    "blurb": "5 award wins from 30 nominations. Broke through with Kukere."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/3ZUn6LYxdmmPYQqBhFWI3h_songs.html",
+    "source_date": "2026-09-28",
+    "total": 140291333,
+    "daily": 52635,
+    "count": 64
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "efya",
+   "name": "Efya",
+   "spotifyId": "1dlInrJwE0KSP9hZ0ALsI6",
+   "country": "Ghana",
+   "countryCodes": [
+    "GH"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q16208867",
+    "wikipedia": "https://en.wikipedia.org/wiki/Efya",
+    "description": "Ghanaian musician and actress",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Efya%20at%20an%20event.jpg",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 49,
+    "blurb": "12 award wins from 39 nominations. Broke through with Best in Me."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/1dlInrJwE0KSP9hZ0ALsI6_songs.html",
+    "error": "HTTP Error 404: Not Found"
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "mi-abaga",
+   "name": "M.I Abaga",
+   "spotifyId": "0obuUG86gXYcMtRMNKaYKL",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q6712192",
+    "wikipedia": "https://en.wikipedia.org/wiki/M.I_Abaga",
+    "description": "Nigerian rapper, singer and record producer",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/M.I%20Abaga%20%28cropped%29.jpg",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 51,
+    "blurb": "17 award wins from 38 nominations. Broke through with Crowd Mentality."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/0obuUG86gXYcMtRMNKaYKL_songs.html",
+    "error": "HTTP Error 404: Not Found"
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
    "slug": "kidi",
    "name": "KiDi",
    "spotifyId": "14PimM6ohO2gYftuwTam9V",
@@ -1055,13 +1436,13 @@
     "wikipedia": "https://en.wikipedia.org/wiki/KiDi",
     "description": "Ghanaian musician",
     "match": "spotify-id",
-    "checkedAt": "2027-01-02T04:42:39+00:00"
+    "checkedAt": "2027-01-02T11:46:43+00:00"
    },
    "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Kidi%20at%203%20Music%20Awards%2022%2045.jpg",
    "image": "/artists/kidi.jpg",
    "imageCredit": "Existing All-Time portrait; see data/alltime-portrait-sources.json",
    "allTime": {
-    "rank": 40,
+    "rank": 58,
     "blurb": "Ghana-Nigeria crossover appeal."
    },
    "bio": null,
@@ -1077,9 +1458,1060 @@
     "count": 59
    },
    "addedAt": "2026-11-27"
+  },
+  {
+   "slug": "sho-madjozi",
+   "name": "Sho Madjozi",
+   "spotifyId": "08V2vgJBY6VLoUPWlznRKo",
+   "country": "South Africa",
+   "countryCodes": [
+    "ZA"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q33141631",
+    "wikipedia": "https://en.wikipedia.org/wiki/Sho_Madjozi",
+    "description": "South African rapper, singer, songwriter, actress and poet",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Sho%20Madjozi%20March%202019.png",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 61,
+    "blurb": "7 award wins from 18 nominations. Broke through with Dumi HiPhone."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/08V2vgJBY6VLoUPWlznRKo_songs.html",
+    "error": "HTTP Error 404: Not Found"
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "harrysong",
+   "name": "Harrysong",
+   "spotifyId": "3hflm7FUsWEKbI0fRnaW20",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q21127453",
+    "wikipedia": "https://en.wikipedia.org/wiki/Harrysong",
+    "description": "Nigerian singer-songwriter",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Faces%20at%20AMVCA%202020%2046.jpg",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 78,
+    "blurb": "6 award wins from 12 nominations. Broke through with Mandela."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/3hflm7FUsWEKbI0fRnaW20_songs.html",
+    "error": "HTTP Error 404: Not Found"
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "ladipoe",
+   "name": "Ladipoe",
+   "spotifyId": "379IT6Szv0zgnw4xrdu4mu",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q64745647",
+    "wikipedia": "https://en.wikipedia.org/wiki/Ladipoe",
+    "description": "Nigerian rapper and singer (born 1985)",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Nigerian%20Musician%20Ladipoe%2001.jpg",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 91,
+    "blurb": "3 award wins from 14 nominations. Broke through with Feel Alright."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/379IT6Szv0zgnw4xrdu4mu_songs.html",
+    "source_date": "2026-11-29",
+    "total": 307736995,
+    "daily": 178421,
+    "count": 55
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "slug": "seun-kuti",
+   "name": "Seun Kuti",
+   "spotifyId": "1GQur7dDvAWhKT9u9YwBJZ",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "wikidata": "http://www.wikidata.org/entity/Q3111214",
+    "wikipedia": "https://en.wikipedia.org/wiki/Seun_Kuti",
+    "description": "Nigerian musician",
+    "match": "spotify-id",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": "http://commons.wikimedia.org/wiki/Special:FilePath/Seun%20Kuti%20%26%20Egypt%2080%20Rudolstadt%20%2815%29.jpg",
+   "image": null,
+   "imageCredit": null,
+   "allTime": {
+    "rank": 92,
+    "blurb": "0 award wins from 1 nominations. Broke through with Many Things."
+   },
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/1GQur7dDvAWhKT9u9YwBJZ_songs.html",
+    "source_date": "2026-04-27",
+    "total": 81944074,
+    "daily": 39670,
+    "count": 44
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "p-square",
+   "name": "P-Square",
+   "spotifyId": "42IUN9kTPdUdI1kre6L7Wk",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/P-Square",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/42IUN9kTPdUdI1kre6L7Wk_songs.html",
+    "source_date": "2026-12-25",
+    "total": 609450641,
+    "daily": 534802,
+    "count": 90
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "wande-coal",
+   "name": "Wande Coal",
+   "spotifyId": "1fYVmAFB7sC7eDoF3mJXla",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Wande_Coal",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/1fYVmAFB7sC7eDoF3mJXla_songs.html",
+    "source_date": "2026-12-24",
+    "total": 649331898,
+    "daily": 382596,
+    "count": 106
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "flavour",
+   "name": "Flavour",
+   "spotifyId": "0oKNR4ahj1CPnK2kQmbOfo",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Flavour_(musician)",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/0oKNR4ahj1CPnK2kQmbOfo_songs.html",
+    "source_date": "2026-12-29",
+    "total": 375920438,
+    "daily": 271322,
+    "count": 162
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "runtown",
+   "name": "Runtown",
+   "spotifyId": "6mMtnxEQkYoY5FfJIQ9Rhb",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Runtown",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/6mMtnxEQkYoY5FfJIQ9Rhb_songs.html",
+    "source_date": "2026-12-25",
+    "total": 574281051,
+    "daily": 621443,
+    "count": 86
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "simi",
+   "name": "Simi",
+   "spotifyId": "4Ns55iOSe1Im2WU2e1Eym0",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Simi_(singer)",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/4Ns55iOSe1Im2WU2e1Eym0_songs.html",
+    "source_date": "2026-11-29",
+    "total": 352974044,
+    "daily": 239556,
+    "count": 96
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "fuse-odg",
+   "name": "Fuse ODG",
+   "spotifyId": "374sWpAJsbZckf98df2jJJ",
+   "country": "Ghana / UK",
+   "countryCodes": [
+    "GH",
+    "GB"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Fuse_ODG",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/374sWpAJsbZckf98df2jJJ_songs.html",
+    "source_date": "2026-11-29",
+    "total": 2132460291,
+    "daily": 376200,
+    "count": 50
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "afro-b",
+   "name": "Afro B",
+   "spotifyId": "7oMRcCu0OYSCtCyS3P37iC",
+   "country": "Ivory Coast / UK",
+   "countryCodes": [
+    "CI",
+    "GB"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Afro_B",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/7oMRcCu0OYSCtCyS3P37iC_songs.html",
+    "source_date": "2026-09-16",
+    "total": 486468182,
+    "daily": 81100,
+    "count": 63
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "skales",
+   "name": "Skales",
+   "spotifyId": "1ixqGowpDM21RwyJmJ7hpv",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Skales",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/1ixqGowpDM21RwyJmJ7hpv_songs.html",
+    "source_date": "2026-11-25",
+    "total": 196827787,
+    "daily": 153290,
+    "count": 72
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "reekado-banks",
+   "name": "Reekado Banks",
+   "spotifyId": "3bxZkzk0PLHcetO9o4oxXn",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Reekado_Banks",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/3bxZkzk0PLHcetO9o4oxXn_songs.html",
+    "source_date": "2026-10-28",
+    "total": 169604367,
+    "daily": 119237,
+    "count": 67
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "teni",
+   "name": "Teni",
+   "spotifyId": "3ukrG1BmfEiuo0KDj8YTTS",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Teni_(singer)",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/3ukrG1BmfEiuo0KDj8YTTS_songs.html",
+    "source_date": "2026-12-28",
+    "total": 272300339,
+    "daily": 277355,
+    "count": 75
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "naira-marley",
+   "name": "Naira Marley",
+   "spotifyId": "5DfaMudUwkoz6TAPYifqkJ",
+   "country": "UK / Nigeria",
+   "countryCodes": [
+    "GB",
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Naira_Marley",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/5DfaMudUwkoz6TAPYifqkJ_songs.html",
+    "source_date": "2026-12-25",
+    "total": 358132831,
+    "daily": 344688,
+    "count": 49
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "lil-kesh",
+   "name": "Lil Kesh",
+   "spotifyId": "38XiDu0kK3Z5jdHUDqBzNT",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Lil_Kesh",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/38XiDu0kK3Z5jdHUDqBzNT_songs.html",
+    "source_date": "2026-12-13",
+    "total": 167061884,
+    "daily": 218772,
+    "count": 55
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "r2bees",
+   "name": "R2Bees",
+   "spotifyId": "0LFsP7WPfu5inz9a1amcE4",
+   "country": "Ghana",
+   "countryCodes": [
+    "GH"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/R2Bees",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/0LFsP7WPfu5inz9a1amcE4_songs.html",
+    "source_date": "2026-12-24",
+    "total": 223574868,
+    "daily": 252796,
+    "count": 58
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "gyakie",
+   "name": "Gyakie",
+   "spotifyId": "1zO1FWFxxNUCqUuGATxZQZ",
+   "country": "Ghana",
+   "countryCodes": [
+    "GH"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Gyakie",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/1zO1FWFxxNUCqUuGATxZQZ_songs.html",
+    "source_date": "2026-12-09",
+    "total": 503293018,
+    "daily": 483723,
+    "count": 48
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "angelique-kidjo",
+   "name": "Angélique Kidjo",
+   "spotifyId": "51qUDJb5AtQX6jIL4VJx6M",
+   "country": "France / Benin",
+   "countryCodes": [
+    "FR",
+    "BJ"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Angélique_Kidjo",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/51qUDJb5AtQX6jIL4VJx6M_songs.html",
+    "source_date": "2026-06-06",
+    "total": 141150617,
+    "daily": 78154,
+    "count": 135
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "pheelz",
+   "name": "Pheelz",
+   "spotifyId": "5Jv1MsZBh0sqokFq7pU8Xg",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Pheelz",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/5Jv1MsZBh0sqokFq7pU8Xg_songs.html",
+    "source_date": "2026-12-12",
+    "total": 510653720,
+    "daily": 221147,
+    "count": 64
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "libianca",
+   "name": "Libianca",
+   "spotifyId": "7kjSuFGKhLm8b5qXoMhRkJ",
+   "country": "US / Cameroon",
+   "countryCodes": [
+    "US",
+    "CM"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Libianca",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/7kjSuFGKhLm8b5qXoMhRkJ_songs.html",
+    "source_date": "2026-12-23",
+    "total": 1290534774,
+    "daily": 345791,
+    "count": 28
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "maleek-berry",
+   "name": "Maleek Berry",
+   "spotifyId": "520qA5VGL9iI0SbmEnTVNg",
+   "country": "Nigeria / UK",
+   "countryCodes": [
+    "NG",
+    "GB"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Maleek_Berry",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/520qA5VGL9iI0SbmEnTVNg_songs.html",
+    "source_date": "2026-10-28",
+    "total": 561718706,
+    "daily": 131636,
+    "count": 65
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "dj-spinall",
+   "name": "SPINALL",
+   "spotifyId": "2NtQA3PY9chI8l65ejZLTP",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/Spinall",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/2NtQA3PY9chI8l65ejZLTP_songs.html",
+    "source_date": "2026-12-12",
+    "total": 416654144,
+    "daily": 186873,
+    "count": 83
+   },
+   "addedAt": "2027-01-02"
+  },
+  {
+   "image": null,
+   "imageCredit": null,
+   "bio": null,
+   "bioSource": null,
+   "editorialScore": null,
+   "reviewedAt": null,
+   "slug": "kcee",
+   "name": "KCee",
+   "spotifyId": "7KiINhQdLAupkwvJ0EelGG",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identity": {
+    "source": "https://en.wikipedia.org/wiki/KCee",
+    "match": "manual",
+    "checkedAt": "2027-01-02T11:46:43+00:00"
+   },
+   "photoSource": null,
+   "allTime": null,
+   "charts": [],
+   "streams": {
+    "url": "https://kworb.net/spotify/artist/7KiINhQdLAupkwvJ0EelGG_songs.html",
+    "source_date": "2026-05-05",
+    "total": 87189582,
+    "daily": 39395,
+    "count": 40
+   },
+   "addedAt": "2027-01-02"
   }
  ],
- "manual": [],
+ "manual": [
+  {
+   "slug": "p-square",
+   "spotifyId": "42IUN9kTPdUdI1kre6L7Wk",
+   "name": "P-Square",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/P-Square"
+  },
+  {
+   "slug": "wande-coal",
+   "spotifyId": "1fYVmAFB7sC7eDoF3mJXla",
+   "name": "Wande Coal",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Wande_Coal"
+  },
+  {
+   "slug": "flavour",
+   "spotifyId": "0oKNR4ahj1CPnK2kQmbOfo",
+   "name": "Flavour",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Flavour_(musician)"
+  },
+  {
+   "slug": "runtown",
+   "spotifyId": "6mMtnxEQkYoY5FfJIQ9Rhb",
+   "name": "Runtown",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Runtown"
+  },
+  {
+   "slug": "simi",
+   "spotifyId": "4Ns55iOSe1Im2WU2e1Eym0",
+   "name": "Simi",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Simi_(singer)"
+  },
+  {
+   "slug": "fuse-odg",
+   "spotifyId": "374sWpAJsbZckf98df2jJJ",
+   "name": "Fuse ODG",
+   "country": "Ghana / UK",
+   "countryCodes": [
+    "GH",
+    "GB"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Fuse_ODG"
+  },
+  {
+   "slug": "afro-b",
+   "spotifyId": "7oMRcCu0OYSCtCyS3P37iC",
+   "name": "Afro B",
+   "country": "Ivory Coast / UK",
+   "countryCodes": [
+    "CI",
+    "GB"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Afro_B"
+  },
+  {
+   "slug": "skales",
+   "spotifyId": "1ixqGowpDM21RwyJmJ7hpv",
+   "name": "Skales",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Skales"
+  },
+  {
+   "slug": "patoranking",
+   "spotifyId": "2hKQc001G7ggs3ZyxMdkGq",
+   "name": "Patoranking",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Patoranking"
+  },
+  {
+   "slug": "falz",
+   "spotifyId": "2s187JqHC9kipPLBLWXubl",
+   "name": "Falz",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Falz"
+  },
+  {
+   "slug": "reekado-banks",
+   "spotifyId": "3bxZkzk0PLHcetO9o4oxXn",
+   "name": "Reekado Banks",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Reekado_Banks"
+  },
+  {
+   "slug": "teni",
+   "spotifyId": "3ukrG1BmfEiuo0KDj8YTTS",
+   "name": "Teni",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Teni_(singer)"
+  },
+  {
+   "slug": "naira-marley",
+   "spotifyId": "5DfaMudUwkoz6TAPYifqkJ",
+   "name": "Naira Marley",
+   "country": "UK / Nigeria",
+   "countryCodes": [
+    "GB",
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Naira_Marley"
+  },
+  {
+   "slug": "niniola",
+   "spotifyId": "5MEHQvTW53C0ccsuxdZobQ",
+   "name": "Niniola",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Niniola"
+  },
+  {
+   "slug": "seun-kuti",
+   "spotifyId": "1GQur7dDvAWhKT9u9YwBJZ",
+   "name": "Seun Kuti",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Seun_Kuti"
+  },
+  {
+   "slug": "iyanya",
+   "spotifyId": "3ZUn6LYxdmmPYQqBhFWI3h",
+   "name": "Iyanya",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Iyanya"
+  },
+  {
+   "slug": "lil-kesh",
+   "spotifyId": "38XiDu0kK3Z5jdHUDqBzNT",
+   "name": "Lil Kesh",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Lil_Kesh"
+  },
+  {
+   "slug": "r2bees",
+   "spotifyId": "0LFsP7WPfu5inz9a1amcE4",
+   "name": "R2Bees",
+   "country": "Ghana",
+   "countryCodes": [
+    "GH"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/R2Bees"
+  },
+  {
+   "slug": "gyakie",
+   "spotifyId": "1zO1FWFxxNUCqUuGATxZQZ",
+   "name": "Gyakie",
+   "country": "Ghana",
+   "countryCodes": [
+    "GH"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Gyakie"
+  },
+  {
+   "slug": "angelique-kidjo",
+   "spotifyId": "51qUDJb5AtQX6jIL4VJx6M",
+   "name": "Angélique Kidjo",
+   "country": "France / Benin",
+   "countryCodes": [
+    "FR",
+    "BJ"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Angélique_Kidjo"
+  },
+  {
+   "slug": "pheelz",
+   "spotifyId": "5Jv1MsZBh0sqokFq7pU8Xg",
+   "name": "Pheelz",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Pheelz"
+  },
+  {
+   "slug": "libianca",
+   "spotifyId": "7kjSuFGKhLm8b5qXoMhRkJ",
+   "name": "Libianca",
+   "country": "US / Cameroon",
+   "countryCodes": [
+    "US",
+    "CM"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Libianca"
+  },
+  {
+   "slug": "master-kg",
+   "spotifyId": "523y9KSneKh6APd1hKxLuF",
+   "name": "Master KG",
+   "country": "South Africa",
+   "countryCodes": [
+    "ZA"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Master_KG"
+  },
+  {
+   "slug": "maleek-berry",
+   "spotifyId": "520qA5VGL9iI0SbmEnTVNg",
+   "name": "Maleek Berry",
+   "country": "Nigeria / UK",
+   "countryCodes": [
+    "NG",
+    "GB"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Maleek_Berry"
+  },
+  {
+   "slug": "dj-spinall",
+   "spotifyId": "2NtQA3PY9chI8l65ejZLTP",
+   "name": "SPINALL",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Spinall"
+  },
+  {
+   "slug": "kcee",
+   "spotifyId": "7KiINhQdLAupkwvJ0EelGG",
+   "name": "KCee",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/KCee"
+  },
+  {
+   "slug": "ladipoe",
+   "spotifyId": "379IT6Szv0zgnw4xrdu4mu",
+   "name": "Ladipoe",
+   "country": "Nigeria",
+   "countryCodes": [
+    "NG"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Ladipoe"
+  },
+  {
+   "slug": "sauti-sol",
+   "spotifyId": "4Rj9lQm9oSiMlirgpsM6eo",
+   "name": "Sauti Sol",
+   "country": "Kenya",
+   "countryCodes": [
+    "KE"
+   ],
+   "identitySource": "https://en.wikipedia.org/wiki/Sauti_Sol"
+  }
+ ],
  "excluded": [
   {
    "spotifyId": "540vIaP2JwjQb9dm3aArA4",

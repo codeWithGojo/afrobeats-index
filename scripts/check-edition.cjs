@@ -37,7 +37,7 @@ module.exports={checkEdition};
 if(require.main===module){
  const root=path.resolve(__dirname,'..'),read=f=>JSON.parse(fs.readFileSync(path.join(root,f),'utf8'));
  let previous=null;try{previous=JSON.parse(require('node:child_process').execFileSync('git',['show','HEAD:data/current.json'],{cwd:root,maxBuffer:1<<28,stdio:['ignore','pipe','ignore']}));}catch{}
- const pages=Object.fromEntries(['index.html','current.html','current-100.html','heat.html','all-time.html','top100.html'].map(f=>[f,fs.existsSync(path.join(root,f))?fs.readFileSync(path.join(root,f),'utf8'):null]));
+ const pages=Object.fromEntries(['index.html','current.html','current-100.html','heat.html','breakout-songs.html','all-time.html','top100.html'].map(f=>[f,fs.existsSync(path.join(root,f))?fs.readFileSync(path.join(root,f),'utf8'):null]));
  const problems=checkEdition({current:read('data/current.json'),previous,charts:{'Nigeria Top 100':read('data/nigeria-top100.json'),'Nigeria Top 100 albums':read('data/nigeria-albums-top100.json')},boards:read('data/boards.json'),pages});
  for(const p of problems)console.log(process.env.GITHUB_ACTIONS?'::error::'+p:'✗ '+p);
  if(problems.length){console.error(`Edition held: ${problems.length} problem${problems.length===1?'':'s'}. The published edition stays live.`);process.exit(1);}

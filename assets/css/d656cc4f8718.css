@@ -368,6 +368,10 @@ body[data-design=premium] .index-route-grid p{font-size:14px!important;line-heig
 body[data-design=premium] .index-route-grid>a>span:last-child{display:flex;align-items:center;justify-content:space-between;margin-top:auto;min-height:44px;font-size:13px!important;font-weight:600}
 @media(max-width:767px){body[data-design=premium] .index-route-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}}
 @media(max-width:480px){body[data-design=premium] .index-route-grid{grid-template-columns:1fr!important}body[data-design=premium] .index-route-grid>a{min-height:250px!important;padding:24px!important}}
+.alltime-awards,.alltime-mark{margin:2px 0 0;font-size:12px;color:var(--af-muted,#6b7280)}
+.alltime-method{margin:-16px 0 32px;max-width:720px;font-size:14px;color:var(--af-muted,#6b7280)}
+.alltime-method summary{min-height:44px;display:flex;align-items:center;cursor:pointer;color:var(--af-text,inherit);font-weight:600}
+.alltime-method p{margin:0 0 10px}
 
 /* /ranking-hub.css */
 /* Compact, comparable charts. Tables retain their table layout on phones. */
@@ -469,6 +473,15 @@ html[data-theme=light] .board-momentum.is-up{color:#536400}html[data-theme=light
 body[data-design=premium] .board-switch{display:flex!important;flex-wrap:wrap;gap:8px!important}
 body[data-design=premium] .board-switch a{display:inline-flex!important;align-items:center;min-height:44px!important;padding:0 16px!important;border:1px solid var(--af-border)!important;border-radius:999px!important;text-decoration:none!important;font-size:13px}
 body[data-design=premium] .board-switch a[aria-current=page]{border-color:var(--af-accent)!important}
+.board-range{white-space:nowrap;font-variant-numeric:tabular-nums}
+.breakout-table td a,.breakout-silent li a{display:inline-flex;align-items:center;min-height:44px}
+.breakout-silent{margin-top:40px}
+.breakout-silent h2{margin:0 0 6px;font:600 22px/1.2 var(--af-font-display)}
+.breakout-silent>p{margin:0 0 12px;color:var(--af-muted)}
+.breakout-silent ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(240px,1fr));gap:0 24px}
+.breakout-silent li{display:flex;flex-wrap:wrap;align-items:center;gap:2px 8px;min-height:52px;border-bottom:1px solid var(--af-border)}
+.breakout-silent li span,.breakout-silent li small{color:var(--af-muted);font-size:13px}
+.breakout-silent li small{margin-left:auto}
 
 /* /publication-visuals.css */
 /* Release sleeves are editorial illustrations, separate from official cover art. */

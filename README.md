@@ -4,7 +4,7 @@ An editorial Afrobeats ranking that shows its work across eras.
 
 ## What is included
 
-- All-Time 50 and a researched Current 50
+- All-Time 100 and a researched Current 50
 - Daily movement indicators and update log
 - Side-by-side Compare Eras view
 - Current scoring v2: 35% recent streams, 25% momentum, 25% editorial with review-date decay, 15% activity (see docs/v2-phase-1-trend-scoring.md)

@@ -8,9 +8,9 @@ const current=read('data/current.json'),alltime=read('data/all-time.json'),genre
 const date=String(current.meta?.lastRefreshAttemptAt||current.asOf).slice(0,10);
 const e=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const NOINDEX=new Set(['offline.html','quiz.html','underground.html','404.html','data-health.html']);
-const RANKING=/^(current|current-100|heat|all-time|albums|releases|regions|net-worth|top100|top100-albums|streams|turntable.*|my-index)\.html$/;
+const RANKING=/^(breakout-songs|current|current-100|heat|all-time|albums|releases|regions|net-worth|top100|top100-albums|streams|turntable.*|my-index)\.html$/;
 const ranked=f=>({'current.html':['Current 50',[...current.artists].sort((a,b)=>a.rank-b.rank).map(a=>({position:a.rank,name:a.name,url:'/current/'+a.slug}))],
- 'all-time.html':['All-Time 50',[...alltime.artists].filter(a=>Number.isFinite(a.rank)).sort((a,b)=>a.rank-b.rank).map(a=>({position:a.rank,name:a.name}))],
+ 'all-time.html':['All-Time 100',[...alltime.artists].filter(a=>Number.isFinite(a.rank)).sort((a,b)=>a.rank-b.rank).map(a=>({position:a.rank,name:a.name}))],
  'top100.html':['TurnTable Nigeria Top 100 songs',read('data/nigeria-top100.json').rows.map(r=>({position:r[0],name:`${r[1]} by ${r[2]}`}))],
  'top100-albums.html':['TurnTable Nigeria Top 100 albums',read('data/nigeria-albums-top100.json').rows.map(r=>({position:r[0],name:`${r[1]} by ${r[2]}`}))]})[f];
 

@@ -22,7 +22,7 @@ function page(id){let html=full;for(const other of ids){if(other===id)continue;c
 // Readable titles and route-specific descriptions for search results and link previews.
 const routeMeta={
  current:['Current 50','The Current 50: this edition’s ranking of the artists shaping African music, with index scores, Spotify streams and chart movement.'],
- alltime:['All-Time 50','The All-Time 50 compares African music careers across eras using nine weighted editorial factors. Streams are not included.'],
+ alltime:['All-Time 100','The All-Time 100 compares African music careers across eras on awards, reach, longevity and editorial marks. Streams are not included.'],
  albums:['Most Streamed Albums','All-time Spotify numbers for landmark Afrobeats and African albums, with an editorial shortlist of the projects that defined the era.'],
  networth:['Net Worth Index','Estimated net worth of leading African artists from public reports, with the main drivers behind each range. Estimates, not verified figures.'],
  method:['Sources & Method','How AFR/INDEX scores artists: editorial factors, Spotify stream weighting, movement rules, datasets and observation dates.'],
